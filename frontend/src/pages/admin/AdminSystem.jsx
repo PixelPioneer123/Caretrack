@@ -1,0 +1,6 @@
+import { useEffect,useState } from "react";
+import { Database } from "lucide-react";
+import api,{getErrorMessage} from "../../services/api";
+import { Card,EmptyState,Loading,Notice,PageHeader,StatCard } from "../../components/common/UI";
+const labels={"glucose_readings":"Glucose readings","blood_pressure_readings":"Blood pressure readings","medication_records":"Medication records","medication_schedules":"Medication schedules","medication_logs":"Medication logs","health_reports":"Health reports","safety_alerts":"Safety alerts","admin_activity_logs":"Admin activity logs"};
+export default function AdminSystem(){const [data,setData]=useState(null);const [loading,setLoading]=useState(true);const [error,setError]=useState("");useEffect(()=>{api.get("/admin/dashboard/system-summary").then(r=>setData(r.data.data)).catch(e=>setError(getErrorMessage(e))).finally(()=>setLoading(false));},[]);if(loading)return <Loading/>;return <><PageHeader title="System summary" subtitle="Aggregate database counts only. No individual patient information is shown."/>{error&&<Notice tone="danger">{error}</Notice>}<div className="stat-grid">{Object.entries(data||{}).map(([key,value])=><StatCard key={key} label={labels[key]||key.replaceAll("_"," ")} value={value??"Unavailable"} icon={Database} tone="blue"/>)}</div></>;}
