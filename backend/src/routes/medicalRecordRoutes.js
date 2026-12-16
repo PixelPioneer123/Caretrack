@@ -123,4 +123,26 @@ router.patch(
     medicalRecordController.updateMedicationRecordStatus
 );
 
+// HbA1c monitoring (patients with diabetes)
+router.get(
+    "/patients/:patientId/hba1c",
+    authenticateToken,
+    medicalRecordController.getHba1cOverview
+);
+router.post(
+    "/patients/:patientId/hba1c",
+    authenticateToken,
+    medicalRecordController.addHba1cRecord
+);
+router.put(
+    "/patients/:patientId/hba1c/:hba1cId",
+    authenticateToken,
+    medicalRecordController.updateHba1cRecord
+);
+router.delete(
+    "/patients/:patientId/hba1c/:hba1cId",
+    authenticateToken,
+    medicalRecordController.deleteHba1cRecord
+);
+
 module.exports = router;

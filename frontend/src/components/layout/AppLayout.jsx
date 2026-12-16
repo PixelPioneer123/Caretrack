@@ -3,16 +3,20 @@ import { Activity, Bell, ChevronDown, ClipboardList, FileText, HeartPulse, Layou
 import { useAuth } from "../../context/AuthContext";
 import { useEffect, useRef, useState } from "react";
 import { conditionLabels } from "../common/UI";
+import ReminderAlarm from "../patient/ReminderAlarm";
+import { FlaskConical } from "lucide-react";
 
 const patientLinks = [
   { to: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
   { to: "/glucose", label: "Glucose readings", icon: Droplet },
+  { to: "/hba1c", label: "HbA1c", icon: FlaskConical },
   { to: "/blood-pressure", label: "Blood pressure", icon: Gauge },
   { to: "/medications", label: "Medications", icon: Pill },
   { to: "/reminders", label: "Medication reminders", icon: Bell },
   { to: "/trends", label: "Health trends", icon: Activity },
   { to: "/alerts", label: "Safety alerts", icon: ShieldAlert },
   { to: "/reports", label: "Health reports", icon: FileText },
+  { to: "/health-profile", label: "Health history", icon: ClipboardList },
   { to: "/profile", label: "My profile", icon: UserRound },
 ];
 const adminLinks = [
@@ -35,6 +39,8 @@ export default function AppLayout() {
   const c = profile?.conditions;
   const hasAnyCondition = Boolean(c && (c.has_diabetes || c.has_hypertension));
   const links = isAdmin ? adminLinks : patientLinks.filter((l) => {
+    // HbA1c monitoring is only for patients diagnosed with diabetes
+    if (l.to === "/hba1c") return Boolean(c?.has_diabetes);
     if (!hasAnyCondition) return true;
     if (l.to === "/glucose") return c.has_diabetes;
     if (l.to === "/blood-pressure") return c.has_hypertension;
@@ -93,6 +99,7 @@ export default function AppLayout() {
       </div>
       </header>
       <div className="content-wrap"><Outlet/></div>
+      {!isAdmin && <ReminderAlarm/>}
       <footer className="app-footer">CareTrack Chronic Care Management System <span>•</span> For personal health tracking, not a diagnostic tool.</footer>
     </main>
   </div>;

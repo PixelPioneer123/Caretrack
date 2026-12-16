@@ -78,6 +78,62 @@ const getPatientById = async (req, res) => {
 };
 
 
+
+// ---------------------------------------------------------------
+// Shared validation for registration and profile update.
+// Only name, email (and password when registering) are required;
+// everything else may be left blank and is then saved as NULL.
+// ---------------------------------------------------------------
+const GENDERS = ["male", "female", "other", "prefer_not_to_say"];
+const BLOOD_GROUPS = ["A+", "A-", "B+", "B-", "AB+", "AB-", "O+", "O-"];
+
+const cleanProfileFields = (body, { requirePassword }) => {
+    const str = (v) => (typeof v === "string" ? v.trim() : "");
+
+    const full_name = str(body.full_name);
+    const email = str(body.email).toLowerCase();
+    const phone = str(body.phone);
+    const date_of_birth = str(body.date_of_birth);
+    const gender = str(body.gender);
+    const blood_group = str(body.blood_group);
+    const address = str(body.address);
+
+    if (full_name.length < 2 || full_name.length > 100) {
+        return { error: "Full name is required (2-100 characters)." };
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 100) {
+        return { error: "Please enter a valid email address." };
+    }
+    if (requirePassword) {
+        if (typeof body.password !== "string" || body.password.length < 8 || body.password.length > 72) {
+            return { error: "Password must be between 8 and 72 characters." };
+        }
+    }
+    if (phone && !/^[0-9+()\-\s]{6,20}$/.test(phone)) {
+        return { error: "Please enter a valid phone number (digits, +, - and spaces only)." };
+    }
+    if (date_of_birth) {
+        if (!patientService.isValidDateString(date_of_birth)) return { error: "Date of birth is not valid." };
+        if (date_of_birth > patientService.todayInKathmandu()) return { error: "Date of birth cannot be in the future." };
+        if (date_of_birth < "1900-01-01") return { error: "Date of birth is not valid." };
+    }
+    if (gender && !GENDERS.includes(gender)) return { error: "Please choose a valid gender option." };
+    if (blood_group && !BLOOD_GROUPS.includes(blood_group)) return { error: "Please choose a valid blood group." };
+    if (address.length > 255) return { error: "Address cannot exceed 255 characters." };
+
+    return {
+        value: {
+            full_name,
+            email,
+            phone: phone || null,
+            date_of_birth: date_of_birth || null,
+            gender: gender || null,
+            blood_group: blood_group || null,
+            address: address || null
+        }
+    };
+};
+
 // Register a new patient
 const createPatient = async (req, res) => {
     try {
@@ -93,12 +149,10 @@ const createPatient = async (req, res) => {
             conditions
         } = req.body;
 
-        // Validate required fields
-        if (!full_name || !email || !password) {
-            return res.status(400).json({
-                success: false,
-                message: "Full name, email and password are required."
-            });
+        // Validate and clean the basic information
+        const fields = cleanProfileFields(req.body, { requirePassword: true });
+        if (fields.error) {
+            return res.status(400).json({ success: false, message: fields.error });
         }
 
         // Patients must say which condition(s) they have
@@ -112,19 +166,9 @@ const createPatient = async (req, res) => {
 
         // Prepare patient information
         const patientData = {
-            full_name,
-            email,
-            phone,
+            ...fields.value,
             password_hash: hashedPassword,
-            date_of_birth,
-            gender,
-            blood_group,
-            address,
-            conditions: {
-                has_diabetes: Boolean(conditions.has_diabetes),
-                diabetes_type: conditions.has_diabetes ? conditions.diabetes_type : null,
-                has_hypertension: Boolean(conditions.has_hypertension)
-            }
+            conditions: patientService.normalizeConditions(conditions)
         };
 
         // Create patient in database
@@ -143,6 +187,13 @@ const createPatient = async (req, res) => {
             return res.status(409).json({
                 success: false,
                 message: "Email or another unique field already exists."
+            });
+        }
+
+        if (error.code === "ER_BAD_FIELD_ERROR" || error.code === "ER_NO_SUCH_TABLE") {
+            return res.status(500).json({
+                success: false,
+                message: "Database is not up to date. Run database/10_conditions_and_medication_update.sql and database/11_health_profile.sql, then try again."
             });
         }
 
@@ -196,34 +247,15 @@ const updatePatient = async (req, res) => {
             }
         }
 
-        // Validate required fields
-        if (
-            !full_name ||
-            !email ||
-            !date_of_birth ||
-            !gender ||
-            !blood_group ||
-            !address
-        ) {
-            return res.status(400).json({
-                success: false,
-                message: "Please provide all required patient information."
-            });
+        // Validate and clean the basic information (optional fields may be blank)
+        const fields = cleanProfileFields(req.body, { requirePassword: false });
+        if (fields.error) {
+            return res.status(400).json({ success: false, message: fields.error });
         }
 
         const patientData = {
-            full_name,
-            email,
-            phone,
-            date_of_birth,
-            gender,
-            blood_group,
-            address,
-            conditions: conditions === undefined ? undefined : {
-                has_diabetes: Boolean(conditions.has_diabetes),
-                diabetes_type: conditions.has_diabetes ? conditions.diabetes_type : null,
-                has_hypertension: Boolean(conditions.has_hypertension)
-            }
+            ...fields.value,
+            conditions: conditions === undefined ? undefined : patientService.normalizeConditions(conditions)
         };
 
         const result = await patientService.updatePatient(

@@ -235,6 +235,7 @@ const getTodayMedicationReminders = async (patientId, scheduledDate) => {
             ms.schedule_id,
             ms.scheduled_time,
             ms.instructions AS schedule_instructions,
+            UNIX_TIMESTAMP(ms.created_at) AS schedule_created_epoch,
             mr.medication_record_id,
             mr.dosage,
             mr.frequency,
@@ -452,12 +453,14 @@ const addMedicationRecord = async (data) => {
             }
         }
 
+        const isActive = (data.medication_status || "active") === "active";
+
         // 2. Do not allow the same medicine twice while it is still active
-        const [duplicate] = await connection.query(
+        const [duplicate] = isActive ? await connection.query(
             `SELECT medication_record_id FROM medication_records
              WHERE patient_id = ? AND medicine_id = ? AND medication_status = 'active' LIMIT 1`,
             [data.patient_id, medicineId]
-        );
+        ) : [[]];
         if (duplicate.length > 0) {
             await connection.rollback();
             return {
@@ -469,8 +472,8 @@ const addMedicationRecord = async (data) => {
         // 3. Medication record
         const [record] = await connection.query(
             `INSERT INTO medication_records
-                (patient_id, medicine_id, dosage, frequency, route, start_date, end_date, prescribed_by, instructions)
-             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+                (patient_id, medicine_id, dosage, frequency, route, start_date, end_date, prescribed_by, instructions, medication_status)
+             VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
             [
                 data.patient_id,
                 medicineId,
@@ -480,7 +483,8 @@ const addMedicationRecord = async (data) => {
                 data.start_date,
                 data.end_date || null,
                 data.prescribed_by || null,
-                data.instructions || null
+                data.instructions || null,
+                isActive ? "active" : data.medication_status
             ]
         );
         const recordId = record.insertId;
@@ -494,7 +498,7 @@ const addMedicationRecord = async (data) => {
         }
 
         // 5. Drug-interaction check against the patient's other active medicines
-        const [interactions] = await connection.query(
+        const [interactions] = !isActive ? [[]] : await connection.query(
             `SELECT di.interaction_id, di.severity, di.description, di.recommendation,
                     m1.medicine_name AS name_1, m2.medicine_name AS name_2
              FROM drug_interactions di

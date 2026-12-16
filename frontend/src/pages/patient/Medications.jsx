@@ -1,18 +1,11 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { Pill, Plus, X, Save, PauseCircle, PlayCircle } from "lucide-react";
+import { Pill, Plus, X, Save, PauseCircle, PlayCircle, CalendarPlus } from "lucide-react";
 import api, { getErrorMessage } from "../../services/api";
+import { FREQUENCIES, ROUTES } from "../../lib/medication";
+import { exportReminderCalendar } from "../../lib/ics";
 import { Card, EmptyState, Field, Loading, Notice, PageHeader, StatusBadge, formatDate } from "../../components/common/UI";
 
-// How many dose times each frequency needs, and sensible default times
-const FREQUENCIES = {
-  "Once daily": ["08:00"],
-  "Twice daily": ["08:00", "20:00"],
-  "Three times daily": ["08:00", "14:00", "20:00"],
-  "Four times daily": ["07:00", "12:00", "17:00", "21:00"],
-  "As needed": [],
-};
-const ROUTES = ["Oral", "Injection", "Inhaled", "Topical", "Other"];
 const today = () => new Date().toLocaleDateString("en-CA");
 const emptyForm = () => ({
   medicine_id: "", medicine_name: "", dosage: "", frequency: "Once daily", times: [...FREQUENCIES["Once daily"]],
@@ -60,6 +53,13 @@ export default function Medications() {
     setForm({ ...form, frequency, times: [...FREQUENCIES[frequency]] });
   };
   const changeTime = (index, value) => setForm({ ...form, times: form.times.map((t, i) => (i === index ? value : t)) });
+  const downloadCalendar = async () => {
+    setError(""); setMessage(""); setAlertCount(0);
+    try {
+      const count = await exportReminderCalendar(patientId);
+      setMessage(count ? `Downloaded ${count} daily reminder${count > 1 ? "s" : ""}. Open the file on your phone or computer to add them to your calendar.` : "You have no active medication reminders to export yet.");
+    } catch (err) { setError(getErrorMessage(err)); }
+  };
   const closeForm = () => { setShowForm(false); setForm(emptyForm()); };
 
   const submit = async (e) => {
@@ -82,6 +82,7 @@ export default function Medications() {
       setAlertCount(data.data?.interaction_alerts || 0);
       closeForm();
       await load();
+      window.dispatchEvent(new Event("caretrack:reminders-changed"));
     } catch (err) { setError(getErrorMessage(err)); }
     finally { setSaving(false); }
   };
@@ -94,6 +95,7 @@ export default function Medications() {
       await api.patch(`/medical-records/patients/${patientId}/medication-records/${record.medication_record_id}/status`, { medication_status: status });
       setMessage(status === "active" ? `${name} was resumed.` : `${name} was stopped.`);
       await load();
+      window.dispatchEvent(new Event("caretrack:reminders-changed"));
     } catch (err) { setError(getErrorMessage(err)); }
     finally { setBusyId(null); }
   };
@@ -102,7 +104,7 @@ export default function Medications() {
 
   return <>
     <PageHeader title="Medications" subtitle="Add and manage the medicines you take. Reminders are created from the times you choose."
-      action={!showForm && <button className="btn btn-primary" onClick={() => setShowForm(true)}><Plus size={16}/> Add medication</button>}/>
+      action={!showForm && <div className="header-actions"><button className="btn btn-secondary" onClick={downloadCalendar}><CalendarPlus size={16}/> Add reminders to phone calendar</button><button className="btn btn-primary" onClick={() => setShowForm(true)}><Plus size={16}/> Add medication</button></div>}/>
 
     {message && <Notice tone="success">{message}</Notice>}
     {alertCount > 0 && <Notice tone="danger">{alertCount} possible drug interaction{alertCount > 1 ? "s were" : " was"} found with your other medicines. <Link className="text-link" to="/alerts">Review safety alerts</Link> and speak to your doctor or pharmacist.</Notice>}

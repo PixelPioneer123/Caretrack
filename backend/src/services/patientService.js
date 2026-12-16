@@ -4,7 +4,18 @@ const pool = require("../config/db");   //imports mysql connection pool
 // ---------------------------------------------------------------
 // Health conditions (diabetes / hypertension)
 // ---------------------------------------------------------------
-const DIABETES_TYPES = ["type_1", "type_2"];
+const DIABETES_TYPES = ["type_1", "type_2", "gestational", "unknown"];
+const DIAGNOSED_BY = ["doctor", "hospital", "other"];
+
+const isValidDateString = (value) => {
+    if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+    const d = new Date(`${value}T00:00:00Z`);
+    return !Number.isNaN(d.getTime()) && d.toISOString().slice(0, 10) === value;
+};
+
+// "Today" as a YYYY-MM-DD string in Nepal time (matches the rest of the app)
+const todayInKathmandu = () =>
+    new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kathmandu" }).format(new Date());
 
 // Returns an error message, or null when the conditions are valid.
 const validateConditions = (c) => {
@@ -15,9 +26,38 @@ const validateConditions = (c) => {
         return "Please select at least one condition (diabetes, high blood pressure, or both).";
     }
     if (c.has_diabetes && !DIABETES_TYPES.includes(c.diabetes_type)) {
-        return "Please choose Type 1 or Type 2 diabetes.";
+        return "Please choose the type of diabetes (Type 1, Type 2, Gestational or Not sure).";
+    }
+
+    for (const key of ["diabetes", "hypertension"]) {
+        if (!c[`has_${key}`]) continue;
+        const date = c[`${key}_diagnosis_date`];
+        const by = c[`${key}_diagnosed_by`];
+        const label = key === "diabetes" ? "diabetes" : "high blood pressure";
+
+        if (date !== undefined && date !== null && date !== "") {
+            if (!isValidDateString(date)) return `The ${label} diagnosis date is not valid.`;
+            if (date > todayInKathmandu()) return `The ${label} diagnosis date cannot be in the future.`;
+        }
+        if (by !== undefined && by !== null && by !== "" && !DIAGNOSED_BY.includes(by)) {
+            return `Please choose who diagnosed your ${label} (Doctor, Hospital or Other).`;
+        }
     }
     return null;
+};
+
+// Clean the conditions object coming from the request body
+const normalizeConditions = (c) => {
+    const clean = (v) => (v === undefined || v === null || v === "" ? null : v);
+    return {
+        has_diabetes: Boolean(c.has_diabetes),
+        diabetes_type: c.has_diabetes ? c.diabetes_type : null,
+        diabetes_diagnosis_date: c.has_diabetes ? clean(c.diabetes_diagnosis_date) : null,
+        diabetes_diagnosed_by: c.has_diabetes ? clean(c.diabetes_diagnosed_by) : null,
+        has_hypertension: Boolean(c.has_hypertension),
+        hypertension_diagnosis_date: c.has_hypertension ? clean(c.hypertension_diagnosis_date) : null,
+        hypertension_diagnosed_by: c.has_hypertension ? clean(c.hypertension_diagnosed_by) : null
+    };
 };
 
 // Save conditions inside an existing transaction.
@@ -30,14 +70,18 @@ const saveConditions = async (connection, patientId, c) => {
         throw new Error("Reference diseases are missing. Run database/10_conditions_and_medication_update.sql.");
     }
 
-    const apply = async (diseaseId, active, diabetesType) => {
+    const apply = async (diseaseId, active, diabetesType, diagnosisDate, diagnosedBy) => {
         if (active) {
             await connection.query(
                 `INSERT INTO patient_diseases
-                    (patient_id, disease_id, diagnosis_date, diagnosis_status, diabetes_type)
-                 VALUES (?, ?, CURDATE(), 'active', ?)
-                 ON DUPLICATE KEY UPDATE diagnosis_status = 'active', diabetes_type = VALUES(diabetes_type)`,
-                [patientId, diseaseId, diabetesType]
+                    (patient_id, disease_id, diagnosis_date, diagnosis_status, diabetes_type, diagnosed_by)
+                 VALUES (?, ?, ?, 'active', ?, ?)
+                 ON DUPLICATE KEY UPDATE
+                    diagnosis_status = 'active',
+                    diabetes_type = VALUES(diabetes_type),
+                    diagnosis_date = COALESCE(VALUES(diagnosis_date), diagnosis_date),
+                    diagnosed_by = COALESCE(VALUES(diagnosed_by), diagnosed_by)`,
+                [patientId, diseaseId, diagnosisDate || null, diabetesType, diagnosedBy || null]
             );
         } else {
             await connection.query(
@@ -49,23 +93,31 @@ const saveConditions = async (connection, patientId, c) => {
         }
     };
 
-    await apply(ids.Diabetes, Boolean(c.has_diabetes), c.has_diabetes ? c.diabetes_type : null);
-    await apply(ids.Hypertension, Boolean(c.has_hypertension), null);
+    await apply(ids.Diabetes, Boolean(c.has_diabetes), c.has_diabetes ? c.diabetes_type : null,
+        c.diabetes_diagnosis_date, c.diabetes_diagnosed_by);
+    await apply(ids.Hypertension, Boolean(c.has_hypertension), null,
+        c.hypertension_diagnosis_date, c.hypertension_diagnosed_by);
 };
 
 const getPatientConditions = async (patientId) => {
     const [rows] = await pool.query(`
-        SELECT d.disease_name, pd.diabetes_type
+        SELECT d.disease_name, pd.diabetes_type, pd.diagnosed_by,
+               DATE_FORMAT(pd.diagnosis_date, '%Y-%m-%d') AS diagnosis_date
         FROM patient_diseases pd
         INNER JOIN diseases d ON pd.disease_id = d.disease_id
         WHERE pd.patient_id = ? AND pd.diagnosis_status = 'active'
     `, [patientId]);
 
     const diabetes = rows.find((r) => r.disease_name === "Diabetes");
+    const hypertension = rows.find((r) => r.disease_name === "Hypertension");
     return {
         has_diabetes: Boolean(diabetes),
         diabetes_type: diabetes ? diabetes.diabetes_type : null,
-        has_hypertension: rows.some((r) => r.disease_name === "Hypertension")
+        diabetes_diagnosis_date: diabetes ? diabetes.diagnosis_date : null,
+        diabetes_diagnosed_by: diabetes ? diabetes.diagnosed_by : null,
+        has_hypertension: Boolean(hypertension),
+        hypertension_diagnosis_date: hypertension ? hypertension.diagnosis_date : null,
+        hypertension_diagnosed_by: hypertension ? hypertension.diagnosed_by : null
     };
 };
 
@@ -321,6 +373,19 @@ const getPatientByUserId = async (userId) => {
     if (!patient) return patient;
 
     patient.conditions = await getPatientConditions(patient.patient_id);
+
+    // Has the patient finished the health-profile questionnaire?
+    // (Never let this block login if the migration has not been run yet.)
+    try {
+        const [history] = await pool.query(
+            "SELECT onboarding_completed FROM patient_medical_history WHERE patient_id = ?",
+            [patient.patient_id]
+        );
+        patient.health_profile_completed = Boolean(history[0] && history[0].onboarding_completed);
+    } catch (error) {
+        patient.health_profile_completed = false;
+    }
+
     return patient;
 };
 
@@ -334,5 +399,9 @@ module.exports = {
     getUserByEmail,
     getPatientByUserId,
     getPatientConditions,
-    validateConditions
+    validateConditions,
+    normalizeConditions,
+    saveConditions,
+    isValidDateString,
+    todayInKathmandu
 };

@@ -39,6 +39,7 @@ export function AuthProvider({ children }) {
   const logout = () => {
     localStorage.removeItem("token");
     localStorage.removeItem("user");
+    sessionStorage.removeItem("caretrack_skip_profile");
     setToken(null);
     setUser(null);
     setProfile(null);

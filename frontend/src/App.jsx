@@ -6,6 +6,8 @@ import Login from "./pages/auth/Login";
 import Register from "./pages/auth/Register";
 import Dashboard from "./pages/patient/Dashboard";
 import Profile from "./pages/patient/Profile";
+import HealthProfile from "./pages/patient/HealthProfile";
+import Hba1c from "./pages/patient/Hba1c";
 import GlucoseReadings from "./pages/patient/GlucoseReadings";
 import BloodPressure from "./pages/patient/BloodPressure";
 import MedicationReminders from "./pages/patient/MedicationReminders";
@@ -32,6 +34,8 @@ function RoutedApp() {
         <Route element={<ProtectedRoute role="patient"/>}>
           <Route path="/dashboard" element={<Dashboard/>}/>
           <Route path="/profile" element={<Profile/>}/>
+          <Route path="/health-profile" element={<HealthProfile/>}/>
+          <Route path="/hba1c" element={<Hba1c/>}/>
           <Route path="/glucose" element={<GlucoseReadings/>}/>
           <Route path="/blood-pressure" element={<BloodPressure/>}/>
           <Route path="/medications" element={<Medications/>}/>

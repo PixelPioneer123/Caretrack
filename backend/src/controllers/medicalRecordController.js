@@ -1,6 +1,8 @@
 const medicalRecordService = require("../services/medicalRecordService");
 const patientService = require("../services/patientService");
 const { createPdf } = require("../utils/pdfGenerator");
+const { normalizeCurrentMedication, isValidDate, todayInKathmandu } = require("../utils/medicationInput");
+const hba1cService = require("../services/hba1cService");
 
 // Check whether the logged-in user can access this patient's records
 const authorizePatientAccess = async (req, res) => {
@@ -534,7 +536,7 @@ const updateSafetyAlertStatus = async (req, res) => {
 };
 
 // Current date/time in the application's configured Nepal timezone.
-const getKathmanduDateTime = () => {
+const getKathmanduDateTime = (at = new Date()) => {
     const parts = Object.fromEntries(
         new Intl.DateTimeFormat("en-CA", {
             timeZone: "Asia/Kathmandu",
@@ -545,7 +547,7 @@ const getKathmanduDateTime = () => {
             minute: "2-digit",
             second: "2-digit",
             hourCycle: "h23"
-        }).formatToParts(new Date()).map(part => [part.type, part.value])
+        }).formatToParts(at).map(part => [part.type, part.value])
     );
 
     return {
@@ -578,7 +580,16 @@ const getMedicationReminders = async (req, res) => {
         const rows = await medicalRecordService.getTodayMedicationReminders(patientId, now.date);
         const currentSeconds = timeToSeconds(now.time);
 
-        const reminders = rows.map(row => {
+        // A medicine added today should not show doses whose time had already passed
+        // when it was added (they would instantly appear as "missed").
+        const applicableRows = rows.filter(row => {
+            if (row.dose_status || !row.schedule_created_epoch) return true;
+            const created = getKathmanduDateTime(new Date(Number(row.schedule_created_epoch) * 1000));
+            return !(created.date === now.date &&
+                timeToSeconds(row.scheduled_time) < timeToSeconds(created.time));
+        });
+
+        const reminders = applicableRows.map(row => {
             let status;
             if (row.dose_status) {
                 status = row.dose_status;
@@ -747,6 +758,27 @@ const downloadHealthReportPdf = async (req, res) => {
             });
         } else lines.push("No glucose readings recorded during this period.");
 
+        // HbA1c laboratory tests (diabetes only). Whole history, not just the last 30 days,
+        // because the test is only done every few months.
+        const hba1cStatus = await hba1cService.patientHasDiabetes(patientId);
+        if (hba1cStatus.diabetes) {
+            const hba1cRows = await hba1cService.listRecords(patientId);
+            lines.push("", "HBA1C (LABORATORY TESTS)", `Total tests recorded: ${hba1cRows.length}`);
+            if (hba1cRows.length) {
+                const latest = hba1cRows[0];
+                lines.push(`Latest: ${latest.hba1c_value.toFixed(1)}% on ${latest.test_date} (estimated average glucose about ${latest.eag.mgdl} mg/dL / ${latest.eag.mmol} mmol/L)`);
+                if (hba1cRows[1]) {
+                    const diff = Math.round((latest.hba1c_value - hba1cRows[1].hba1c_value) * 100) / 100;
+                    lines.push(`Previous: ${hba1cRows[1].hba1c_value.toFixed(1)}% on ${hba1cRows[1].test_date} (${diff === 0 ? "no change" : `${diff < 0 ? "down" : "up"} ${Math.abs(diff).toFixed(1)} percentage points`})`);
+                }
+                lines.push("History (most recent first):");
+                hba1cRows.slice(0, 8).forEach(item => {
+                    lines.push(`${item.test_date} | ${item.hba1c_value.toFixed(1)}%${item.lab_name ? ` | ${item.lab_name}` : ""}`);
+                });
+                lines.push("Many adults use a general target below 7%, but individual targets differ. Discuss yours with your doctor.");
+            } else lines.push("No HbA1c results recorded.");
+        }
+
         lines.push("", "BLOOD PRESSURE READINGS", `Total readings: ${report.bloodPressure.length}`);
         if (report.bloodPressure.length) {
             const systolic = report.bloodPressure.map(item => Number(item.systolic_pressure));
@@ -794,12 +826,6 @@ const downloadHealthReportPdf = async (req, res) => {
 // ---------------------------------------------------------------
 // Medication management
 // ---------------------------------------------------------------
-const isValidDate = (value) => {
-    if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
-    const d = new Date(`${value}T00:00:00Z`);
-    return !Number.isNaN(d.getTime()) && d.toISOString().slice(0, 10) === value;
-};
-
 // List of medicines for the dropdown
 const getMedicineCatalog = async (req, res) => {
     try {
@@ -817,57 +843,14 @@ const addMedicationRecord = async (req, res) => {
         const patientId = await authorizePatientAccess(req, res);
         if (!patientId) return;
 
-        const body = req.body || {};
-        const fail = (message) => res.status(400).json({ success: false, message });
-        const text = (v) => (typeof v === "string" ? v.trim() : "");
-
-        const medicineId = body.medicine_id ? Number(body.medicine_id) : null;
-        const medicineName = text(body.medicine_name);
-        const dosage = text(body.dosage);
-        const frequency = text(body.frequency);
-        const route = text(body.route);
-        const prescribedBy = text(body.prescribed_by);
-        const instructions = text(body.instructions);
-
-        if (medicineId !== null && (!Number.isInteger(medicineId) || medicineId <= 0)) {
-            return fail("Invalid medicine selected.");
-        }
-        if (!medicineId && (medicineName.length < 2 || medicineName.length > 150)) {
-            return fail("Please choose a medicine or type its name (2-150 characters).");
-        }
-        if (!dosage || dosage.length > 100) return fail("Dosage is required (for example, 500 mg).");
-        if (!frequency || frequency.length > 100) return fail("Frequency is required.");
-        if (route.length > 50) return fail("Route cannot exceed 50 characters.");
-        if (prescribedBy.length > 150) return fail("'Prescribed by' cannot exceed 150 characters.");
-        if (instructions.length > 5000) return fail("Instructions cannot exceed 5000 characters.");
-
-        if (!isValidDate(body.start_date)) return fail("A valid start date is required.");
-        if (body.end_date && !isValidDate(body.end_date)) return fail("End date is not valid.");
-        if (body.end_date && body.end_date < body.start_date) {
-            return fail("End date cannot be before the start date.");
-        }
-
-        // Dose times as HH:MM (24-hour). "As needed" medicines may have none.
-        const times = [...new Set(Array.isArray(body.times) ? body.times : [])];
-        if (times.length > 8 || !times.every((t) => typeof t === "string" && /^([01]\d|2[0-3]):[0-5]\d$/.test(t))) {
-            return fail("Dose times must be valid times (HH:MM), up to 8 per medicine.");
-        }
-        if (times.length === 0 && frequency.toLowerCase() !== "as needed") {
-            return fail("Please add at least one dose time.");
+        const parsed = normalizeCurrentMedication(req.body || {});
+        if (parsed.error) {
+            return res.status(400).json({ success: false, message: parsed.error });
         }
 
         const result = await medicalRecordService.addMedicationRecord({
             patient_id: patientId,
-            medicine_id: medicineId,
-            medicine_name: medicineName,
-            dosage,
-            frequency,
-            route,
-            start_date: body.start_date,
-            end_date: body.end_date || null,
-            prescribed_by: prescribedBy,
-            instructions,
-            times: times.sort()
+            ...parsed.value
         });
 
         if (result.error === "NOT_FOUND") return res.status(404).json({ success: false, message: result.message });
@@ -915,6 +898,143 @@ const updateMedicationRecordStatus = async (req, res) => {
     }
 };
 
+
+// ---------------------------------------------------------------
+// HbA1c monitoring (patients with diabetes only)
+// ---------------------------------------------------------------
+const DIABETES_ONLY_MESSAGE = "HbA1c monitoring is available for patients with diabetes. Update your conditions in your profile if this is wrong.";
+
+
+// Friendly message when the HbA1c table has not been created yet (migration 12 not run)
+const hba1cError = (res, error, fallback) => {
+    if (error && error.code === "ER_NO_SUCH_TABLE") {
+        return res.status(500).json({
+            success: false,
+            message: "The HbA1c table is missing from your database. Run database/12_hba1c.sql in MySQL, then reload this page."
+        });
+    }
+    return res.status(500).json({ success: false, message: fallback });
+};
+
+// Validate the body of an add / update request
+const parseHba1cBody = (body = {}) => {
+    const value = Number(body.hba1c_value);
+    if (body.hba1c_value === "" || body.hba1c_value === null || body.hba1c_value === undefined || !Number.isFinite(value) || value < 3 || value > 20) {
+        return { error: "HbA1c must be a number between 3 and 20 (%)." };
+    }
+    if (!isValidDate(body.test_date)) return { error: "Please enter a valid test date." };
+    if (body.test_date > todayInKathmandu()) return { error: "The test date cannot be in the future." };
+    if (body.test_date < "1990-01-01") return { error: "The test date is not realistic." };
+
+    const labName = typeof body.lab_name === "string" ? body.lab_name.trim() : "";
+    const notes = typeof body.notes === "string" ? body.notes.trim() : "";
+    if (labName.length > 150) return { error: "Laboratory name cannot exceed 150 characters." };
+    if (notes.length > 2000) return { error: "Notes cannot exceed 2000 characters." };
+
+    let months = null;
+    if (body.next_test_months !== undefined && body.next_test_months !== null && body.next_test_months !== "") {
+        months = Number(body.next_test_months);
+        if (!Number.isInteger(months) || months < 1 || months > 12) {
+            return { error: "The time until the next test must be between 1 and 12 months." };
+        }
+    }
+
+    return {
+        value: {
+            hba1c_value: Math.round(value * 100) / 100,
+            test_date: body.test_date,
+            lab_name: labName || null,
+            next_test_months: months,
+            notes: notes || null
+        }
+    };
+};
+
+// Returns the patient id if the caller may use HbA1c for this patient, otherwise answers the request
+const authorizeHba1cAccess = async (req, res) => {
+    const patientId = await authorizePatientAccess(req, res);
+    if (!patientId) return null;
+    const status = await hba1cService.patientHasDiabetes(patientId);
+    if (!status.diabetes) {
+        res.status(403).json({ success: false, message: DIABETES_ONLY_MESSAGE });
+        return null;
+    }
+    return patientId;
+};
+
+const getHba1cOverview = async (req, res) => {
+    try {
+        const patientId = await authorizeHba1cAccess(req, res);
+        if (!patientId) return;
+        const data = await hba1cService.getOverview(patientId);
+        return res.status(200).json({ success: true, data });
+    } catch (error) {
+        console.error("HbA1c overview error:", error.message);
+        return hba1cError(res, error, "Failed to retrieve HbA1c records.");
+    }
+};
+
+const addHba1cRecord = async (req, res) => {
+    try {
+        const patientId = await authorizeHba1cAccess(req, res);
+        if (!patientId) return;
+
+        const parsed = parseHba1cBody(req.body);
+        if (parsed.error) return res.status(400).json({ success: false, message: parsed.error });
+
+        const result = await hba1cService.addRecord(patientId, parsed.value);
+        if (result.error === "DUPLICATE") {
+            return res.status(409).json({ success: false, message: "This HbA1c result is already recorded for that date." });
+        }
+        return res.status(201).json({ success: true, message: "HbA1c result saved.", data: result });
+    } catch (error) {
+        console.error("Add HbA1c error:", error.message);
+        return hba1cError(res, error, "Failed to save the HbA1c result.");
+    }
+};
+
+const updateHba1cRecord = async (req, res) => {
+    try {
+        const patientId = await authorizeHba1cAccess(req, res);
+        if (!patientId) return;
+
+        const hba1cId = Number(req.params.hba1cId);
+        if (!Number.isInteger(hba1cId) || hba1cId <= 0) {
+            return res.status(400).json({ success: false, message: "Invalid HbA1c record ID." });
+        }
+        const parsed = parseHba1cBody(req.body);
+        if (parsed.error) return res.status(400).json({ success: false, message: parsed.error });
+
+        const result = await hba1cService.updateRecord(patientId, hba1cId, parsed.value);
+        if (result.error === "NOT_FOUND") return res.status(404).json({ success: false, message: "HbA1c record not found." });
+        if (result.error === "DUPLICATE") {
+            return res.status(409).json({ success: false, message: "This HbA1c result is already recorded for that date." });
+        }
+        return res.status(200).json({ success: true, message: "HbA1c result updated." });
+    } catch (error) {
+        console.error("Update HbA1c error:", error.message);
+        return hba1cError(res, error, "Failed to update the HbA1c result.");
+    }
+};
+
+const deleteHba1cRecord = async (req, res) => {
+    try {
+        const patientId = await authorizeHba1cAccess(req, res);
+        if (!patientId) return;
+
+        const hba1cId = Number(req.params.hba1cId);
+        if (!Number.isInteger(hba1cId) || hba1cId <= 0) {
+            return res.status(400).json({ success: false, message: "Invalid HbA1c record ID." });
+        }
+        const deleted = await hba1cService.deleteRecord(patientId, hba1cId);
+        if (!deleted) return res.status(404).json({ success: false, message: "HbA1c record not found." });
+        return res.status(200).json({ success: true, message: "HbA1c result deleted." });
+    } catch (error) {
+        console.error("Delete HbA1c error:", error.message);
+        return hba1cError(res, error, "Failed to delete the HbA1c result.");
+    }
+};
+
 module.exports = {
     getGlucoseReadings,
     getBloodPressureReadings,
@@ -932,6 +1052,10 @@ module.exports = {
     downloadHealthReportPdf,
     getMedicineCatalog,
     addMedicationRecord,
-    updateMedicationRecordStatus
+    updateMedicationRecordStatus,
+    getHba1cOverview,
+    addHba1cRecord,
+    updateHba1cRecord,
+    deleteHba1cRecord
 };
 

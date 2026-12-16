@@ -57,8 +57,8 @@ export function ConditionSelector({ value, onChange }) {
     </label>
     {v.has_diabetes && <div className="diabetes-type" role="radiogroup" aria-label="Diabetes type">
       <span>Type of diabetes <b className="required">*</b></span>
-      <label className={`pill-option ${v.diabetes_type === "type_1" ? "selected" : ""}`}><input type="radio" name="diabetes_type" checked={v.diabetes_type === "type_1"} onChange={() => set({ diabetes_type: "type_1" })}/>Type 1</label>
-      <label className={`pill-option ${v.diabetes_type === "type_2" ? "selected" : ""}`}><input type="radio" name="diabetes_type" checked={v.diabetes_type === "type_2"} onChange={() => set({ diabetes_type: "type_2" })}/>Type 2</label>
+      {[["type_1","Type 1"],["type_2","Type 2"],["gestational","Gestational"],["unknown","Not sure"]].map(([key,label]) =>
+        <label key={key} className={`pill-option ${v.diabetes_type === key ? "selected" : ""}`}><input type="radio" name="diabetes_type" checked={v.diabetes_type === key} onChange={() => set({ diabetes_type: key })}/>{label}</label>)}
     </div>}
     <label className={`condition-card ${v.has_hypertension ? "selected" : ""}`}>
       <input type="checkbox" checked={Boolean(v.has_hypertension)} onChange={e => set({ has_hypertension: e.target.checked })}/>
@@ -71,7 +71,7 @@ export function ConditionSelector({ value, onChange }) {
 export function conditionLabels(c) {
   if (!c) return [];
   const out = [];
-  if (c.has_diabetes) out.push(c.diabetes_type === "type_1" ? "Type 1 diabetes" : c.diabetes_type === "type_2" ? "Type 2 diabetes" : "Diabetes");
+  if (c.has_diabetes) out.push({ type_1: "Type 1 diabetes", type_2: "Type 2 diabetes", gestational: "Gestational diabetes" }[c.diabetes_type] || "Diabetes");
   if (c.has_hypertension) out.push("Hypertension");
   return out;
 }
