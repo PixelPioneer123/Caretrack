@@ -1,0 +1,1080 @@
+DDInterID_A,Drug_A,DDInterID_B,Drug_B,Level
+DDInter513,Dexamethasone,DDInter582,Dolutegravir,Minor
+DDInter582,Dolutegravir,DDInter625,Elagolix,Minor
+DDInter582,Dolutegravir,DDInter1700,Somatrem,Minor
+DDInter1699,Somatotropin,DDInter582,Dolutegravir,Minor
+DDInter195,Betamethasone,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter513,Dexamethasone,Moderate
+DDInter1961,Zidovudine,DDInter747,Fludrocortisone,Moderate
+DDInter1961,Zidovudine,DDInter885,Hydrocortisone,Moderate
+DDInter1961,Zidovudine,DDInter1191,Methylprednisolone,Moderate
+DDInter1961,Zidovudine,DDInter1513,Prednisolone,Moderate
+DDInter1961,Zidovudine,DDInter1515,Prednisone,Moderate
+DDInter1961,Zidovudine,DDInter1855,Triamcinolone,Moderate
+DDInter195,Betamethasone,DDInter3,Abametapir (topical),Moderate
+DDInter381,Cinacalcet,DDInter3,Abametapir (topical),Moderate
+DDInter492,Deflazacort,DDInter3,Abametapir (topical),Moderate
+DDInter513,Dexamethasone,DDInter3,Abametapir (topical),Moderate
+DDInter595,Doxercalciferol,DDInter3,Abametapir (topical),Moderate
+DDInter747,Fludrocortisone,DDInter3,Abametapir (topical),Moderate
+DDInter885,Hydrocortisone,DDInter3,Abametapir (topical),Moderate
+DDInter1191,Methylprednisolone,DDInter3,Abametapir (topical),Moderate
+DDInter1351,Osilodrostat,DDInter3,Abametapir (topical),Moderate
+DDInter1394,Paricalcitol,DDInter3,Abametapir (topical),Moderate
+DDInter1513,Prednisolone,DDInter3,Abametapir (topical),Moderate
+DDInter1515,Prednisone,DDInter3,Abametapir (topical),Moderate
+DDInter1855,Triamcinolone,DDInter3,Abametapir (topical),Moderate
+DDInter513,Dexamethasone,DDInter7,Abemaciclib,Moderate
+DDInter625,Elagolix,DDInter7,Abemaciclib,Moderate
+DDInter1351,Osilodrostat,DDInter7,Abemaciclib,Moderate
+DDInter1700,Somatrem,DDInter7,Abemaciclib,Moderate
+DDInter1699,Somatotropin,DDInter7,Abemaciclib,Moderate
+DDInter8,Abiraterone,DDInter625,Elagolix,Moderate
+DDInter8,Abiraterone,DDInter1351,Osilodrostat,Moderate
+DDInter1375,Oxytocin,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1398,Pasireotide,Major
+DDInter8,Abiraterone,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter8,Abiraterone,Moderate
+DDInter1377,Paclitaxel,DDInter513,Dexamethasone,Moderate
+DDInter1377,Paclitaxel,DDInter625,Elagolix,Moderate
+DDInter1377,Paclitaxel,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter1377,Paclitaxel,Moderate
+DDInter195,Betamethasone,DDInter991,Isotretinoin,Moderate
+DDInter991,Isotretinoin,DDInter492,Deflazacort,Moderate
+DDInter991,Isotretinoin,DDInter513,Dexamethasone,Moderate
+DDInter885,Hydrocortisone,DDInter991,Isotretinoin,Moderate
+DDInter1191,Methylprednisolone,DDInter991,Isotretinoin,Moderate
+DDInter1513,Prednisolone,DDInter991,Isotretinoin,Moderate
+DDInter1515,Prednisone,DDInter991,Isotretinoin,Moderate
+DDInter991,Isotretinoin,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter991,Isotretinoin,Moderate
+DDInter1855,Triamcinolone,DDInter991,Isotretinoin,Moderate
+DDInter507,Desmopressin,DDInter722,Fentanyl,Moderate
+DDInter722,Fentanyl,DDInter513,Dexamethasone,Major
+DDInter722,Fentanyl,DDInter625,Elagolix,Major
+DDInter722,Fentanyl,DDInter1021,Lanreotide,Moderate
+DDInter1323,Octreotide,DDInter722,Fentanyl,Moderate
+DDInter722,Fentanyl,DDInter1351,Osilodrostat,Moderate
+DDInter1412,Pegvisomant,DDInter722,Fentanyl,Moderate
+DDInter722,Fentanyl,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter722,Fentanyl,Moderate
+DDInter513,Dexamethasone,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter625,Elagolix,Moderate
+DDInter1021,Lanreotide,DDInter9,Acalabrutinib,Moderate
+DDInter1323,Octreotide,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1351,Osilodrostat,Moderate
+DDInter1398,Pasireotide,DDInter9,Acalabrutinib,Moderate
+DDInter1700,Somatrem,DDInter9,Acalabrutinib,Moderate
+DDInter1699,Somatotropin,DDInter9,Acalabrutinib,Moderate
+DDInter11,Acarbose,DDInter195,Betamethasone,Moderate
+DDInter11,Acarbose,DDInter196,Betamethasone (topical),Minor
+DDInter11,Acarbose,DDInter445,Corticotropin,Moderate
+DDInter11,Acarbose,DDInter1782,Tetracosactide,Moderate
+DDInter11,Acarbose,DDInter492,Deflazacort,Moderate
+DDInter11,Acarbose,DDInter513,Dexamethasone,Moderate
+DDInter11,Acarbose,DDInter515,Dexamethasone (ophthalmic),Minor
+DDInter11,Acarbose,DDInter516,Dexamethasone (topical),Minor
+DDInter11,Acarbose,DDInter747,Fludrocortisone,Moderate
+DDInter11,Acarbose,DDInter885,Hydrocortisone,Moderate
+DDInter11,Acarbose,DDInter887,Hydrocortisone (topical),Minor
+DDInter11,Acarbose,DDInter1021,Lanreotide,Moderate
+DDInter11,Acarbose,DDInter1064,Levothyroxine,Moderate
+DDInter1074,Liothyronine,DDInter11,Acarbose,Moderate
+DDInter11,Acarbose,DDInter1191,Methylprednisolone,Moderate
+DDInter11,Acarbose,DDInter1192,Methylprednisolone (topical),Minor
+DDInter1323,Octreotide,DDInter11,Acarbose,Moderate
+DDInter11,Acarbose,DDInter1398,Pasireotide,Moderate
+DDInter1412,Pegvisomant,DDInter11,Acarbose,Moderate
+DDInter11,Acarbose,DDInter1513,Prednisolone,Moderate
+DDInter11,Acarbose,DDInter1515,Prednisone,Moderate
+DDInter1661,Sermorelin,DDInter11,Acarbose,Moderate
+DDInter11,Acarbose,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter11,Acarbose,Moderate
+DDInter11,Acarbose,DDInter1773,Tesamorelin,Moderate
+DDInter1800,Thyrotropin alfa,DDInter11,Acarbose,Moderate
+DDInter11,Acarbose,DDInter1855,Triamcinolone,Moderate
+DDInter11,Acarbose,DDInter1857,Triamcinolone (ophthalmic),Moderate
+DDInter11,Acarbose,DDInter1858,Triamcinolone (topical),Minor
+DDInter1066,Lidocaine,DDInter513,Dexamethasone,Minor
+DDInter1066,Lidocaine,DDInter625,Elagolix,Minor
+DDInter1066,Lidocaine,DDInter1021,Lanreotide,Moderate
+DDInter1323,Octreotide,DDInter1066,Lidocaine,Moderate
+DDInter1066,Lidocaine,DDInter1351,Osilodrostat,Moderate
+DDInter1066,Lidocaine,DDInter1398,Pasireotide,Moderate
+DDInter1066,Lidocaine,DDInter1700,Somatrem,Minor
+DDInter1699,Somatotropin,DDInter1066,Lidocaine,Minor
+DDInter1453,Phenylephrine,DDInter1064,Levothyroxine,Moderate
+DDInter1074,Liothyronine,DDInter1453,Phenylephrine,Moderate
+DDInter1375,Oxytocin,DDInter1453,Phenylephrine,Moderate
+DDInter195,Betamethasone,DDInter12,Acebutolol,Moderate
+DDInter12,Acebutolol,DDInter445,Corticotropin,Moderate
+DDInter12,Acebutolol,DDInter1782,Tetracosactide,Moderate
+DDInter12,Acebutolol,DDInter492,Deflazacort,Moderate
+DDInter12,Acebutolol,DDInter513,Dexamethasone,Moderate
+DDInter747,Fludrocortisone,DDInter12,Acebutolol,Moderate
+DDInter827,Glucagon,DDInter12,Acebutolol,Minor
+DDInter885,Hydrocortisone,DDInter12,Acebutolol,Moderate
+DDInter12,Acebutolol,DDInter1021,Lanreotide,Moderate
+DDInter1064,Levothyroxine,DDInter12,Acebutolol,Minor
+DDInter1074,Liothyronine,DDInter12,Acebutolol,Minor
+DDInter1170,Methimazole,DDInter12,Acebutolol,Moderate
+DDInter1191,Methylprednisolone,DDInter12,Acebutolol,Moderate
+DDInter1323,Octreotide,DDInter12,Acebutolol,Moderate
+DDInter12,Acebutolol,DDInter1398,Pasireotide,Moderate
+DDInter1513,Prednisolone,DDInter12,Acebutolol,Moderate
+DDInter1515,Prednisone,DDInter12,Acebutolol,Moderate
+DDInter1541,Propylthiouracil,DDInter12,Acebutolol,Moderate
+DDInter1855,Triamcinolone,DDInter12,Acebutolol,Moderate
+DDInter16,Acetohexamide,DDInter887,Hydrocortisone (topical),Minor
+DDInter887,Hydrocortisone (topical),DDInter36,Albiglutide,Minor
+DDInter887,Hydrocortisone (topical),DDInter51,Alogliptin,Minor
+DDInter887,Hydrocortisone (topical),DDInter280,Canagliflozin,Minor
+DDInter364,Chlorpropamide,DDInter887,Hydrocortisone (topical),Minor
+DDInter887,Hydrocortisone (topical),DDInter474,Dapagliflozin,Minor
+DDInter887,Hydrocortisone (topical),DDInter607,Dulaglutide,Minor
+DDInter887,Hydrocortisone (topical),DDInter636,Empagliflozin,Minor
+DDInter887,Hydrocortisone (topical),DDInter669,Ertugliflozin,Minor
+DDInter887,Hydrocortisone (topical),DDInter706,Exenatide,Minor
+DDInter825,Glimepiride,DDInter887,Hydrocortisone (topical),Minor
+DDInter887,Hydrocortisone (topical),DDInter826,Glipizide,Minor
+DDInter887,Hydrocortisone (topical),DDInter831,Glyburide,Minor
+DDInter934,Insulin human,DDInter887,Hydrocortisone (topical),Minor
+DDInter887,Hydrocortisone (topical),DDInter929,Insulin aspart (aspart),Minor
+DDInter887,Hydrocortisone (topical),DDInter928,Insulin aspart (aspart protamine),Minor
+DDInter887,Hydrocortisone (topical),DDInter930,Insulin degludec,Minor
+DDInter887,Hydrocortisone (topical),DDInter931,Insulin detemir,Minor
+DDInter932,Insulin glargine,DDInter887,Hydrocortisone (topical),Minor
+DDInter887,Hydrocortisone (topical),DDInter933,Insulin glulisine,Minor
+DDInter935,"Insulin human (inhalation, rapid acting)",DDInter887,Hydrocortisone (topical),Minor
+DDInter936,Insulin human (isophane),DDInter887,Hydrocortisone (topical),Minor
+DDInter940,Insulin lispro,DDInter887,Hydrocortisone (topical),Minor
+DDInter941,Insulin lispro (protamine),DDInter887,Hydrocortisone (topical),Minor
+DDInter937,Insulin human (regular),DDInter887,Hydrocortisone (topical),Minor
+DDInter939,Insulin human (zinc),DDInter887,Hydrocortisone (topical),Minor
+DDInter938,Insulin human (zinc extended),DDInter887,Hydrocortisone (topical),Minor
+DDInter887,Hydrocortisone (topical),DDInter1070,Linagliptin,Minor
+DDInter887,Hydrocortisone (topical),DDInter1077,Liraglutide,Minor
+DDInter887,Hydrocortisone (topical),DDInter1082,Lixisenatide,Minor
+DDInter1164,Metformin,DDInter887,Hydrocortisone (topical),Minor
+DDInter1217,Miglitol,DDInter887,Hydrocortisone (topical),Minor
+DDInter1269,Nateglinide,DDInter887,Hydrocortisone (topical),Minor
+DDInter887,Hydrocortisone (topical),DDInter1472,Pioglitazone,Minor
+DDInter887,Hydrocortisone (topical),DDInter1506,Pramlintide,Minor
+DDInter887,Hydrocortisone (topical),DDInter1581,Repaglinide,Minor
+DDInter1621,Rosiglitazone,DDInter887,Hydrocortisone (topical),Minor
+DDInter887,Hydrocortisone (topical),DDInter1646,Saxagliptin,Minor
+DDInter887,Hydrocortisone (topical),DDInter1660,Semaglutide,Minor
+DDInter887,Hydrocortisone (topical),DDInter1679,Sitagliptin,Minor
+DDInter887,Hydrocortisone (topical),DDInter1826,Tolazamide,Minor
+DDInter887,Hydrocortisone (topical),DDInter1828,Tolbutamide,Minor
+DDInter1881,Troglitazone,DDInter887,Hydrocortisone (topical),Minor
+DDInter381,Cinacalcet,DDInter556,Dihydrocodeine,Moderate
+DDInter507,Desmopressin,DDInter556,Dihydrocodeine,Moderate
+DDInter513,Dexamethasone,DDInter556,Dihydrocodeine,Moderate
+DDInter263,Caffeine,DDInter1351,Osilodrostat,Moderate
+DDInter1412,Pegvisomant,DDInter556,Dihydrocodeine,Moderate
+DDInter556,Dihydrocodeine,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter556,Dihydrocodeine,Moderate
+DDInter429,Codeine,DDInter381,Cinacalcet,Moderate
+DDInter507,Desmopressin,DDInter429,Codeine,Moderate
+DDInter429,Codeine,DDInter513,Dexamethasone,Moderate
+DDInter1412,Pegvisomant,DDInter429,Codeine,Moderate
+DDInter1064,Levothyroxine,DDInter985,Isometheptene,Moderate
+DDInter1074,Liothyronine,DDInter985,Isometheptene,Moderate
+DDInter1375,Oxytocin,DDInter985,Isometheptene,Moderate
+DDInter1841,Tramadol,DDInter381,Cinacalcet,Moderate
+DDInter507,Desmopressin,DDInter1841,Tramadol,Moderate
+DDInter1841,Tramadol,DDInter1351,Osilodrostat,Moderate
+DDInter1375,Oxytocin,DDInter1841,Tramadol,Moderate
+DDInter1841,Tramadol,DDInter1398,Pasireotide,Major
+DDInter1412,Pegvisomant,DDInter1841,Tramadol,Moderate
+DDInter195,Betamethasone,DDInter15,Acetazolamide,Moderate
+DDInter15,Acetazolamide,DDInter445,Corticotropin,Moderate
+DDInter15,Acetazolamide,DDInter1782,Tetracosactide,Moderate
+DDInter15,Acetazolamide,DDInter492,Deflazacort,Moderate
+DDInter15,Acetazolamide,DDInter513,Dexamethasone,Moderate
+DDInter747,Fludrocortisone,DDInter15,Acetazolamide,Moderate
+DDInter885,Hydrocortisone,DDInter15,Acetazolamide,Moderate
+DDInter15,Acetazolamide,DDInter1191,Methylprednisolone,Moderate
+DDInter15,Acetazolamide,DDInter1513,Prednisolone,Moderate
+DDInter1515,Prednisone,DDInter15,Acetazolamide,Moderate
+DDInter1855,Triamcinolone,DDInter15,Acetazolamide,Moderate
+DDInter712,Famotidine,DDInter1351,Osilodrostat,Moderate
+DDInter1375,Oxytocin,DDInter712,Famotidine,Moderate
+DDInter712,Famotidine,DDInter1398,Pasireotide,Moderate
+DDInter1064,Levothyroxine,DDInter1559,Rabeprazole,Moderate
+DDInter1074,Liothyronine,DDInter1559,Rabeprazole,Moderate
+DDInter1559,Rabeprazole,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter1559,Rabeprazole,Moderate
+DDInter195,Betamethasone,DDInter776,Formoterol,Minor
+DDInter776,Formoterol,DDInter445,Corticotropin,Minor
+DDInter776,Formoterol,DDInter1782,Tetracosactide,Minor
+DDInter776,Formoterol,DDInter513,Dexamethasone,Minor
+DDInter747,Fludrocortisone,DDInter776,Formoterol,Minor
+DDInter885,Hydrocortisone,DDInter776,Formoterol,Minor
+DDInter1191,Methylprednisolone,DDInter776,Formoterol,Minor
+DDInter776,Formoterol,DDInter1351,Osilodrostat,Moderate
+DDInter1375,Oxytocin,DDInter776,Formoterol,Moderate
+DDInter776,Formoterol,DDInter1398,Pasireotide,Moderate
+DDInter1513,Prednisolone,DDInter776,Formoterol,Minor
+DDInter1515,Prednisone,DDInter776,Formoterol,Minor
+DDInter1855,Triamcinolone,DDInter776,Formoterol,Minor
+DDInter1064,Levothyroxine,DDInter1545,Pseudoephedrine,Moderate
+DDInter1074,Liothyronine,DDInter1545,Pseudoephedrine,Moderate
+DDInter1375,Oxytocin,DDInter1545,Pseudoephedrine,Moderate
+DDInter195,Betamethasone,DDInter1010,Ketorolac,Moderate
+DDInter1010,Ketorolac,DDInter492,Deflazacort,Moderate
+DDInter507,Desmopressin,DDInter1010,Ketorolac,Moderate
+DDInter1010,Ketorolac,DDInter513,Dexamethasone,Moderate
+DDInter1010,Ketorolac,DDInter747,Fludrocortisone,Moderate
+DDInter1010,Ketorolac,DDInter885,Hydrocortisone,Moderate
+DDInter1010,Ketorolac,DDInter1191,Methylprednisolone,Moderate
+DDInter1010,Ketorolac,DDInter1501,Potassium perchlorate,Moderate
+DDInter1010,Ketorolac,DDInter1513,Prednisolone,Moderate
+DDInter1010,Ketorolac,DDInter1515,Prednisone,Moderate
+DDInter1010,Ketorolac,DDInter1855,Triamcinolone,Moderate
+DDInter1010,Ketorolac,DDInter1857,Triamcinolone (ophthalmic),Moderate
+DDInter1011,Ketorolac (ophthalmic),DDInter515,Dexamethasone (ophthalmic),Moderate
+DDInter1011,Ketorolac (ophthalmic),DDInter1514,Prednisolone (ophthalmic),Moderate
+DDInter1011,Ketorolac (ophthalmic),DDInter1599,Rimexolone (ophthalmic),Moderate
+DDInter195,Betamethasone,DDInter415,Clostridium tetani toxoid antigen (formaldehyde inactivated),Moderate
+DDInter445,Corticotropin,DDInter415,Clostridium tetani toxoid antigen (formaldehyde inactivated),Moderate
+DDInter1782,Tetracosactide,DDInter415,Clostridium tetani toxoid antigen (formaldehyde inactivated),Moderate
+DDInter415,Clostridium tetani toxoid antigen (formaldehyde inactivated),DDInter492,Deflazacort,Moderate
+DDInter513,Dexamethasone,DDInter415,Clostridium tetani toxoid antigen (formaldehyde inactivated),Moderate
+DDInter747,Fludrocortisone,DDInter415,Clostridium tetani toxoid antigen (formaldehyde inactivated),Moderate
+DDInter885,Hydrocortisone,DDInter415,Clostridium tetani toxoid antigen (formaldehyde inactivated),Moderate
+DDInter1191,Methylprednisolone,DDInter415,Clostridium tetani toxoid antigen (formaldehyde inactivated),Moderate
+DDInter1513,Prednisolone,DDInter415,Clostridium tetani toxoid antigen (formaldehyde inactivated),Moderate
+DDInter1515,Prednisone,DDInter415,Clostridium tetani toxoid antigen (formaldehyde inactivated),Moderate
+DDInter1855,Triamcinolone,DDInter415,Clostridium tetani toxoid antigen (formaldehyde inactivated),Moderate
+DDInter1857,Triamcinolone (ophthalmic),DDInter415,Clostridium tetani toxoid antigen (formaldehyde inactivated),Moderate
+DDInter195,Betamethasone,DDInter1291,Nifedipine,Moderate
+DDInter1291,Nifedipine,DDInter445,Corticotropin,Moderate
+DDInter1291,Nifedipine,DDInter1782,Tetracosactide,Moderate
+DDInter1291,Nifedipine,DDInter492,Deflazacort,Moderate
+DDInter1291,Nifedipine,DDInter513,Dexamethasone,Moderate
+DDInter747,Fludrocortisone,DDInter1291,Nifedipine,Moderate
+DDInter885,Hydrocortisone,DDInter1291,Nifedipine,Moderate
+DDInter1291,Nifedipine,DDInter1021,Lanreotide,Moderate
+DDInter1191,Methylprednisolone,DDInter1291,Nifedipine,Moderate
+DDInter1323,Octreotide,DDInter1291,Nifedipine,Moderate
+DDInter1291,Nifedipine,DDInter1351,Osilodrostat,Moderate
+DDInter1291,Nifedipine,DDInter1398,Pasireotide,Moderate
+DDInter1513,Prednisolone,DDInter1291,Nifedipine,Moderate
+DDInter1515,Prednisone,DDInter1291,Nifedipine,Moderate
+DDInter1291,Nifedipine,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter1291,Nifedipine,Moderate
+DDInter1855,Triamcinolone,DDInter1291,Nifedipine,Moderate
+DDInter27,Adalimumab,DDInter195,Betamethasone,Major
+DDInter27,Adalimumab,DDInter445,Corticotropin,Major
+DDInter27,Adalimumab,DDInter1782,Tetracosactide,Major
+DDInter27,Adalimumab,DDInter492,Deflazacort,Major
+DDInter27,Adalimumab,DDInter513,Dexamethasone,Major
+DDInter27,Adalimumab,DDInter747,Fludrocortisone,Major
+DDInter27,Adalimumab,DDInter885,Hydrocortisone,Major
+DDInter27,Adalimumab,DDInter1191,Methylprednisolone,Major
+DDInter27,Adalimumab,DDInter1513,Prednisolone,Major
+DDInter27,Adalimumab,DDInter1515,Prednisone,Major
+DDInter27,Adalimumab,DDInter1855,Triamcinolone,Major
+DDInter27,Adalimumab,DDInter1857,Triamcinolone (ophthalmic),Major
+DDInter31,Adenosine,DDInter1021,Lanreotide,Moderate
+DDInter1323,Octreotide,DDInter31,Adenosine,Moderate
+DDInter31,Adenosine,DDInter1351,Osilodrostat,Moderate
+DDInter1375,Oxytocin,DDInter31,Adenosine,Moderate
+DDInter31,Adenosine,DDInter1398,Pasireotide,Major
+DDInter1848,Trastuzumab emtansine,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter1848,Trastuzumab emtansine,Moderate
+DDInter507,Desmopressin,DDInter652,Epinephrine,Moderate
+DDInter1064,Levothyroxine,DDInter652,Epinephrine,Moderate
+DDInter1074,Liothyronine,DDInter652,Epinephrine,Moderate
+DDInter1375,Oxytocin,DDInter652,Epinephrine,Moderate
+DDInter195,Betamethasone,DDInter900,Ibuprofen,Moderate
+DDInter900,Ibuprofen,DDInter492,Deflazacort,Moderate
+DDInter507,Desmopressin,DDInter900,Ibuprofen,Moderate
+DDInter900,Ibuprofen,DDInter513,Dexamethasone,Moderate
+DDInter747,Fludrocortisone,DDInter900,Ibuprofen,Moderate
+DDInter885,Hydrocortisone,DDInter900,Ibuprofen,Moderate
+DDInter1191,Methylprednisolone,DDInter900,Ibuprofen,Moderate
+DDInter900,Ibuprofen,DDInter1501,Potassium perchlorate,Moderate
+DDInter1513,Prednisolone,DDInter900,Ibuprofen,Moderate
+DDInter1515,Prednisone,DDInter900,Ibuprofen,Moderate
+DDInter1855,Triamcinolone,DDInter900,Ibuprofen,Moderate
+DDInter1857,Triamcinolone (ophthalmic),DDInter900,Ibuprofen,Moderate
+DDInter507,Desmopressin,DDInter749,Flunisolide,Major
+DDInter513,Dexamethasone,DDInter32,Afatinib,Moderate
+DDInter32,Afatinib,DDInter625,Elagolix,Moderate
+DDInter195,Betamethasone,DDInter692,Ethinylestradiol,Moderate
+DDInter692,Ethinylestradiol,DDInter445,Corticotropin,Moderate
+DDInter692,Ethinylestradiol,DDInter1782,Tetracosactide,Moderate
+DDInter692,Ethinylestradiol,DDInter492,Deflazacort,Moderate
+DDInter692,Ethinylestradiol,DDInter513,Dexamethasone,Moderate
+DDInter692,Ethinylestradiol,DDInter625,Elagolix,Moderate
+DDInter747,Fludrocortisone,DDInter692,Ethinylestradiol,Moderate
+DDInter885,Hydrocortisone,DDInter692,Ethinylestradiol,Moderate
+DDInter1064,Levothyroxine,DDInter692,Ethinylestradiol,Moderate
+DDInter1074,Liothyronine,DDInter692,Ethinylestradiol,Moderate
+DDInter1191,Methylprednisolone,DDInter692,Ethinylestradiol,Moderate
+DDInter1513,Prednisolone,DDInter692,Ethinylestradiol,Moderate
+DDInter1515,Prednisone,DDInter692,Ethinylestradiol,Moderate
+DDInter1061,Levonorgestrel,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter692,Ethinylestradiol,Moderate
+DDInter1855,Triamcinolone,DDInter692,Ethinylestradiol,Moderate
+DDInter1857,Triamcinolone (ophthalmic),DDInter692,Ethinylestradiol,Moderate
+DDInter16,Acetohexamide,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter867,Human adenovirus e serotype 4 strain cl-68578 antigen,Moderate
+DDInter885,Hydrocortisone,DDInter36,Albiglutide,Moderate
+DDInter885,Hydrocortisone,DDInter1632,Salbutamol,Minor
+DDInter38,Aldesleukin,DDInter885,Hydrocortisone,Moderate
+DDInter40,Alefacept,DDInter885,Hydrocortisone,Moderate
+DDInter41,Alemtuzumab,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter46,Aliskiren,Moderate
+DDInter885,Hydrocortisone,DDInter51,Alogliptin,Moderate
+DDInter885,Hydrocortisone,DDInter58,Aluminum hydroxide,Minor
+DDInter885,Hydrocortisone,DDInter61,Ambenonium,Moderate
+DDInter885,Hydrocortisone,DDInter64,Amifampridine,Moderate
+DDInter68,Amiloride,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter74,Aminophylline,Moderate
+DDInter885,Hydrocortisone,DDInter76,Amiodarone,Major
+DDInter885,Hydrocortisone,DDInter77,Amisulpride,Moderate
+DDInter79,Amlodipine,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter81,Amobarbital,Moderate
+DDInter85,Amphotericin B,DDInter885,Hydrocortisone,Moderate
+DDInter86,Amphotericin B (cholesteryl sulfate),DDInter885,Hydrocortisone,Moderate
+DDInter87,Amphotericin B (lipid complex),DDInter885,Hydrocortisone,Moderate
+DDInter88,Amphotericin B (liposomal),DDInter885,Hydrocortisone,Moderate
+DDInter90,Amprenavir,DDInter885,Hydrocortisone,Moderate
+DDInter94,Anakinra,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter98,Anisindione,Moderate
+DDInter885,Hydrocortisone,DDInter100,Anthrax vaccine,Moderate
+DDInter885,Hydrocortisone,DDInter107,Apalutamide,Moderate
+DDInter112,Aprepitant,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter116,Arformoterol,Minor
+DDInter885,Hydrocortisone,DDInter119,Armodafinil,Minor
+DDInter885,Hydrocortisone,DDInter120,Arsenic trioxide,Major
+DDInter885,Hydrocortisone,DDInter126,Asparaginase Erwinia chrysanthemi,Moderate
+DDInter127,Asparaginase Escherichia coli,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter20,Acetylsalicylic acid,Moderate
+DDInter885,Hydrocortisone,DDInter129,Atazanavir,Moderate
+DDInter130,Atenolol,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter131,Atezolizumab,Moderate
+DDInter885,Hydrocortisone,DDInter156,Azilsartan medoxomil,Moderate
+DDInter885,Hydrocortisone,DDInter165,Baricitinib,Major
+DDInter885,Hydrocortisone,DDInter160,Bacillus calmette-guerin substrain tice live antigen,Major
+DDInter885,Hydrocortisone,DDInter176,Bempedoic acid,Major
+DDInter177,Benazepril,DDInter885,Hydrocortisone,Moderate
+DDInter179,Bendroflumethiazide,DDInter885,Hydrocortisone,Moderate
+DDInter188,Benzthiazide,DDInter885,Hydrocortisone,Moderate
+DDInter197,Betaxolol,DDInter885,Hydrocortisone,Moderate
+DDInter202,Bexarotene,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter206,Bifidobacterium longum infantis,Moderate
+DDInter885,Hydrocortisone,DDInter212,Bisacodyl,Moderate
+DDInter216,Bisoprolol,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter221,Boceprevir,Moderate
+DDInter223,Bosentan,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter241,Bromfenac,Moderate
+DDInter885,Hydrocortisone,DDInter248,Bumetanide,Moderate
+DDInter885,Hydrocortisone,DDInter252,Bupropion,Major
+DDInter256,Butabarbital,DDInter885,Hydrocortisone,Moderate
+DDInter257,Butalbital,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter264,Calaspargase pegol,Moderate
+DDInter885,Hydrocortisone,DDInter271,Calcium carbonate,Minor
+DDInter885,Hydrocortisone,DDInter280,Canagliflozin,Moderate
+DDInter885,Hydrocortisone,DDInter281,Canakinumab,Moderate
+DDInter885,Hydrocortisone,DDInter282,Candida albicans,Moderate
+DDInter288,Capreomycin,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter292,Captopril,Moderate
+DDInter293,Carbamazepine,DDInter885,Hydrocortisone,Moderate
+DDInter303,Carteolol,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter305,Carvedilol,Moderate
+DDInter885,Hydrocortisone,DDInter787,Frangula purshiana bark,Moderate
+DDInter885,Hydrocortisone,DDInter307,Castor oil,Moderate
+DDInter336,Celecoxib,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter337,Cemiplimab,Moderate
+DDInter885,Hydrocortisone,DDInter338,Cenobamate,Moderate
+DDInter885,Hydrocortisone,DDInter340,Ceritinib,Moderate
+DDInter885,Hydrocortisone,DDInter342,Certolizumab pegol,Major
+DDInter885,Hydrocortisone,DDInter360,Chlorothiazide,Moderate
+DDInter363,Chlorpromazine,DDInter885,Hydrocortisone,Moderate
+DDInter364,Chlorpropamide,DDInter885,Hydrocortisone,Moderate
+DDInter365,Chlorthalidone,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1931,Vibrio cholerae CVD 103-HgR strain live antigen,Moderate
+DDInter885,Hydrocortisone,DDInter1932,Vibrio cholerae CVD 103-HgR strain live antigen (live),Moderate
+DDInter885,Hydrocortisone,DDInter368,Cholestyramine,Moderate
+DDInter885,Hydrocortisone,DDInter370,Choline salicylate,Moderate
+DDInter885,Hydrocortisone,DDInter383,Cinoxacin,Major
+DDInter384,Ciprofloxacin,DDInter885,Hydrocortisone,Major
+DDInter387,Cisplatin,DDInter885,Hydrocortisone,Moderate
+DDInter392,Cladribine,DDInter885,Hydrocortisone,Major
+DDInter885,Hydrocortisone,DDInter393,Clarithromycin,Moderate
+DDInter885,Hydrocortisone,DDInter396,Clevidipine,Moderate
+DDInter412,Clonidine,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter424,Cobicistat,Moderate
+DDInter885,Hydrocortisone,DDInter428,Coccidioides immitis spherule,Moderate
+DDInter885,Hydrocortisone,DDInter432,Colesevelam,Moderate
+DDInter433,Colestipol,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter438,Conivaptan,Moderate
+DDInter439,Conjugated estrogens,DDInter885,Hydrocortisone,Moderate
+DDInter440,Conjugated estrogens (topical),DDInter885,Hydrocortisone,Moderate
+DDInter458,Cyclosporine,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter462,Dabrafenib,Moderate
+DDInter885,Hydrocortisone,DDInter474,Dapagliflozin,Moderate
+DDInter885,Hydrocortisone,DDInter482,Darunavir,Moderate
+DDInter885,Hydrocortisone,DDInter484,Dasatinib,Moderate
+DDInter885,Hydrocortisone,DDInter488,Deferasirox,Major
+DDInter885,Hydrocortisone,DDInter495,Delafloxacin,Major
+DDInter496,Delavirdine,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter500,Denosumab,Moderate
+DDInter885,Hydrocortisone,DDInter502,Deserpidine,Moderate
+DDInter885,Hydrocortisone,DDInter505,Desirudin,Major
+DDInter507,Desmopressin,DDInter885,Hydrocortisone,Major
+DDInter885,Hydrocortisone,DDInter535,Diazoxide,Moderate
+DDInter885,Hydrocortisone,DDInter540,Diclofenamide,Moderate
+DDInter537,Diclofenac,DDInter885,Hydrocortisone,Moderate
+DDInter542,Dicoumarol,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter545,Dienestrol (topical),Moderate
+DDInter548,Diethylstilbestrol,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter551,Diflunisal,Moderate
+DDInter885,Hydrocortisone,DDInter553,Digitoxin,Moderate
+DDInter554,Digoxin,DDInter885,Hydrocortisone,Moderate
+DDInter561,Diltiazem,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter564,Dimethyl fumarate,Moderate
+DDInter885,Hydrocortisone,DDInter568,Dinutuximab,Major
+DDInter885,Hydrocortisone,DDInter574,Diroximel fumarate,Moderate
+DDInter575,Disopyramide,DDInter885,Hydrocortisone,Moderate
+DDInter580,Dofetilide,DDInter885,Hydrocortisone,Major
+DDInter885,Hydrocortisone,DDInter590,Doxacurium,Moderate
+DDInter592,Doxazosin,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter602,Dronedarone,Major
+DDInter603,Droperidol,DDInter885,Hydrocortisone,Major
+DDInter885,Hydrocortisone,DDInter607,Dulaglutide,Moderate
+DDInter885,Hydrocortisone,DDInter610,Durvalumab,Moderate
+DDInter885,Hydrocortisone,DDInter612,Duvelisib,Moderate
+DDInter885,Hydrocortisone,DDInter614,Echinacea,Minor
+DDInter885,Hydrocortisone,DDInter622,Edrophonium,Moderate
+DDInter623,Efalizumab,DDInter885,Hydrocortisone,Moderate
+DDInter624,Efavirenz,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter636,Empagliflozin,Moderate
+DDInter638,Enalapril,DDInter885,Hydrocortisone,Moderate
+DDInter644,Enoxacin,DDInter885,Hydrocortisone,Major
+DDInter885,Hydrocortisone,DDInter649,Enzalutamide,Moderate
+DDInter656,Eplerenone,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter658,Eprosartan,Moderate
+DDInter885,Hydrocortisone,DDInter669,Ertugliflozin,Moderate
+DDInter670,Erythromycin,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter678,Esterified estrogens,Moderate
+DDInter885,Hydrocortisone,DDInter679,Estradiol,Moderate
+DDInter885,Hydrocortisone,DDInter680,Estradiol (topical),Moderate
+DDInter885,Hydrocortisone,DDInter681,Estramustine,Moderate
+DDInter682,Estrone,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter683,Estrone sulfate,Moderate
+DDInter885,Hydrocortisone,DDInter684,Estrone sulfate (topical),Moderate
+DDInter687,Etanercept,DDInter885,Hydrocortisone,Major
+DDInter885,Hydrocortisone,DDInter686,Etacrynic acid,Moderate
+DDInter885,Hydrocortisone,DDInter696,Ethotoin,Moderate
+DDInter885,Hydrocortisone,DDInter699,Etodolac,Moderate
+DDInter885,Hydrocortisone,DDInter703,Etravirine,Moderate
+DDInter885,Hydrocortisone,DDInter706,Exenatide,Moderate
+DDInter885,Hydrocortisone,DDInter714,Fedratinib,Moderate
+DDInter885,Hydrocortisone,DDInter716,Felodipine,Moderate
+DDInter885,Hydrocortisone,DDInter720,Fenoldopam,Moderate
+DDInter721,Fenoprofen,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter737,Fingolimod,Major
+DDInter743,Fluconazole,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter759,Fluoxymesterone,Moderate
+DDInter760,Fluphenazine,DDInter885,Hydrocortisone,Moderate
+DDInter763,Flurbiprofen,DDInter885,Hydrocortisone,Moderate
+DDInter770,Fluvoxamine,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter777,Fosamprenavir,Moderate
+DDInter885,Hydrocortisone,DDInter778,Fosaprepitant,Moderate
+DDInter779,Foscarnet,DDInter885,Hydrocortisone,Moderate
+DDInter781,Fosinopril,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter783,Fosphenytoin,Moderate
+DDInter885,Hydrocortisone,DDInter785,Fostamatinib,Moderate
+DDInter790,Furosemide,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter803,Gallium chloride Ga-67,Moderate
+DDInter885,Hydrocortisone,DDInter809,Gatifloxacin,Major
+DDInter885,Hydrocortisone,DDInter813,Gemifloxacin,Major
+DDInter825,Glimepiride,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter826,Glipizide,Moderate
+DDInter885,Hydrocortisone,DDInter831,Glyburide,Moderate
+DDInter885,Hydrocortisone,DDInter832,Glycerin,Moderate
+DDInter885,Hydrocortisone,DDInter833,Glycerol phenylbutyrate,Moderate
+DDInter885,Hydrocortisone,DDInter837,Golimumab,Major
+DDInter842,Grepafloxacin,DDInter885,Hydrocortisone,Major
+DDInter844,Guanabenz,DDInter885,Hydrocortisone,Moderate
+DDInter845,Guanadrel,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter846,Guanethidine,Moderate
+DDInter885,Hydrocortisone,DDInter847,Guanfacine,Moderate
+DDInter853,Haloperidol,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter858,Hepatitis A Vaccine,Moderate
+DDInter885,Hydrocortisone,DDInter860,Hepatitis B Vaccine (Recombinant),Moderate
+DDInter885,Hydrocortisone,DDInter875,Human papillomavirus type 11 L1 capsid protein antigen,Moderate
+DDInter885,Hydrocortisone,DDInter881,Hyaluronidase,Minor
+DDInter885,Hydrocortisone,DDInter882,Hydralazine,Moderate
+DDInter885,Hydrocortisone,DDInter883,Hydrochlorothiazide,Moderate
+DDInter885,Hydrocortisone,DDInter889,Hydroflumethiazide,Moderate
+DDInter885,Hydrocortisone,DDInter905,Idelalisib,Moderate
+DDInter909,Imatinib,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter915,Indacaterol,Minor
+DDInter885,Hydrocortisone,DDInter916,Indapamide,Moderate
+DDInter917,Indinavir,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter918,Indium In-111 oxyquinoline,Moderate
+DDInter921,Indomethacin,DDInter885,Hydrocortisone,Moderate
+DDInter923,Infliximab,DDInter885,Hydrocortisone,Major
+DDInter885,Hydrocortisone,DDInter924,Influenza A virus A/California/7/2009 (H1N1)-like antigen (propiolactone inactivated),Moderate
+DDInter885,Hydrocortisone,DDInter925,Influenza A virus A/Vietnam/1194/2004 (H5N1) antigen (formaldehyde inactivated),Moderate
+DDInter934,Insulin human,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter929,Insulin aspart (aspart),Moderate
+DDInter885,Hydrocortisone,DDInter928,Insulin aspart (aspart protamine),Moderate
+DDInter885,Hydrocortisone,DDInter930,Insulin degludec,Moderate
+DDInter885,Hydrocortisone,DDInter931,Insulin detemir,Moderate
+DDInter932,Insulin glargine,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter933,Insulin glulisine,Moderate
+DDInter935,"Insulin human (inhalation, rapid acting)",DDInter885,Hydrocortisone,Moderate
+DDInter936,Insulin human (isophane),DDInter885,Hydrocortisone,Moderate
+DDInter940,Insulin lispro,DDInter885,Hydrocortisone,Moderate
+DDInter941,Insulin lispro (protamine),DDInter885,Hydrocortisone,Moderate
+DDInter937,Insulin human (regular),DDInter885,Hydrocortisone,Moderate
+DDInter939,Insulin human (zinc),DDInter885,Hydrocortisone,Moderate
+DDInter938,Insulin human (zinc extended),DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter960,Iohexol,Major
+DDInter885,Hydrocortisone,DDInter961,Iopamidol,Major
+DDInter885,Hydrocortisone,DDInter969,Ipilimumab,Moderate
+DDInter885,Hydrocortisone,DDInter972,Irbesartan,Moderate
+DDInter885,Hydrocortisone,DDInter980,Isavuconazonium,Moderate
+DDInter982,Isoetharine,DDInter885,Hydrocortisone,Minor
+DDInter885,Hydrocortisone,DDInter986,Isoniazid,Minor
+DDInter885,Hydrocortisone,DDInter987,Isoprenaline,Minor
+DDInter993,Isradipine,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter995,Itraconazole,Moderate
+DDInter885,Hydrocortisone,DDInter997,Ivacaftor,Moderate
+DDInter885,Hydrocortisone,DDInter1008,Ketoconazole,Moderate
+DDInter885,Hydrocortisone,DDInter1009,Ketoprofen,Moderate
+DDInter1013,Labetalol,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1016,Lactitol,Moderate
+DDInter885,Hydrocortisone,DDInter1017,Lactobacillus acidophilus,Moderate
+DDInter1018,Lactulose,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1024,Lapatinib,Moderate
+DDInter885,Hydrocortisone,DDInter1026,Larotrectinib,Moderate
+DDInter885,Hydrocortisone,DDInter1032,Lefamulin,Moderate
+DDInter885,Hydrocortisone,DDInter1033,Leflunomide,Major
+DDInter885,Hydrocortisone,DDInter1039,Letermovir,Moderate
+DDInter885,Hydrocortisone,DDInter1063,Levosalbutamol,Minor
+DDInter885,Hydrocortisone,DDInter1045,Levamlodipine,Moderate
+DDInter885,Hydrocortisone,DDInter1055,Levofloxacin,Major
+DDInter885,Hydrocortisone,DDInter1065,Licorice,Moderate
+DDInter885,Hydrocortisone,DDInter1070,Linagliptin,Moderate
+DDInter885,Hydrocortisone,DDInter1077,Liraglutide,Moderate
+DDInter1079,Lisinopril,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1082,Lixisenatide,Moderate
+DDInter885,Hydrocortisone,DDInter1084,Lomefloxacin,Major
+DDInter885,Hydrocortisone,DDInter1087,Lonafarnib,Moderate
+DDInter885,Hydrocortisone,DDInter1094,Lorlatinib,Moderate
+DDInter1095,Losartan,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1106,Lusutrombopag,Moderate
+DDInter1109,Lyme disease vaccine (recombinant OspA),DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1110,Macimorelin,Moderate
+DDInter885,Hydrocortisone,DDInter1112,Magaldrate,Minor
+DDInter885,Hydrocortisone,DDInter1115,Magnesium citrate,Moderate
+DDInter885,Hydrocortisone,DDInter1118,Magnesium hydroxide,Moderate
+DDInter885,Hydrocortisone,DDInter1119,Magnesium oxide,Minor
+DDInter1120,Magnesium sulfate,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1127,Measles virus vaccine live attenuated,Major
+DDInter885,Hydrocortisone,DDInter1135,Meclofenamic acid,Moderate
+DDInter885,Hydrocortisone,DDInter1139,Mefenamic acid,Moderate
+DDInter885,Hydrocortisone,DDInter1143,Meloxicam,Moderate
+DDInter885,Hydrocortisone,DDInter1147,Meningococcal polysaccharide vaccine group C,Moderate
+DDInter1152,Mephenytoin,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1190,Methylphenobarbital,Moderate
+DDInter885,Hydrocortisone,DDInter1346,Orciprenaline,Minor
+DDInter1164,Metformin,DDInter885,Hydrocortisone,Moderate
+DDInter1167,Methazolamide,DDInter885,Hydrocortisone,Moderate
+DDInter1174,Methotrexate,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1185,Methyldopa,Moderate
+DDInter885,Hydrocortisone,DDInter1193,Methyltestosterone,Moderate
+DDInter885,Hydrocortisone,DDInter1198,Metocurine,Moderate
+DDInter1199,Metolazone,DDInter885,Hydrocortisone,Moderate
+DDInter1200,Metoprolol,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1215,Mifepristone,Major
+DDInter1217,Miglitol,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1223,Mineral oil,Moderate
+DDInter1226,Minoxidil,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1235,Mivacurium,Moderate
+DDInter885,Hydrocortisone,DDInter1236,Modafinil,Minor
+DDInter1237,Moexipril,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1240,Monomethyl fumarate,Moderate
+DDInter1247,Moxifloxacin,DDInter885,Hydrocortisone,Major
+DDInter885,Hydrocortisone,DDInter1248,Mumps virus strain B level jeryl lynn live antigen,Major
+DDInter1254,Nabumetone,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1255,Nadolol,Moderate
+DDInter885,Hydrocortisone,DDInter1259,Nalidixic acid,Major
+DDInter885,Hydrocortisone,DDInter1262,Naloxone,Minor
+DDInter885,Hydrocortisone,DDInter1266,Naproxen,Moderate
+DDInter1268,Natalizumab,DDInter885,Hydrocortisone,Major
+DDInter1269,Nateglinide,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1271,Nebivolol,Moderate
+DDInter885,Hydrocortisone,DDInter1274,Nefazodone,Moderate
+DDInter1276,Nelfinavir,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1279,Neostigmine,Moderate
+DDInter1287,Nicardipine,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1293,Nilotinib,Moderate
+DDInter1298,Nisoldipine,DDInter885,Hydrocortisone,Moderate
+DDInter1305,Nitroprusside,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1308,Nivolumab,Moderate
+DDInter885,Hydrocortisone,DDInter1313,Norfloxacin,Major
+DDInter885,Hydrocortisone,DDInter1321,Ocrelizumab,Moderate
+DDInter885,Hydrocortisone,DDInter1325,Ofloxacin,Major
+DDInter1330,Olmesartan,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1335,Omacetaxine mepesuccinate,Moderate
+DDInter1357,Oxandrolone,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1358,Oxaprozin,Moderate
+DDInter885,Hydrocortisone,DDInter1360,Oxcarbazepine,Moderate
+DDInter885,Hydrocortisone,DDInter1371,Oxymetholone,Moderate
+DDInter885,Hydrocortisone,DDInter1376,Ozanimod,Major
+DDInter885,Hydrocortisone,DDInter1381,Paliperidone,Moderate
+DDInter885,Hydrocortisone,DDInter1385,Pancuronium,Moderate
+DDInter885,Hydrocortisone,DDInter1399,Patiromer,Moderate
+DDInter1404,Pegaspargase,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1413,Pembrolizumab,Moderate
+DDInter885,Hydrocortisone,DDInter1417,Penbutolol,Moderate
+DDInter1423,Pentobarbital,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1431,Perindopril,Moderate
+DDInter885,Hydrocortisone,DDInter1442,Phenobarbital,Moderate
+DDInter885,Hydrocortisone,DDInter1443,Phenolphthalein,Moderate
+DDInter885,Hydrocortisone,DDInter1451,Phenylbutazone,Moderate
+DDInter1460,Phenytoin,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1470,Pimozide,Major
+DDInter885,Hydrocortisone,DDInter1471,Pindolol,Moderate
+DDInter885,Hydrocortisone,DDInter1472,Pioglitazone,Moderate
+DDInter885,Hydrocortisone,DDInter1473,Pipecuronium,Moderate
+DDInter885,Hydrocortisone,DDInter1476,Pirbuterol,Minor
+DDInter1478,Piroxicam,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1480,Pitolisant,Moderate
+DDInter885,Hydrocortisone,DDInter1486,Poliovirus type 1 antigen (formaldehyde inactivated),Moderate
+DDInter885,Hydrocortisone,DDInter1488,Polyethylene glycol (3350),Moderate
+DDInter885,Hydrocortisone,DDInter1490,Polythiazide,Moderate
+DDInter885,Hydrocortisone,DDInter1494,Posaconazole,Moderate
+DDInter885,Hydrocortisone,DDInter1506,Pramlintide,Moderate
+DDInter1511,Prazosin,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1521,Primidone,Moderate
+DDInter1532,Promazine,DDInter885,Hydrocortisone,Moderate
+DDInter1539,Propranolol,DDInter885,Hydrocortisone,Moderate
+DDInter1548,Pyridostigmine,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1554,Quinapril,Moderate
+DDInter885,Hydrocortisone,DDInter1555,Quinestrol,Moderate
+DDInter885,Hydrocortisone,DDInter1560,Racepinephrine,Minor
+DDInter1565,Ramipril,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1571,Rapacuronium,Moderate
+DDInter885,Hydrocortisone,DDInter1581,Repaglinide,Moderate
+DDInter1582,Reserpine,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1588,Ribociclib,Moderate
+DDInter1589,Rifabutin,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1590,Rifampicin,Moderate
+DDInter885,Hydrocortisone,DDInter1592,Rifapentine,Moderate
+DDInter885,Hydrocortisone,DDInter1594,Rilonacept,Moderate
+DDInter1605,Risperidone,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1606,Ritodrine,Minor
+DDInter1607,Ritonavir,DDInter885,Hydrocortisone,Moderate
+DDInter1612,Rocuronium,DDInter885,Hydrocortisone,Moderate
+DDInter1613,Rofecoxib,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1614,Roflumilast,Moderate
+DDInter885,Hydrocortisone,DDInter1618,Romosozumab,Moderate
+DDInter1621,Rosiglitazone,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1623,Rotavirus vaccine,Major
+DDInter885,Hydrocortisone,DDInter1625,Rubella virus vaccine,Major
+DDInter885,Hydrocortisone,DDInter1626,Rucaparib,Moderate
+DDInter885,Hydrocortisone,DDInter1627,Rufinamide,Moderate
+DDInter885,Hydrocortisone,DDInter1635,Salmeterol,Minor
+DDInter885,Hydrocortisone,DDInter1637,Salsalate,Moderate
+DDInter885,Hydrocortisone,DDInter1640,Saquinavir,Moderate
+DDInter885,Hydrocortisone,DDInter1436,Pfizer-BioNTech Covid-19 Vaccine,Moderate
+DDInter885,Hydrocortisone,DDInter1646,Saxagliptin,Moderate
+DDInter1650,Secobarbital,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1658,Selpercatinib,Moderate
+DDInter885,Hydrocortisone,DDInter1660,Semaglutide,Moderate
+DDInter885,Hydrocortisone,DDInter1676,Siponimod,Major
+DDInter885,Hydrocortisone,DDInter1677,Sipuleucel-T,Moderate
+DDInter885,Hydrocortisone,DDInter1678,Sirolimus,Moderate
+DDInter885,Hydrocortisone,DDInter1679,Sitagliptin,Moderate
+DDInter885,Hydrocortisone,DDInter1680,"Smallpox (Vaccinia) Vaccine, Live",Major
+DDInter885,Hydrocortisone,DDInter1683,Sodium bicarbonate,Minor
+DDInter885,Hydrocortisone,DDInter953,Iodide I-123,Moderate
+DDInter885,Hydrocortisone,DDInter954,Iodide I-131,Moderate
+DDInter885,Hydrocortisone,DDInter1452,Phenylbutyric acid,Moderate
+DDInter885,Hydrocortisone,DDInter1830,Tolevamer,Moderate
+DDInter885,Hydrocortisone,DDInter1633,Salicylic acid (sodium),Moderate
+DDInter885,Hydrocortisone,DDInter1698,Somapacitan,Moderate
+DDInter885,Hydrocortisone,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1705,Sparfloxacin,Major
+DDInter1707,Spironolactone,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1709,Stanozolol,Moderate
+DDInter885,Hydrocortisone,DDInter1711,Stiripentol,Moderate
+DDInter1729,Sulindac,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1735,Tacrolimus,Moderate
+DDInter885,Hydrocortisone,DDInter1743,Talimogene laherparepvec,Major
+DDInter885,Hydrocortisone,DDInter1750,Tazemetostat,Moderate
+DDInter885,Hydrocortisone,DDInter1755,Telaprevir,Moderate
+DDInter885,Hydrocortisone,DDInter1757,Telbivudine,Moderate
+DDInter885,Hydrocortisone,DDInter1758,Telithromycin,Moderate
+DDInter885,Hydrocortisone,DDInter1759,Telmisartan,Moderate
+DDInter885,Hydrocortisone,DDInter1760,Telotristat ethyl,Moderate
+DDInter885,Hydrocortisone,DDInter1763,Temsirolimus,Moderate
+DDInter885,Hydrocortisone,DDInter1767,Terazosin,Moderate
+DDInter885,Hydrocortisone,DDInter1769,Terbutaline,Minor
+DDInter885,Hydrocortisone,DDInter1771,Teriflunomide,Major
+DDInter1775,Testosterone,DDInter885,Hydrocortisone,Moderate
+DDInter1776,Testosterone (topical),DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1789,Thalidomide,Major
+DDInter1791,Theophylline,DDInter885,Hydrocortisone,Moderate
+DDInter1796,Thioridazine,DDInter885,Hydrocortisone,Moderate
+DDInter1804,Ticlopidine,DDInter885,Hydrocortisone,Minor
+DDInter1809,Timolol,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1825,Tofacitinib,Major
+DDInter885,Hydrocortisone,DDInter1826,Tolazamide,Moderate
+DDInter885,Hydrocortisone,DDInter1828,Tolbutamide,Moderate
+DDInter1831,Tolmetin,DDInter885,Hydrocortisone,Moderate
+DDInter1836,Torasemide,DDInter885,Hydrocortisone,Moderate
+DDInter1843,Trandolapril,DDInter885,Hydrocortisone,Moderate
+DDInter1859,Triamterene,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1861,Trichlormethiazide,Moderate
+DDInter885,Hydrocortisone,DDInter1862,Trichophyton mentagrophytes,Moderate
+DDInter885,Hydrocortisone,DDInter1866,Trifluoperazine,Moderate
+DDInter885,Hydrocortisone,DDInter1872,Trimethaphan,Moderate
+DDInter1881,Troglitazone,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1882,Troleandomycin,Moderate
+DDInter1887,Trovafloxacin,DDInter885,Hydrocortisone,Major
+DDInter885,Hydrocortisone,DDInter1889,Tuberculin purified protein derivative,Moderate
+DDInter885,Hydrocortisone,DDInter1890,Tubocurarine,Moderate
+DDInter885,Hydrocortisone,DDInter1891,Tucatinib,Moderate
+DDInter885,Hydrocortisone,DDInter1893,Typhoid vaccine (inactivated),Moderate
+DDInter885,Hydrocortisone,DDInter1894,Typhoid vaccine (live),Major
+DDInter885,Hydrocortisone,DDInter1901,Upadacitinib,Major
+DDInter885,Hydrocortisone,DDInter1907,Ustekinumab,Moderate
+DDInter1910,Valdecoxib,DDInter885,Hydrocortisone,Moderate
+DDInter1915,Valsartan,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1920,Varicella Zoster Vaccine (Recombinant),Major
+DDInter885,Hydrocortisone,DDInter1922,Vecuronium,Moderate
+DDInter1928,Verapamil,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1933,Vigabatrin,Major
+DDInter1943,Vitamin E,DDInter885,Hydrocortisone,Minor
+DDInter1946,Voriconazole,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1949,Voxelotor,Moderate
+DDInter1951,Warfarin,DDInter885,Hydrocortisone,Moderate
+DDInter885,Hydrocortisone,DDInter1953,Yellow Fever Vaccine,Major
+DDInter885,Hydrocortisone,DDInter1963,Zinc acetate,Minor
+DDInter885,Hydrocortisone,DDInter1964,Zinc chloride,Minor
+DDInter885,Hydrocortisone,DDInter1965,Zinc gluconate,Minor
+DDInter885,Hydrocortisone,DDInter1966,Zinc sulfate,Minor
+DDInter1967,Ziprasidone,DDInter885,Hydrocortisone,Major
+DDInter257,Butalbital,DDInter445,Corticotropin,Moderate
+DDInter257,Butalbital,DDInter1782,Tetracosactide,Moderate
+DDInter257,Butalbital,DDInter747,Fludrocortisone,Moderate
+DDInter257,Butalbital,DDInter1064,Levothyroxine,Moderate
+DDInter257,Butalbital,DDInter1191,Methylprednisolone,Moderate
+DDInter257,Butalbital,DDInter1513,Prednisolone,Moderate
+DDInter257,Butalbital,DDInter1515,Prednisone,Moderate
+DDInter257,Butalbital,DDInter1855,Triamcinolone,Moderate
+DDInter1091,Loratadine,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter1091,Loratadine,Moderate
+DDInter35,Albendazole,DDInter513,Dexamethasone,Minor
+DDInter35,Albendazole,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter35,Albendazole,Moderate
+DDInter195,Betamethasone,DDInter36,Albiglutide,Moderate
+DDInter196,Betamethasone (topical),DDInter36,Albiglutide,Minor
+DDInter445,Corticotropin,DDInter36,Albiglutide,Moderate
+DDInter1782,Tetracosactide,DDInter36,Albiglutide,Moderate
+DDInter36,Albiglutide,DDInter492,Deflazacort,Moderate
+DDInter513,Dexamethasone,DDInter36,Albiglutide,Moderate
+DDInter515,Dexamethasone (ophthalmic),DDInter36,Albiglutide,Minor
+DDInter516,Dexamethasone (topical),DDInter36,Albiglutide,Minor
+DDInter747,Fludrocortisone,DDInter36,Albiglutide,Moderate
+DDInter1021,Lanreotide,DDInter36,Albiglutide,Moderate
+DDInter1064,Levothyroxine,DDInter36,Albiglutide,Moderate
+DDInter1074,Liothyronine,DDInter36,Albiglutide,Moderate
+DDInter1191,Methylprednisolone,DDInter36,Albiglutide,Moderate
+DDInter1192,Methylprednisolone (topical),DDInter36,Albiglutide,Minor
+DDInter1323,Octreotide,DDInter36,Albiglutide,Moderate
+DDInter1398,Pasireotide,DDInter36,Albiglutide,Moderate
+DDInter1412,Pegvisomant,DDInter36,Albiglutide,Moderate
+DDInter1513,Prednisolone,DDInter36,Albiglutide,Moderate
+DDInter1515,Prednisone,DDInter36,Albiglutide,Moderate
+DDInter1661,Sermorelin,DDInter36,Albiglutide,Moderate
+DDInter36,Albiglutide,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter36,Albiglutide,Moderate
+DDInter1773,Tesamorelin,DDInter36,Albiglutide,Moderate
+DDInter1800,Thyrotropin alfa,DDInter36,Albiglutide,Moderate
+DDInter1855,Triamcinolone,DDInter36,Albiglutide,Moderate
+DDInter1857,Triamcinolone (ophthalmic),DDInter36,Albiglutide,Moderate
+DDInter1858,Triamcinolone (topical),DDInter36,Albiglutide,Minor
+DDInter195,Betamethasone,DDInter1632,Salbutamol,Minor
+DDInter1632,Salbutamol,DDInter445,Corticotropin,Minor
+DDInter1632,Salbutamol,DDInter1782,Tetracosactide,Minor
+DDInter1632,Salbutamol,DDInter513,Dexamethasone,Minor
+DDInter747,Fludrocortisone,DDInter1632,Salbutamol,Minor
+DDInter1191,Methylprednisolone,DDInter1632,Salbutamol,Minor
+DDInter1632,Salbutamol,DDInter1351,Osilodrostat,Moderate
+DDInter1375,Oxytocin,DDInter1632,Salbutamol,Moderate
+DDInter1632,Salbutamol,DDInter1398,Pasireotide,Moderate
+DDInter1513,Prednisolone,DDInter1632,Salbutamol,Minor
+DDInter1515,Prednisone,DDInter1632,Salbutamol,Minor
+DDInter1855,Triamcinolone,DDInter1632,Salbutamol,Minor
+DDInter38,Aldesleukin,DDInter195,Betamethasone,Moderate
+DDInter38,Aldesleukin,DDInter445,Corticotropin,Moderate
+DDInter38,Aldesleukin,DDInter1782,Tetracosactide,Moderate
+DDInter38,Aldesleukin,DDInter513,Dexamethasone,Moderate
+DDInter38,Aldesleukin,DDInter1191,Methylprednisolone,Moderate
+DDInter38,Aldesleukin,DDInter1513,Prednisolone,Moderate
+DDInter38,Aldesleukin,DDInter1515,Prednisone,Moderate
+DDInter38,Aldesleukin,DDInter1855,Triamcinolone,Moderate
+DDInter40,Alefacept,DDInter195,Betamethasone,Moderate
+DDInter40,Alefacept,DDInter445,Corticotropin,Moderate
+DDInter40,Alefacept,DDInter1782,Tetracosactide,Moderate
+DDInter40,Alefacept,DDInter492,Deflazacort,Moderate
+DDInter40,Alefacept,DDInter513,Dexamethasone,Moderate
+DDInter40,Alefacept,DDInter747,Fludrocortisone,Moderate
+DDInter40,Alefacept,DDInter1191,Methylprednisolone,Moderate
+DDInter40,Alefacept,DDInter1513,Prednisolone,Moderate
+DDInter40,Alefacept,DDInter1515,Prednisone,Moderate
+DDInter40,Alefacept,DDInter1855,Triamcinolone,Moderate
+DDInter40,Alefacept,DDInter1857,Triamcinolone (ophthalmic),Moderate
+DDInter41,Alemtuzumab,DDInter195,Betamethasone,Moderate
+DDInter41,Alemtuzumab,DDInter445,Corticotropin,Moderate
+DDInter41,Alemtuzumab,DDInter1782,Tetracosactide,Moderate
+DDInter41,Alemtuzumab,DDInter492,Deflazacort,Moderate
+DDInter41,Alemtuzumab,DDInter513,Dexamethasone,Moderate
+DDInter41,Alemtuzumab,DDInter747,Fludrocortisone,Moderate
+DDInter41,Alemtuzumab,DDInter1191,Methylprednisolone,Moderate
+DDInter41,Alemtuzumab,DDInter1513,Prednisolone,Moderate
+DDInter41,Alemtuzumab,DDInter1515,Prednisone,Moderate
+DDInter41,Alemtuzumab,DDInter1855,Triamcinolone,Moderate
+DDInter41,Alemtuzumab,DDInter1857,Triamcinolone (ophthalmic),Moderate
+DDInter42,Alendronic acid,DDInter688,Etelcalcetide,Major
+DDInter42,Alendronic acid,DDInter1393,Parathyroid hormone,Moderate
+DDInter367,Cholecalciferol,DDInter595,Doxercalciferol,Major
+DDInter367,Cholecalciferol,DDInter1394,Paricalcitol,Major
+DDInter507,Desmopressin,DDInter43,Alfentanil,Moderate
+DDInter43,Alfentanil,DDInter513,Dexamethasone,Moderate
+DDInter43,Alfentanil,DDInter625,Elagolix,Moderate
+DDInter43,Alfentanil,DDInter1351,Osilodrostat,Moderate
+DDInter1412,Pegvisomant,DDInter43,Alfentanil,Moderate
+DDInter43,Alfentanil,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter43,Alfentanil,Moderate
+DDInter770,Fluvoxamine,DDInter195,Betamethasone,Moderate
+DDInter770,Fluvoxamine,DDInter381,Cinacalcet,Moderate
+DDInter195,Betamethasone,DDInter777,Fosamprenavir,Moderate
+DDInter381,Cinacalcet,DDInter777,Fosamprenavir,Moderate
+DDInter777,Fosamprenavir,DDInter492,Deflazacort,Major
+DDInter515,Dexamethasone (ophthalmic),DDInter777,Fosamprenavir,Moderate
+DDInter777,Fosamprenavir,DDInter625,Elagolix,Moderate
+DDInter195,Betamethasone,DDInter778,Fosaprepitant,Moderate
+DDInter778,Fosaprepitant,DDInter492,Deflazacort,Major
+DDInter778,Fosaprepitant,DDInter625,Elagolix,Moderate
+DDInter195,Betamethasone,DDInter779,Foscarnet,Moderate
+DDInter1636,Salmon calcitonin,DDInter779,Foscarnet,Moderate
+DDInter779,Foscarnet,DDInter445,Corticotropin,Moderate
+DDInter779,Foscarnet,DDInter1782,Tetracosactide,Moderate
+DDInter779,Foscarnet,DDInter492,Deflazacort,Moderate
+DDInter195,Betamethasone,DDInter781,Fosinopril,Moderate
+DDInter781,Fosinopril,DDInter445,Corticotropin,Moderate
+DDInter781,Fosinopril,DDInter1782,Tetracosactide,Moderate
+DDInter781,Fosinopril,DDInter492,Deflazacort,Moderate
+DDInter195,Betamethasone,DDInter783,Fosphenytoin,Moderate
+DDInter783,Fosphenytoin,DDInter492,Deflazacort,Major
+DDInter783,Fosphenytoin,DDInter595,Doxercalciferol,Moderate
+DDInter783,Fosphenytoin,DDInter625,Elagolix,Moderate
+DDInter195,Betamethasone,DDInter785,Fostamatinib,Moderate
+DDInter381,Cinacalcet,DDInter785,Fostamatinib,Moderate
+DDInter492,Deflazacort,DDInter785,Fostamatinib,Moderate
+DDInter595,Doxercalciferol,DDInter785,Fostamatinib,Moderate
+DDInter625,Elagolix,DDInter785,Fostamatinib,Moderate
+DDInter786,Fostemsavir,DDInter625,Elagolix,Minor
+DDInter195,Betamethasone,DDInter790,Furosemide,Moderate
+DDInter790,Furosemide,DDInter445,Corticotropin,Moderate
+DDInter790,Furosemide,DDInter1782,Tetracosactide,Moderate
+DDInter790,Furosemide,DDInter492,Deflazacort,Moderate
+DDInter802,Galantamine,DDInter381,Cinacalcet,Moderate
+DDInter810,Gefitinib,DDInter625,Elagolix,Moderate
+DDInter812,Gemfibrozil,DDInter625,Elagolix,Major
+DDInter195,Betamethasone,DDInter813,Gemifloxacin,Major
+DDInter813,Gemifloxacin,DDInter492,Deflazacort,Major
+DDInter625,Elagolix,DDInter817,Gilteritinib,Moderate
+DDInter44,Alfuzosin,DDInter1351,Osilodrostat,Moderate
+DDInter1375,Oxytocin,DDInter44,Alfuzosin,Moderate
+DDInter44,Alfuzosin,DDInter1398,Pasireotide,Major
+DDInter195,Betamethasone,DDInter46,Aliskiren,Moderate
+DDInter445,Corticotropin,DDInter46,Aliskiren,Moderate
+DDInter1782,Tetracosactide,DDInter46,Aliskiren,Moderate
+DDInter46,Aliskiren,DDInter492,Deflazacort,Moderate
+DDInter513,Dexamethasone,DDInter46,Aliskiren,Moderate
+DDInter46,Aliskiren,DDInter625,Elagolix,Moderate
+DDInter747,Fludrocortisone,DDInter46,Aliskiren,Moderate
+DDInter1191,Methylprednisolone,DDInter46,Aliskiren,Moderate
+DDInter1513,Prednisolone,DDInter46,Aliskiren,Moderate
+DDInter1515,Prednisone,DDInter46,Aliskiren,Moderate
+DDInter1855,Triamcinolone,DDInter46,Aliskiren,Moderate
+DDInter195,Betamethasone,DDInter883,Hydrochlorothiazide,Moderate
+DDInter883,Hydrochlorothiazide,DDInter445,Corticotropin,Moderate
+DDInter883,Hydrochlorothiazide,DDInter1782,Tetracosactide,Moderate
+DDInter883,Hydrochlorothiazide,DDInter492,Deflazacort,Moderate
+DDInter883,Hydrochlorothiazide,DDInter513,Dexamethasone,Moderate
+DDInter883,Hydrochlorothiazide,DDInter595,Doxercalciferol,Moderate
+DDInter747,Fludrocortisone,DDInter883,Hydrochlorothiazide,Moderate
+DDInter1191,Methylprednisolone,DDInter883,Hydrochlorothiazide,Moderate
+DDInter1394,Paricalcitol,DDInter883,Hydrochlorothiazide,Moderate
+DDInter1513,Prednisolone,DDInter883,Hydrochlorothiazide,Moderate
+DDInter1515,Prednisone,DDInter883,Hydrochlorothiazide,Moderate
+DDInter883,Hydrochlorothiazide,DDInter1772,Teriparatide,Minor
+DDInter1855,Triamcinolone,DDInter883,Hydrochlorothiazide,Moderate
+DDInter195,Betamethasone,DDInter51,Alogliptin,Moderate
+DDInter196,Betamethasone (topical),DDInter51,Alogliptin,Minor
+DDInter445,Corticotropin,DDInter51,Alogliptin,Moderate
+DDInter1782,Tetracosactide,DDInter51,Alogliptin,Moderate
+DDInter51,Alogliptin,DDInter492,Deflazacort,Moderate
+DDInter513,Dexamethasone,DDInter51,Alogliptin,Moderate
+DDInter515,Dexamethasone (ophthalmic),DDInter51,Alogliptin,Minor
+DDInter516,Dexamethasone (topical),DDInter51,Alogliptin,Minor
+DDInter747,Fludrocortisone,DDInter51,Alogliptin,Moderate
+DDInter51,Alogliptin,DDInter1021,Lanreotide,Moderate
+DDInter1064,Levothyroxine,DDInter51,Alogliptin,Moderate
+DDInter1074,Liothyronine,DDInter51,Alogliptin,Moderate
+DDInter1191,Methylprednisolone,DDInter51,Alogliptin,Moderate
+DDInter1192,Methylprednisolone (topical),DDInter51,Alogliptin,Minor
+DDInter1323,Octreotide,DDInter51,Alogliptin,Moderate
+DDInter51,Alogliptin,DDInter1398,Pasireotide,Moderate
+DDInter1412,Pegvisomant,DDInter51,Alogliptin,Moderate
+DDInter1513,Prednisolone,DDInter51,Alogliptin,Moderate
+DDInter1515,Prednisone,DDInter51,Alogliptin,Moderate
+DDInter1661,Sermorelin,DDInter51,Alogliptin,Moderate
+DDInter51,Alogliptin,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter51,Alogliptin,Moderate
+DDInter51,Alogliptin,DDInter1773,Tesamorelin,Moderate
+DDInter1800,Thyrotropin alfa,DDInter51,Alogliptin,Moderate
+DDInter1855,Triamcinolone,DDInter51,Alogliptin,Moderate
+DDInter1857,Triamcinolone (ophthalmic),DDInter51,Alogliptin,Moderate
+DDInter1858,Triamcinolone (topical),DDInter51,Alogliptin,Minor
+DDInter1164,Metformin,DDInter195,Betamethasone,Moderate
+DDInter1164,Metformin,DDInter1782,Tetracosactide,Moderate
+DDInter1164,Metformin,DDInter492,Deflazacort,Moderate
+DDInter1164,Metformin,DDInter513,Dexamethasone,Moderate
+DDInter1164,Metformin,DDInter515,Dexamethasone (ophthalmic),Minor
+DDInter1164,Metformin,DDInter516,Dexamethasone (topical),Minor
+DDInter1164,Metformin,DDInter1021,Lanreotide,Moderate
+DDInter1164,Metformin,DDInter1064,Levothyroxine,Moderate
+DDInter1074,Liothyronine,DDInter1164,Metformin,Moderate
+DDInter1164,Metformin,DDInter1191,Methylprednisolone,Moderate
+DDInter1323,Octreotide,DDInter1164,Metformin,Moderate
+DDInter1164,Metformin,DDInter1398,Pasireotide,Moderate
+DDInter1412,Pegvisomant,DDInter1164,Metformin,Moderate
+DDInter1164,Metformin,DDInter1513,Prednisolone,Moderate
+DDInter1164,Metformin,DDInter1515,Prednisone,Moderate
+DDInter1661,Sermorelin,DDInter1164,Metformin,Moderate
+DDInter1164,Metformin,DDInter1700,Somatrem,Moderate
+DDInter1164,Metformin,DDInter1773,Tesamorelin,Moderate
+DDInter1800,Thyrotropin alfa,DDInter1164,Metformin,Moderate
+DDInter1164,Metformin,DDInter1855,Triamcinolone,Moderate
+DDInter1164,Metformin,DDInter1857,Triamcinolone (ophthalmic),Moderate
+DDInter196,Betamethasone (topical),DDInter1472,Pioglitazone,Minor
+DDInter1472,Pioglitazone,DDInter492,Deflazacort,Moderate
+DDInter1472,Pioglitazone,DDInter513,Dexamethasone,Moderate
+DDInter1472,Pioglitazone,DDInter516,Dexamethasone (topical),Minor
+DDInter747,Fludrocortisone,DDInter1472,Pioglitazone,Moderate
+DDInter1472,Pioglitazone,DDInter1021,Lanreotide,Moderate
+DDInter1064,Levothyroxine,DDInter1472,Pioglitazone,Moderate
+DDInter1074,Liothyronine,DDInter1472,Pioglitazone,Moderate
+DDInter1191,Methylprednisolone,DDInter1472,Pioglitazone,Moderate
+DDInter1192,Methylprednisolone (topical),DDInter1472,Pioglitazone,Minor
+DDInter1472,Pioglitazone,DDInter1398,Pasireotide,Moderate
+DDInter1412,Pegvisomant,DDInter1472,Pioglitazone,Moderate
+DDInter1515,Prednisone,DDInter1472,Pioglitazone,Moderate
+DDInter1661,Sermorelin,DDInter1472,Pioglitazone,Moderate
+DDInter1699,Somatotropin,DDInter1472,Pioglitazone,Moderate
+DDInter1472,Pioglitazone,DDInter1773,Tesamorelin,Moderate
+DDInter1857,Triamcinolone (ophthalmic),DDInter1472,Pioglitazone,Moderate
+DDInter195,Betamethasone,DDInter679,Estradiol,Moderate
+DDInter679,Estradiol,DDInter445,Corticotropin,Moderate
+DDInter679,Estradiol,DDInter1782,Tetracosactide,Moderate
+DDInter679,Estradiol,DDInter492,Deflazacort,Moderate
+DDInter679,Estradiol,DDInter513,Dexamethasone,Moderate
+DDInter679,Estradiol,DDInter625,Elagolix,Moderate
+DDInter747,Fludrocortisone,DDInter679,Estradiol,Moderate
+DDInter1064,Levothyroxine,DDInter679,Estradiol,Moderate
+DDInter1074,Liothyronine,DDInter679,Estradiol,Moderate
+DDInter679,Estradiol,DDInter1191,Methylprednisolone,Moderate
+DDInter679,Estradiol,DDInter1513,Prednisolone,Moderate
+DDInter1515,Prednisone,DDInter679,Estradiol,Moderate
+DDInter679,Estradiol,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter679,Estradiol,Moderate
+DDInter1855,Triamcinolone,DDInter679,Estradiol,Moderate
+DDInter1857,Triamcinolone (ophthalmic),DDInter679,Estradiol,Moderate
+DDInter52,Alosetron,DDInter1351,Osilodrostat,Moderate
+DDInter513,Dexamethasone,DDInter53,Alpelisib,Moderate
+DDInter625,Elagolix,DDInter53,Alpelisib,Moderate
+DDInter1700,Somatrem,DDInter53,Alpelisib,Moderate
+DDInter1699,Somatotropin,DDInter53,Alpelisib,Moderate
+DDInter54,Alprazolam,DDInter195,Betamethasone,Minor
+DDInter54,Alprazolam,DDInter513,Dexamethasone,Minor
+DDInter54,Alprazolam,DDInter1191,Methylprednisolone,Minor
+DDInter54,Alprazolam,DDInter1513,Prednisolone,Minor
+DDInter54,Alprazolam,DDInter1515,Prednisone,Minor
+DDInter54,Alprazolam,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter54,Alprazolam,Moderate
+DDInter692,Ethinylestradiol,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter1312,Norethisterone,Moderate
+DDInter195,Betamethasone,DDInter85,Amphotericin B,Moderate
+DDInter85,Amphotericin B,DDInter445,Corticotropin,Moderate
+DDInter85,Amphotericin B,DDInter1782,Tetracosactide,Moderate
+DDInter85,Amphotericin B,DDInter492,Deflazacort,Moderate
+DDInter85,Amphotericin B,DDInter513,Dexamethasone,Moderate
+DDInter85,Amphotericin B,DDInter747,Fludrocortisone,Moderate
+DDInter85,Amphotericin B,DDInter1191,Methylprednisolone,Moderate
+DDInter85,Amphotericin B,DDInter1513,Prednisolone,Moderate
+DDInter1515,Prednisone,DDInter85,Amphotericin B,Moderate
+DDInter1855,Triamcinolone,DDInter85,Amphotericin B,Moderate
+DDInter62,Ambrisentan,DDInter625,Elagolix,Moderate
+DDInter195,Betamethasone,DDInter64,Amifampridine,Moderate
+DDInter445,Corticotropin,DDInter64,Amifampridine,Moderate
+DDInter1782,Tetracosactide,DDInter64,Amifampridine,Moderate
+DDInter64,Amifampridine,DDInter492,Deflazacort,Moderate
+DDInter513,Dexamethasone,DDInter64,Amifampridine,Moderate
+DDInter747,Fludrocortisone,DDInter64,Amifampridine,Moderate
+DDInter1191,Methylprednisolone,DDInter64,Amifampridine,Moderate
+DDInter1513,Prednisolone,DDInter64,Amifampridine,Moderate
+DDInter1515,Prednisone,DDInter64,Amifampridine,Moderate
+DDInter1855,Triamcinolone,DDInter64,Amifampridine,Moderate
+DDInter65,Amifostine,DDInter688,Etelcalcetide,Major
+DDInter195,Betamethasone,DDInter68,Amiloride,Moderate
+DDInter68,Amiloride,DDInter445,Corticotropin,Moderate
+DDInter68,Amiloride,DDInter1782,Tetracosactide,Moderate
+DDInter68,Amiloride,DDInter492,Deflazacort,Moderate
+DDInter68,Amiloride,DDInter513,Dexamethasone,Moderate
+DDInter68,Amiloride,DDInter747,Fludrocortisone,Moderate
+DDInter68,Amiloride,DDInter1191,Methylprednisolone,Moderate
+DDInter68,Amiloride,DDInter1501,Potassium perchlorate,Major
+DDInter68,Amiloride,DDInter1513,Prednisolone,Moderate
+DDInter68,Amiloride,DDInter1515,Prednisone,Moderate
+DDInter68,Amiloride,DDInter1855,Triamcinolone,Moderate
+DDInter76,Amiodarone,DDInter445,Corticotropin,Major
+DDInter76,Amiodarone,DDInter513,Dexamethasone,Major
+DDInter747,Fludrocortisone,DDInter76,Amiodarone,Major
+DDInter76,Amiodarone,DDInter1021,Lanreotide,Moderate
+DDInter1064,Levothyroxine,DDInter76,Amiodarone,Moderate
+DDInter1074,Liothyronine,DDInter76,Amiodarone,Moderate
+DDInter1323,Octreotide,DDInter76,Amiodarone,Moderate
+DDInter76,Amiodarone,DDInter1351,Osilodrostat,Major
+DDInter1375,Oxytocin,DDInter76,Amiodarone,Major
+DDInter76,Amiodarone,DDInter1398,Pasireotide,Major
+DDInter76,Amiodarone,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter76,Amiodarone,Moderate
+DDInter1782,Tetracosactide,DDInter77,Amisulpride,Moderate
+DDInter77,Amisulpride,DDInter492,Deflazacort,Moderate
+DDInter747,Fludrocortisone,DDInter77,Amisulpride,Moderate
+DDInter77,Amisulpride,DDInter1351,Osilodrostat,Major
+DDInter1375,Oxytocin,DDInter77,Amisulpride,Major
+DDInter77,Amisulpride,DDInter1398,Pasireotide,Major
+DDInter78,Amitriptyline,DDInter381,Cinacalcet,Moderate
+DDInter507,Desmopressin,DDInter78,Amitriptyline,Moderate
+DDInter78,Amitriptyline,DDInter1064,Levothyroxine,Moderate
+DDInter1074,Liothyronine,DDInter78,Amitriptyline,Moderate
+DDInter78,Amitriptyline,DDInter1351,Osilodrostat,Moder

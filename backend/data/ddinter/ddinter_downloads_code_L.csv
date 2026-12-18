@@ -1,0 +1,1703 @@
+DDInterID_A,Drug_A,DDInterID_B,Drug_B,Level
+DDInter127,Asparaginase Escherichia coli,DDInter1,Abacavir,Moderate
+DDInter1,Abacavir,DDInter228,Brentuximab vedotin,Moderate
+DDInter1,Abacavir,DDInter262,Cabozantinib,Moderate
+DDInter392,Cladribine,DDInter1,Abacavir,Moderate
+DDInter405,Clofarabine,DDInter1,Abacavir,Moderate
+DDInter655,Epirubicin,DDInter1,Abacavir,Moderate
+DDInter1,Abacavir,DDInter905,Idelalisib,Moderate
+DDInter947,Interferon beta-1a,DDInter1,Abacavir,Moderate
+DDInter948,Interferon beta-1b,DDInter1,Abacavir,Moderate
+DDInter1,Abacavir,DDInter1033,Leflunomide,Major
+DDInter1174,Methotrexate,DDInter1,Abacavir,Moderate
+DDInter1404,Pegaspargase,DDInter1,Abacavir,Moderate
+DDInter1,Abacavir,DDInter1409,Peginterferon beta-1a,Moderate
+DDInter1,Abacavir,DDInter1771,Teriflunomide,Major
+DDInter1814,Tioguanine,DDInter1,Abacavir,Moderate
+DDInter1,Abacavir,DDInter1840,Trabectedin,Moderate
+DDInter71,Aminoglutethimide,DDInter582,Dolutegravir,Minor
+DDInter582,Dolutegravir,DDInter107,Apalutamide,Major
+DDInter127,Asparaginase Escherichia coli,DDInter1019,Lamivudine,Moderate
+DDInter202,Bexarotene,DDInter1019,Lamivudine,Major
+DDInter1019,Lamivudine,DDInter228,Brentuximab vedotin,Moderate
+DDInter1019,Lamivudine,DDInter262,Cabozantinib,Moderate
+DDInter392,Cladribine,DDInter1019,Lamivudine,Moderate
+DDInter405,Clofarabine,DDInter1019,Lamivudine,Moderate
+DDInter448,Crizotinib,DDInter582,Dolutegravir,Minor
+DDInter458,Cyclosporine,DDInter582,Dolutegravir,Minor
+DDInter484,Dasatinib,DDInter582,Dolutegravir,Minor
+DDInter649,Enzalutamide,DDInter582,Dolutegravir,Minor
+DDInter655,Epirubicin,DDInter1019,Lamivudine,Moderate
+DDInter1019,Lamivudine,DDInter905,Idelalisib,Moderate
+DDInter909,Imatinib,DDInter582,Dolutegravir,Minor
+DDInter947,Interferon beta-1a,DDInter1019,Lamivudine,Moderate
+DDInter948,Interferon beta-1b,DDInter1019,Lamivudine,Moderate
+DDInter582,Dolutegravir,DDInter1000,Ivosidenib,Minor
+DDInter1019,Lamivudine,DDInter1033,Leflunomide,Major
+DDInter582,Dolutegravir,DDInter1094,Lorlatinib,Minor
+DDInter1174,Methotrexate,DDInter1019,Lamivudine,Moderate
+DDInter1293,Nilotinib,DDInter582,Dolutegravir,Minor
+DDInter1404,Pegaspargase,DDInter1019,Lamivudine,Moderate
+DDInter1019,Lamivudine,DDInter1409,Peginterferon beta-1a,Moderate
+DDInter1576,Regorafenib,DDInter582,Dolutegravir,Minor
+DDInter1702,Sorafenib,DDInter582,Dolutegravir,Minor
+DDInter1019,Lamivudine,DDInter1771,Teriflunomide,Major
+DDInter1814,Tioguanine,DDInter1019,Lamivudine,Moderate
+DDInter1019,Lamivudine,DDInter1840,Trabectedin,Moderate
+DDInter1925,Vemurafenib,DDInter582,Dolutegravir,Minor
+DDInter1961,Zidovudine,DDInter7,Abemaciclib,Moderate
+DDInter1961,Zidovudine,DDInter9,Acalabrutinib,Moderate
+DDInter27,Adalimumab,DDInter1961,Zidovudine,Major
+DDInter38,Aldesleukin,DDInter1961,Zidovudine,Moderate
+DDInter40,Alefacept,DDInter1961,Zidovudine,Moderate
+DDInter41,Alemtuzumab,DDInter1961,Zidovudine,Moderate
+DDInter57,Altretamine,DDInter1961,Zidovudine,Moderate
+DDInter94,Anakinra,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter107,Apalutamide,Moderate
+DDInter127,Asparaginase Escherichia coli,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter148,Azacitidine,Moderate
+DDInter1961,Zidovudine,DDInter150,Azathioprine,Moderate
+DDInter1961,Zidovudine,DDInter165,Baricitinib,Major
+DDInter1961,Zidovudine,DDInter174,Belinostat,Moderate
+DDInter1961,Zidovudine,DDInter178,Bendamustine,Moderate
+DDInter202,Bexarotene,DDInter1961,Zidovudine,Major
+DDInter219,Bleomycin,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter220,Blinatumomab,Moderate
+DDInter222,Bortezomib,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter224,Bosutinib,Moderate
+DDInter1961,Zidovudine,DDInter255,Busulfan,Moderate
+DDInter1961,Zidovudine,DDInter259,Cabazitaxel,Moderate
+DDInter1961,Zidovudine,DDInter281,Canakinumab,Moderate
+DDInter1961,Zidovudine,DDInter285,Capecitabine,Moderate
+DDInter1961,Zidovudine,DDInter298,Carboplatin,Moderate
+DDInter1961,Zidovudine,DDInter299,Carfilzomib,Moderate
+DDInter302,Carmustine,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter342,Certolizumab pegol,Major
+DDInter350,Chlorambucil,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter387,Cisplatin,Moderate
+DDInter392,Cladribine,DDInter1961,Zidovudine,Major
+DDInter1961,Zidovudine,DDInter425,Cobimetinib,Moderate
+DDInter1961,Zidovudine,DDInter441,Copanlisib,Moderate
+DDInter1961,Zidovudine,DDInter460,Cytarabine,Moderate
+DDInter1961,Zidovudine,DDInter463,Dacarbazine,Moderate
+DDInter1961,Zidovudine,DDInter466,Dactinomycin,Moderate
+DDInter1961,Zidovudine,DDInter478,Daratumumab,Moderate
+DDInter1961,Zidovudine,DDInter484,Dasatinib,Moderate
+DDInter1961,Zidovudine,DDInter485,Daunorubicin,Moderate
+DDInter1961,Zidovudine,DDInter486,Daunorubicin (liposomal),Moderate
+DDInter1961,Zidovudine,DDInter487,Decitabine,Moderate
+DDInter499,Denileukin diftitox,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter564,Dimethyl fumarate,Moderate
+DDInter1961,Zidovudine,DDInter568,Dinutuximab,Moderate
+DDInter1961,Zidovudine,DDInter578,Docetaxel,Moderate
+DDInter1961,Zidovudine,DDInter596,Doxorubicin,Moderate
+DDInter1961,Zidovudine,DDInter597,Doxorubicin (liposomal),Moderate
+DDInter623,Efalizumab,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter630,Elotuzumab,Moderate
+DDInter1961,Zidovudine,DDInter666,Eribulin,Moderate
+DDInter687,Etanercept,DDInter1961,Zidovudine,Major
+DDInter1961,Zidovudine,DDInter692,Ethinylestradiol,Minor
+DDInter1961,Zidovudine,DDInter702,Etoposide,Moderate
+DDInter1961,Zidovudine,DDInter704,Everolimus,Moderate
+DDInter1961,Zidovudine,DDInter737,Fingolimod,Major
+DDInter742,Floxuridine,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter745,Fludarabine,Moderate
+DDInter1961,Zidovudine,DDInter757,Fluorouracil,Moderate
+DDInter811,Gemcitabine,DDInter1961,Zidovudine,Moderate
+DDInter814,Gemtuzumab ozogamicin,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter837,Golimumab,Major
+DDInter1961,Zidovudine,DDInter894,Hydroxyurea,Moderate
+DDInter1961,Zidovudine,DDInter899,Ibrutinib,Moderate
+DDInter1961,Zidovudine,DDInter904,Idarubicin,Moderate
+DDInter1961,Zidovudine,DDInter905,Idelalisib,Moderate
+DDInter1961,Zidovudine,DDInter906,Ifosfamide,Moderate
+DDInter923,Infliximab,DDInter1961,Zidovudine,Major
+DDInter1961,Zidovudine,DDInter927,Inotuzumab ozogamicin,Moderate
+DDInter942,"Interferon alfa-2a, Recombinant",DDInter1961,Zidovudine,Major
+DDInter943,Interferon alfa-2b,DDInter1961,Zidovudine,Major
+DDInter944,Interferon alfa-n1,DDInter1961,Zidovudine,Major
+DDInter946,Interferon alfacon-1,DDInter1961,Zidovudine,Major
+DDInter947,Interferon beta-1a,DDInter1961,Zidovudine,Major
+DDInter948,Interferon beta-1b,DDInter1961,Zidovudine,Major
+DDInter1961,Zidovudine,DDInter973,Irinotecan,Moderate
+DDInter1961,Zidovudine,DDInter974,Irinotecan (liposomal),Moderate
+DDInter1961,Zidovudine,DDInter1001,Ixabepilone,Moderate
+DDInter1961,Zidovudine,DDInter1002,Ixazomib,Moderate
+DDInter1961,Zidovudine,DDInter1033,Leflunomide,Major
+DDInter1035,Lenalidomide,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter1086,Lomustine,Moderate
+DDInter1961,Zidovudine,DDInter1094,Lorlatinib,Moderate
+DDInter1961,Zidovudine,DDInter1133,Mechlorethamine,Moderate
+DDInter1961,Zidovudine,DDInter1144,Melphalan,Moderate
+DDInter1961,Zidovudine,DDInter1156,Mercaptopurine,Moderate
+DDInter1961,Zidovudine,DDInter1174,Methotrexate,Moderate
+DDInter1232,Mitomycin,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter1234,Mitoxantrone,Moderate
+DDInter1961,Zidovudine,DDInter1238,Mogamulizumab,Moderate
+DDInter1268,Natalizumab,DDInter1961,Zidovudine,Major
+DDInter1961,Zidovudine,DDInter1275,Nelarabine,Moderate
+DDInter1961,Zidovudine,DDInter1293,Nilotinib,Moderate
+DDInter1961,Zidovudine,DDInter1297,Niraparib,Moderate
+DDInter1961,Zidovudine,DDInter1320,Obinutuzumab,Moderate
+DDInter1961,Zidovudine,DDInter1321,Ocrelizumab,Moderate
+DDInter1961,Zidovudine,DDInter1324,Ofatumumab,Moderate
+DDInter1961,Zidovudine,DDInter1327,Olaparib,Moderate
+DDInter1961,Zidovudine,DDInter1335,Omacetaxine mepesuccinate,Moderate
+DDInter1961,Zidovudine,DDInter1352,Osimertinib,Moderate
+DDInter1961,Zidovudine,DDInter1355,Oxaliplatin,Moderate
+DDInter1961,Zidovudine,DDInter1376,Ozanimod,Major
+DDInter1961,Zidovudine,DDInter1377,Paclitaxel,Moderate
+DDInter1961,Zidovudine,DDInter1378,Paclitaxel (protein-bound),Moderate
+DDInter1961,Zidovudine,DDInter1400,Pazopanib,Moderate
+DDInter1404,Pegaspargase,DDInter1961,Zidovudine,Moderate
+DDInter1407,Peginterferon alfa-2a,DDInter1961,Zidovudine,Moderate
+DDInter1408,Peginterferon alfa-2b,DDInter1961,Zidovudine,Major
+DDInter1961,Zidovudine,DDInter1409,Peginterferon beta-1a,Major
+DDInter1961,Zidovudine,DDInter1414,Pemetrexed,Moderate
+DDInter1961,Zidovudine,DDInter1425,Pentostatin,Moderate
+DDInter1961,Zidovudine,DDInter1484,Plicamycin,Moderate
+DDInter1961,Zidovudine,DDInter1491,Pomalidomide,Moderate
+DDInter1961,Zidovudine,DDInter1492,Ponatinib,Moderate
+DDInter1961,Zidovudine,DDInter1502,Pralatrexate,Moderate
+DDInter1961,Zidovudine,DDInter1526,Procarbazine,Moderate
+DDInter1961,Zidovudine,DDInter1588,Ribociclib,Moderate
+DDInter1961,Zidovudine,DDInter1594,Rilonacept,Moderate
+DDInter1608,Rituximab,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter1616,Romidepsin,Moderate
+DDInter1961,Zidovudine,DDInter1626,Rucaparib,Moderate
+DDInter1961,Zidovudine,DDInter1628,Ruxolitinib,Moderate
+DDInter1961,Zidovudine,DDInter1643,Sarilumab,Moderate
+DDInter1961,Zidovudine,DDInter1657,Selinexor,Moderate
+DDInter1961,Zidovudine,DDInter1676,Siponimod,Major
+DDInter1961,Zidovudine,DDInter1677,Sipuleucel-T,Moderate
+DDInter1961,Zidovudine,DDInter1678,Sirolimus,Moderate
+DDInter1714,Streptozocin,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter1735,Tacrolimus,Moderate
+DDInter1961,Zidovudine,DDInter1742,Talazoparib,Moderate
+DDInter1961,Zidovudine,DDInter1762,Temozolomide,Moderate
+DDInter1961,Zidovudine,DDInter1763,Temsirolimus,Moderate
+DDInter1765,Teniposide,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter1771,Teriflunomide,Major
+DDInter1961,Zidovudine,DDInter1789,Thalidomide,Moderate
+DDInter1814,Tioguanine,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter1797,Thiotepa,Moderate
+DDInter1961,Zidovudine,DDInter1824,Tocilizumab,Moderate
+DDInter1961,Zidovudine,DDInter1825,Tofacitinib,Major
+DDInter1961,Zidovudine,DDInter1835,Topotecan,Moderate
+DDInter1961,Zidovudine,DDInter1840,Trabectedin,Moderate
+DDInter1846,Trastuzumab,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter1901,Upadacitinib,Major
+DDInter1961,Zidovudine,DDInter1902,Uracil mustard,Moderate
+DDInter1961,Zidovudine,DDInter1907,Ustekinumab,Moderate
+DDInter1961,Zidovudine,DDInter1926,Venetoclax,Moderate
+DDInter1961,Zidovudine,DDInter1936,Vinblastine,Moderate
+DDInter1961,Zidovudine,DDInter1937,Vincristine,Moderate
+DDInter1961,Zidovudine,DDInter1938,Vincristine (liposome),Moderate
+DDInter1939,Vinorelbine,DDInter1961,Zidovudine,Moderate
+DDInter1961,Zidovudine,DDInter33,Aflibercept,Moderate
+DDInter8,Abiraterone,DDInter3,Abametapir (topical),Moderate
+DDInter9,Acalabrutinib,DDInter3,Abametapir (topical),Moderate
+DDInter1848,Trastuzumab emtansine,DDInter3,Abametapir (topical),Moderate
+DDInter3,Abametapir (topical),DDInter53,Alpelisib,Moderate
+DDInter93,Anagrelide,DDInter3,Abametapir (topical),Moderate
+DDInter111,Apremilast,DDInter3,Abametapir (topical),Moderate
+DDInter147,Axitinib,DDInter3,Abametapir (topical),Moderate
+DDInter174,Belinostat,DDInter3,Abametapir (topical),Moderate
+DDInter178,Bendamustine,DDInter3,Abametapir (topical),Moderate
+DDInter202,Bexarotene,DDInter3,Abametapir (topical),Moderate
+DDInter222,Bortezomib,DDInter3,Abametapir (topical),Moderate
+DDInter224,Bosutinib,DDInter3,Abametapir (topical),Moderate
+DDInter228,Brentuximab vedotin,DDInter3,Abametapir (topical),Moderate
+DDInter3,Abametapir (topical),DDInter233,Brigatinib,Moderate
+DDInter259,Cabazitaxel,DDInter3,Abametapir (topical),Moderate
+DDInter262,Cabozantinib,DDInter3,Abametapir (topical),Moderate
+DDInter340,Ceritinib,DDInter3,Abametapir (topical),Moderate
+DDInter425,Cobimetinib,DDInter3,Abametapir (topical),Moderate
+DDInter448,Crizotinib,DDInter3,Abametapir (topical),Moderate
+DDInter456,Cyclophosphamide,DDInter3,Abametapir (topical),Moderate
+DDInter458,Cyclosporine,DDInter3,Abametapir (topical),Moderate
+DDInter462,Dabrafenib,DDInter3,Abametapir (topical),Moderate
+DDInter484,Dasatinib,DDInter3,Abametapir (topical),Moderate
+DDInter578,Docetaxel,DDInter3,Abametapir (topical),Moderate
+DDInter596,Doxorubicin,DDInter3,Abametapir (topical),Moderate
+DDInter597,Doxorubicin (liposomal),DDInter3,Abametapir (topical),Moderate
+DDInter649,Enzalutamide,DDInter3,Abametapir (topical),Moderate
+DDInter667,Erlotinib,DDInter3,Abametapir (topical),Moderate
+DDInter692,Ethinylestradiol,DDInter3,Abametapir (topical),Moderate
+DDInter702,Etoposide,DDInter3,Abametapir (topical),Moderate
+DDInter704,Everolimus,DDInter3,Abametapir (topical),Moderate
+DDInter705,Exemestane,DDInter3,Abametapir (topical),Moderate
+DDInter3,Abametapir (topical),DDInter714,Fedratinib,Moderate
+DDInter765,Flutamide,DDInter3,Abametapir (topical),Moderate
+DDInter810,Gefitinib,DDInter3,Abametapir (topical),Moderate
+DDInter3,Abametapir (topical),DDInter817,Gilteritinib,Moderate
+DDInter3,Abametapir (topical),DDInter822,Glasdegib,Moderate
+DDInter905,Idelalisib,DDInter3,Abametapir (topical),Moderate
+DDInter906,Ifosfamide,DDInter3,Abametapir (topical),Moderate
+DDInter909,Imatinib,DDInter3,Abametapir (topical),Moderate
+DDInter973,Irinotecan,DDInter3,Abametapir (topical),Moderate
+DDInter974,Irinotecan (liposomal),DDInter3,Abametapir (topical),Moderate
+DDInter1001,Ixabepilone,DDInter3,Abametapir (topical),Moderate
+DDInter1002,Ixazomib,DDInter3,Abametapir (topical),Moderate
+DDInter1024,Lapatinib,DDInter3,Abametapir (topical),Moderate
+DDInter1040,Letrozole,DDInter3,Abametapir (topical),Moderate
+DDInter3,Abametapir (topical),DDInter1094,Lorlatinib,Moderate
+DDInter1137,Medroxyprogesterone acetate,DDInter3,Abametapir (topical),Moderate
+DDInter1141,Megestrol acetate,DDInter3,Abametapir (topical),Moderate
+DDInter1214,Midostaurin,DDInter3,Abametapir (topical),Moderate
+DDInter1293,Nilotinib,DDInter3,Abametapir (topical),Moderate
+DDInter1296,Nintedanib,DDInter3,Abametapir (topical),Moderate
+DDInter1327,Olaparib,DDInter3,Abametapir (topical),Moderate
+DDInter1352,Osimertinib,DDInter3,Abametapir (topical),Moderate
+DDInter1377,Paclitaxel,DDInter3,Abametapir (topical),Moderate
+DDInter1378,Paclitaxel (protein-bound),DDInter3,Abametapir (topical),Moderate
+DDInter1379,Palbociclib,DDInter3,Abametapir (topical),Moderate
+DDInter1387,Panobinostat,DDInter3,Abametapir (topical),Moderate
+DDInter1400,Pazopanib,DDInter3,Abametapir (topical),Moderate
+DDInter1477,Pirfenidone,DDInter3,Abametapir (topical),Moderate
+DDInter1491,Pomalidomide,DDInter3,Abametapir (topical),Moderate
+DDInter1492,Ponatinib,DDInter3,Abametapir (topical),Moderate
+DDInter1576,Regorafenib,DDInter3,Abametapir (topical),Moderate
+DDInter1588,Ribociclib,DDInter3,Abametapir (topical),Moderate
+DDInter1616,Romidepsin,DDInter3,Abametapir (topical),Moderate
+DDInter3,Abametapir (topical),DDInter1626,Rucaparib,Moderate
+DDInter1628,Ruxolitinib,DDInter3,Abametapir (topical),Moderate
+DDInter3,Abametapir (topical),DDInter1676,Siponimod,Moderate
+DDInter1678,Sirolimus,DDInter3,Abametapir (topical),Moderate
+DDInter1701,Sonidegib,DDInter3,Abametapir (topical),Moderate
+DDInter1702,Sorafenib,DDInter3,Abametapir (topical),Moderate
+DDInter1731,Sunitinib,DDInter3,Abametapir (topical),Moderate
+DDInter1735,Tacrolimus,DDInter3,Abametapir (topical),Moderate
+DDInter1744,Tamoxifen,DDInter3,Abametapir (topical),Moderate
+DDInter1763,Temsirolimus,DDInter3,Abametapir (topical),Moderate
+DDInter1765,Teniposide,DDInter3,Abametapir (topical),Moderate
+DDInter1797,Thiotepa,DDInter3,Abametapir (topical),Moderate
+DDInter1825,Tofacitinib,DDInter3,Abametapir (topical),Moderate
+DDInter1837,Toremifene,DDInter3,Abametapir (topical),Moderate
+DDInter1840,Trabectedin,DDInter3,Abametapir (topical),Moderate
+DDInter1853,Tretinoin,DDInter3,Abametapir (topical),Moderate
+DDInter3,Abametapir (topical),DDInter1901,Upadacitinib,Moderate
+DDInter1917,Vandetanib,DDInter3,Abametapir (topical),Moderate
+DDInter1925,Vemurafenib,DDInter3,Abametapir (topical),Moderate
+DDInter1926,Venetoclax,DDInter3,Abametapir (topical),Moderate
+DDInter1936,Vinblastine,DDInter3,Abametapir (topical),Moderate
+DDInter1937,Vincristine,DDInter3,Abametapir (topical),Moderate
+DDInter1938,Vincristine (liposome),DDInter3,Abametapir (topical),Moderate
+DDInter1939,Vinorelbine,DDInter3,Abametapir (topical),Moderate
+DDInter27,Adalimumab,DDInter5,Abatacept,Major
+DDInter5,Abatacept,DDInter867,Human adenovirus e serotype 4 strain cl-68578 antigen,Moderate
+DDInter40,Alefacept,DDInter5,Abatacept,Moderate
+DDInter41,Alemtuzumab,DDInter5,Abatacept,Moderate
+DDInter94,Anakinra,DDInter5,Abatacept,Moderate
+DDInter5,Abatacept,DDInter100,Anthrax vaccine,Moderate
+DDInter150,Azathioprine,DDInter5,Abatacept,Moderate
+DDInter5,Abatacept,DDInter165,Baricitinib,Major
+DDInter5,Abatacept,DDInter160,Bacillus calmette-guerin substrain tice live antigen,Major
+DDInter5,Abatacept,DDInter206,Bifidobacterium longum infantis,Moderate
+DDInter5,Abatacept,DDInter281,Canakinumab,Moderate
+DDInter5,Abatacept,DDInter282,Candida albicans,Moderate
+DDInter5,Abatacept,DDInter342,Certolizumab pegol,Major
+DDInter5,Abatacept,DDInter1931,Vibrio cholerae CVD 103-HgR strain live antigen,Moderate
+DDInter5,Abatacept,DDInter1932,Vibrio cholerae CVD 103-HgR strain live antigen (live),Moderate
+DDInter392,Cladribine,DDInter5,Abatacept,Major
+DDInter5,Abatacept,DDInter428,Coccidioides immitis spherule,Moderate
+DDInter5,Abatacept,DDInter500,Denosumab,Moderate
+DDInter5,Abatacept,DDInter564,Dimethyl fumarate,Moderate
+DDInter5,Abatacept,DDInter574,Diroximel fumarate,Moderate
+DDInter5,Abatacept,DDInter614,Echinacea,Minor
+DDInter623,Efalizumab,DDInter5,Abatacept,Moderate
+DDInter687,Etanercept,DDInter5,Abatacept,Major
+DDInter5,Abatacept,DDInter737,Fingolimod,Major
+DDInter5,Abatacept,DDInter837,Golimumab,Major
+DDInter5,Abatacept,DDInter858,Hepatitis A Vaccine,Moderate
+DDInter5,Abatacept,DDInter860,Hepatitis B Vaccine (Recombinant),Moderate
+DDInter5,Abatacept,DDInter875,Human papillomavirus type 11 L1 capsid protein antigen,Moderate
+DDInter923,Infliximab,DDInter5,Abatacept,Major
+DDInter5,Abatacept,DDInter924,Influenza A virus A/California/7/2009 (H1N1)-like antigen (propiolactone inactivated),Moderate
+DDInter5,Abatacept,DDInter925,Influenza A virus A/Vietnam/1194/2004 (H5N1) antigen (formaldehyde inactivated),Moderate
+DDInter5,Abatacept,DDInter1017,Lactobacillus acidophilus,Moderate
+DDInter1033,Leflunomide,DDInter5,Abatacept,Major
+DDInter1109,Lyme disease vaccine (recombinant OspA),DDInter5,Abatacept,Moderate
+DDInter5,Abatacept,DDInter1127,Measles virus vaccine live attenuated,Major
+DDInter5,Abatacept,DDInter1147,Meningococcal polysaccharide vaccine group C,Moderate
+DDInter5,Abatacept,DDInter1240,Monomethyl fumarate,Moderate
+DDInter5,Abatacept,DDInter1248,Mumps virus strain B level jeryl lynn live antigen,Major
+DDInter1268,Natalizumab,DDInter5,Abatacept,Major
+DDInter5,Abatacept,DDInter1321,Ocrelizumab,Moderate
+DDInter5,Abatacept,DDInter1335,Omacetaxine mepesuccinate,Moderate
+DDInter5,Abatacept,DDInter1376,Ozanimod,Major
+DDInter5,Abatacept,DDInter1486,Poliovirus type 1 antigen (formaldehyde inactivated),Moderate
+DDInter5,Abatacept,DDInter1594,Rilonacept,Moderate
+DDInter5,Abatacept,DDInter1614,Roflumilast,Moderate
+DDInter5,Abatacept,DDInter1623,Rotavirus vaccine,Major
+DDInter5,Abatacept,DDInter1625,Rubella virus vaccine,Major
+DDInter5,Abatacept,DDInter1643,Sarilumab,Major
+DDInter5,Abatacept,DDInter1436,Pfizer-BioNTech Covid-19 Vaccine,Moderate
+DDInter5,Abatacept,DDInter1644,Satralizumab,Major
+DDInter5,Abatacept,DDInter1676,Siponimod,Major
+DDInter5,Abatacept,DDInter1677,Sipuleucel-T,Moderate
+DDInter5,Abatacept,DDInter1680,"Smallpox (Vaccinia) Vaccine, Live",Major
+DDInter5,Abatacept,DDInter1743,Talimogene laherparepvec,Major
+DDInter5,Abatacept,DDInter1771,Teriflunomide,Major
+DDInter5,Abatacept,DDInter415,Clostridium tetani toxoid antigen (formaldehyde inactivated),Moderate
+DDInter5,Abatacept,DDInter1824,Tocilizumab,Major
+DDInter5,Abatacept,DDInter1825,Tofacitinib,Major
+DDInter5,Abatacept,DDInter1862,Trichophyton mentagrophytes,Moderate
+DDInter5,Abatacept,DDInter1889,Tuberculin purified protein derivative,Moderate
+DDInter5,Abatacept,DDInter1893,Typhoid vaccine (inactivated),Moderate
+DDInter5,Abatacept,DDInter1894,Typhoid vaccine (live),Major
+DDInter5,Abatacept,DDInter1901,Upadacitinib,Major
+DDInter5,Abatacept,DDInter1907,Ustekinumab,Moderate
+DDInter5,Abatacept,DDInter1920,Varicella Zoster Vaccine (Recombinant),Major
+DDInter1943,Vitamin E,DDInter5,Abatacept,Minor
+DDInter5,Abatacept,DDInter1953,Yellow Fever Vaccine,Major
+DDInter5,Abatacept,DDInter1963,Zinc acetate,Minor
+DDInter5,Abatacept,DDInter1964,Zinc chloride,Minor
+DDInter5,Abatacept,DDInter1965,Zinc gluconate,Minor
+DDInter5,Abatacept,DDInter1966,Zinc sulfate,Minor
+DDInter6,Abciximab,DDInter9,Acalabrutinib,Major
+DDInter6,Abciximab,DDInter1848,Trastuzumab emtansine,Major
+DDInter6,Abciximab,DDInter93,Anagrelide,Major
+DDInter6,Abciximab,DDInter262,Cabozantinib,Major
+DDInter6,Abciximab,DDInter336,Celecoxib,Moderate
+DDInter6,Abciximab,DDInter484,Dasatinib,Major
+DDInter6,Abciximab,DDInter899,Ibrutinib,Major
+DDInter6,Abciximab,DDInter1296,Nintedanib,Moderate
+DDInter6,Abciximab,DDInter1297,Niraparib,Moderate
+DDInter6,Abciximab,DDInter1335,Omacetaxine mepesuccinate,Major
+DDInter6,Abciximab,DDInter1387,Panobinostat,Major
+DDInter6,Abciximab,DDInter1492,Ponatinib,Major
+DDInter6,Abciximab,DDInter1566,Ramucirumab,Major
+DDInter6,Abciximab,DDInter1576,Regorafenib,Major
+DDInter27,Adalimumab,DDInter7,Abemaciclib,Major
+DDInter7,Abemaciclib,DDInter867,Human adenovirus e serotype 4 strain cl-68578 antigen,Moderate
+DDInter40,Alefacept,DDInter7,Abemaciclib,Moderate
+DDInter41,Alemtuzumab,DDInter7,Abemaciclib,Moderate
+DDInter71,Aminoglutethimide,DDInter7,Abemaciclib,Moderate
+DDInter81,Amobarbital,DDInter7,Abemaciclib,Moderate
+DDInter90,Amprenavir,DDInter7,Abemaciclib,Moderate
+DDInter94,Anakinra,DDInter7,Abemaciclib,Moderate
+DDInter100,Anthrax vaccine,DDInter7,Abemaciclib,Moderate
+DDInter107,Apalutamide,DDInter7,Abemaciclib,Major
+DDInter112,Aprepitant,DDInter7,Abemaciclib,Moderate
+DDInter119,Armodafinil,DDInter7,Abemaciclib,Moderate
+DDInter129,Atazanavir,DDInter7,Abemaciclib,Major
+DDInter150,Azathioprine,DDInter7,Abemaciclib,Moderate
+DDInter165,Baricitinib,DDInter7,Abemaciclib,Major
+DDInter160,Bacillus calmette-guerin substrain tice live antigen,DDInter7,Abemaciclib,Major
+DDInter170,Bedaquiline,DDInter7,Abemaciclib,Moderate
+DDInter202,Bexarotene,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter206,Bifidobacterium longum infantis,Moderate
+DDInter221,Boceprevir,DDInter7,Abemaciclib,Major
+DDInter223,Bosentan,DDInter7,Abemaciclib,Moderate
+DDInter228,Brentuximab vedotin,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter233,Brigatinib,Moderate
+DDInter256,Butabarbital,DDInter7,Abemaciclib,Moderate
+DDInter257,Butalbital,DDInter7,Abemaciclib,Moderate
+DDInter281,Canakinumab,DDInter7,Abemaciclib,Moderate
+DDInter282,Candida albicans,DDInter7,Abemaciclib,Moderate
+DDInter284,Cannabidiol,DDInter7,Abemaciclib,Moderate
+DDInter293,Carbamazepine,DDInter7,Abemaciclib,Major
+DDInter338,Cenobamate,DDInter7,Abemaciclib,Moderate
+DDInter340,Ceritinib,DDInter7,Abemaciclib,Major
+DDInter342,Certolizumab pegol,DDInter7,Abemaciclib,Major
+DDInter351,Chloramphenicol,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter1931,Vibrio cholerae CVD 103-HgR strain live antigen,Moderate
+DDInter7,Abemaciclib,DDInter1932,Vibrio cholerae CVD 103-HgR strain live antigen (live),Moderate
+DDInter384,Ciprofloxacin,DDInter7,Abemaciclib,Moderate
+DDInter392,Cladribine,DDInter7,Abemaciclib,Major
+DDInter393,Clarithromycin,DDInter7,Abemaciclib,Major
+DDInter405,Clofarabine,DDInter7,Abemaciclib,Moderate
+DDInter416,Clotrimazole,DDInter7,Abemaciclib,Moderate
+DDInter419,Clozapine,DDInter7,Abemaciclib,Major
+DDInter424,Cobicistat,DDInter7,Abemaciclib,Major
+DDInter428,Coccidioides immitis spherule,DDInter7,Abemaciclib,Moderate
+DDInter438,Conivaptan,DDInter7,Abemaciclib,Major
+DDInter448,Crizotinib,DDInter7,Abemaciclib,Moderate
+DDInter462,Dabrafenib,DDInter7,Abemaciclib,Moderate
+DDInter482,Darunavir,DDInter7,Abemaciclib,Moderate
+DDInter484,Dasatinib,DDInter7,Abemaciclib,Moderate
+DDInter488,Deferasirox,DDInter7,Abemaciclib,Moderate
+DDInter489,Deferiprone,DDInter7,Abemaciclib,Major
+DDInter496,Delavirdine,DDInter7,Abemaciclib,Major
+DDInter500,Denosumab,DDInter7,Abemaciclib,Moderate
+DDInter513,Dexamethasone,DDInter7,Abemaciclib,Moderate
+DDInter561,Diltiazem,DDInter7,Abemaciclib,Moderate
+DDInter564,Dimethyl fumarate,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter574,Diroximel fumarate,Moderate
+DDInter602,Dronedarone,DDInter7,Abemaciclib,Moderate
+DDInter612,Duvelisib,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter614,Echinacea,Moderate
+DDInter623,Efalizumab,DDInter7,Abemaciclib,Moderate
+DDInter624,Efavirenz,DDInter7,Abemaciclib,Moderate
+DDInter625,Elagolix,DDInter7,Abemaciclib,Moderate
+DDInter640,Encorafenib,DDInter7,Abemaciclib,Moderate
+DDInter648,Entrectinib,DDInter7,Abemaciclib,Moderate
+DDInter649,Enzalutamide,DDInter7,Abemaciclib,Major
+DDInter655,Epirubicin,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter661,Erdafitinib,Moderate
+DDInter670,Erythromycin,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter674,Eslicarbazepine,Moderate
+DDInter687,Etanercept,DDInter7,Abemaciclib,Major
+DDInter703,Etravirine,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter714,Fedratinib,Moderate
+DDInter715,Felbamate,DDInter7,Abemaciclib,Moderate
+DDInter735,Filgrastim,DDInter7,Abemaciclib,Moderate
+DDInter737,Fingolimod,DDInter7,Abemaciclib,Major
+DDInter743,Fluconazole,DDInter7,Abemaciclib,Moderate
+DDInter777,Fosamprenavir,DDInter7,Abemaciclib,Moderate
+DDInter783,Fosphenytoin,DDInter7,Abemaciclib,Major
+DDInter806,Ganciclovir,DDInter7,Abemaciclib,Moderate
+DDInter837,Golimumab,DDInter7,Abemaciclib,Major
+DDInter843,Griseofulvin,DDInter7,Abemaciclib,Moderate
+DDInter858,Hepatitis A Vaccine,DDInter7,Abemaciclib,Moderate
+DDInter860,Hepatitis B Vaccine (Recombinant),DDInter7,Abemaciclib,Moderate
+DDInter875,Human papillomavirus type 11 L1 capsid protein antigen,DDInter7,Abemaciclib,Moderate
+DDInter905,Idelalisib,DDInter7,Abemaciclib,Major
+DDInter909,Imatinib,DDInter7,Abemaciclib,Moderate
+DDInter917,Indinavir,DDInter7,Abemaciclib,Major
+DDInter923,Infliximab,DDInter7,Abemaciclib,Major
+DDInter7,Abemaciclib,DDInter924,Influenza A virus A/California/7/2009 (H1N1)-like antigen (propiolactone inactivated),Moderate
+DDInter7,Abemaciclib,DDInter925,Influenza A virus A/Vietnam/1194/2004 (H5N1) antigen (formaldehyde inactivated),Moderate
+DDInter947,Interferon beta-1a,DDInter7,Abemaciclib,Moderate
+DDInter948,Interferon beta-1b,DDInter7,Abemaciclib,Moderate
+DDInter980,Isavuconazonium,DDInter7,Abemaciclib,Moderate
+DDInter995,Itraconazole,DDInter7,Abemaciclib,Major
+DDInter7,Abemaciclib,DDInter1000,Ivosidenib,Moderate
+DDInter1008,Ketoconazole,DDInter7,Abemaciclib,Major
+DDInter7,Abemaciclib,DDInter1017,Lactobacillus acidophilus,Moderate
+DDInter1024,Lapatinib,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter1026,Larotrectinib,Moderate
+DDInter1033,Leflunomide,DDInter7,Abemaciclib,Major
+DDInter1038,Lesinurad,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter1039,Letermovir,Moderate
+DDInter1085,Lomitapide,DDInter7,Abemaciclib,Major
+DDInter1087,Lonafarnib,DDInter7,Abemaciclib,Major
+DDInter7,Abemaciclib,DDInter1094,Lorlatinib,Moderate
+DDInter1109,Lyme disease vaccine (recombinant OspA),DDInter7,Abemaciclib,Moderate
+DDInter1127,Measles virus vaccine live attenuated,DDInter7,Abemaciclib,Major
+DDInter7,Abemaciclib,DDInter1147,Meningococcal polysaccharide vaccine group C,Moderate
+DDInter1190,Methylphenobarbital,DDInter7,Abemaciclib,Moderate
+DDInter1164,Metformin,DDInter7,Abemaciclib,Moderate
+DDInter1174,Methotrexate,DDInter7,Abemaciclib,Moderate
+DDInter1201,Metreleptin,DDInter7,Abemaciclib,Moderate
+DDInter1215,Mifepristone,DDInter7,Abemaciclib,Moderate
+DDInter1228,Mipomersen,DDInter7,Abemaciclib,Major
+DDInter1233,Mitotane,DDInter7,Abemaciclib,Major
+DDInter1236,Modafinil,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter1240,Monomethyl fumarate,Moderate
+DDInter1248,Mumps virus strain B level jeryl lynn live antigen,DDInter7,Abemaciclib,Major
+DDInter1256,Nafcillin,DDInter7,Abemaciclib,Moderate
+DDInter1263,Naltrexone,DDInter7,Abemaciclib,Moderate
+DDInter1268,Natalizumab,DDInter7,Abemaciclib,Major
+DDInter1274,Nefazodone,DDInter7,Abemaciclib,Major
+DDInter1276,Nelfinavir,DDInter7,Abemaciclib,Major
+DDInter1285,Nevirapine,DDInter7,Abemaciclib,Moderate
+DDInter1293,Nilotinib,DDInter7,Abemaciclib,Moderate
+DDInter1297,Niraparib,DDInter7,Abemaciclib,Moderate
+DDInter1321,Ocrelizumab,DDInter7,Abemaciclib,Moderate
+DDInter1327,Olaparib,DDInter7,Abemaciclib,Moderate
+DDInter1335,Omacetaxine mepesuccinate,DDInter7,Abemaciclib,Moderate
+DDInter1347,Oritavancin,DDInter7,Abemaciclib,Moderate
+DDInter1351,Osilodrostat,DDInter7,Abemaciclib,Moderate
+DDInter1352,Osimertinib,DDInter7,Abemaciclib,Moderate
+DDInter1360,Oxcarbazepine,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter1376,Ozanimod,Major
+DDInter1379,Palbociclib,DDInter7,Abemaciclib,Moderate
+DDInter1380,Palifermin,DDInter7,Abemaciclib,Moderate
+DDInter1405,Pegfilgrastim,DDInter7,Abemaciclib,Moderate
+DDInter1409,Peginterferon beta-1a,DDInter7,Abemaciclib,Moderate
+DDInter1423,Pentobarbital,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter1435,Pexidartinib,Major
+DDInter1442,Phenobarbital,DDInter7,Abemaciclib,Major
+DDInter1451,Phenylbutazone,DDInter7,Abemaciclib,Moderate
+DDInter1460,Phenytoin,DDInter7,Abemaciclib,Major
+DDInter1486,Poliovirus type 1 antigen (formaldehyde inactivated),DDInter7,Abemaciclib,Moderate
+DDInter1494,Posaconazole,DDInter7,Abemaciclib,Major
+DDInter1521,Primidone,DDInter7,Abemaciclib,Major
+DDInter1561,Radium Ra 223 dichloride,DDInter7,Abemaciclib,Moderate
+DDInter1570,Ranolazine,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter1578,Remdesivir,Moderate
+DDInter1588,Ribociclib,DDInter7,Abemaciclib,Moderate
+DDInter1589,Rifabutin,DDInter7,Abemaciclib,Moderate
+DDInter1590,Rifampicin,DDInter7,Abemaciclib,Major
+DDInter1592,Rifapentine,DDInter7,Abemaciclib,Major
+DDInter1594,Rilonacept,DDInter7,Abemaciclib,Moderate
+DDInter1607,Ritonavir,DDInter7,Abemaciclib,Major
+DDInter1614,Roflumilast,DDInter7,Abemaciclib,Moderate
+DDInter1623,Rotavirus vaccine,DDInter7,Abemaciclib,Major
+DDInter1625,Rubella virus vaccine,DDInter7,Abemaciclib,Major
+DDInter1627,Rufinamide,DDInter7,Abemaciclib,Moderate
+DDInter1638,Samarium (153Sm) lexidronam,DDInter7,Abemaciclib,Major
+DDInter1640,Saquinavir,DDInter7,Abemaciclib,Major
+DDInter1642,Sargramostim,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter1436,Pfizer-BioNTech Covid-19 Vaccine,Moderate
+DDInter1650,Secobarbital,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter1658,Selpercatinib,Moderate
+DDInter7,Abemaciclib,DDInter1676,Siponimod,Major
+DDInter1677,Sipuleucel-T,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter1680,"Smallpox (Vaccinia) Vaccine, Live",Major
+DDInter1692,"Sodium phosphate, monobasic (p32)",DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter1698,Somapacitan,Moderate
+DDInter1700,Somatrem,DDInter7,Abemaciclib,Moderate
+DDInter1699,Somatotropin,DDInter7,Abemaciclib,Moderate
+DDInter1708,St. John's Wort,DDInter7,Abemaciclib,Major
+DDInter1711,Stiripentol,DDInter7,Abemaciclib,Moderate
+DDInter1715,Strontium chloride Sr-89,DDInter7,Abemaciclib,Moderate
+DDInter1726,Sulfinpyrazone,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter1743,Talimogene laherparepvec,Major
+DDInter1755,Telaprevir,DDInter7,Abemaciclib,Major
+DDInter1758,Telithromycin,DDInter7,Abemaciclib,Major
+DDInter7,Abemaciclib,DDInter1760,Telotristat ethyl,Moderate
+DDInter1771,Teriflunomide,DDInter7,Abemaciclib,Major
+DDInter415,Clostridium tetani toxoid antigen (formaldehyde inactivated),DDInter7,Abemaciclib,Moderate
+DDInter1814,Tioguanine,DDInter7,Abemaciclib,Moderate
+DDInter1802,Ticagrelor,DDInter7,Abemaciclib,Moderate
+DDInter1825,Tofacitinib,DDInter7,Abemaciclib,Major
+DDInter1835,Topotecan,DDInter7,Abemaciclib,Moderate
+DDInter1840,Trabectedin,DDInter7,Abemaciclib,Moderate
+DDInter1862,Trichophyton mentagrophytes,DDInter7,Abemaciclib,Moderate
+DDInter1881,Troglitazone,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter1882,Troleandomycin,Major
+DDInter1889,Tuberculin purified protein derivative,DDInter7,Abemaciclib,Moderate
+DDInter1891,Tucatinib,DDInter7,Abemaciclib,Major
+DDInter7,Abemaciclib,DDInter1893,Typhoid vaccine (inactivated),Moderate
+DDInter7,Abemaciclib,DDInter1894,Typhoid vaccine (live),Major
+DDInter7,Abemaciclib,DDInter1901,Upadacitinib,Major
+DDInter1907,Ustekinumab,DDInter7,Abemaciclib,Moderate
+DDInter1912,Valganciclovir,DDInter7,Abemaciclib,Moderate
+DDInter7,Abemaciclib,DDInter1920,Varicella Zoster Vaccine (Recombinant),Major
+DDInter1925,Vemurafenib,DDInter7,Abemaciclib,Moderate
+DDInter1928,Verapamil,DDInter7,Abemaciclib,Moderate
+DDInter1946,Voriconazole,DDInter7,Abemaciclib,Major
+DDInter7,Abemaciclib,DDInter1949,Voxelotor,Moderate
+DDInter1953,Yellow Fever Vaccine,DDInter7,Abemaciclib,Major
+DDInter8,Abiraterone,DDInter9,Acalabrutinib,Moderate
+DDInter31,Adenosine,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter32,Afatinib,Moderate
+DDInter1632,Salbutamol,DDInter8,Abiraterone,Moderate
+DDInter44,Alfuzosin,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter46,Aliskiren,Moderate
+DDInter76,Amiodarone,DDInter8,Abiraterone,Major
+DDInter8,Abiraterone,DDInter77,Amisulpride,Major
+DDInter78,Amitriptyline,DDInter8,Abiraterone,Moderate
+DDInter82,Amoxapine,DDInter8,Abiraterone,Moderate
+DDInter84,Amphetamine,DDInter8,Abiraterone,Moderate
+DDInter90,Amprenavir,DDInter8,Abiraterone,Minor
+DDInter93,Anagrelide,DDInter8,Abiraterone,Major
+DDInter8,Abiraterone,DDInter107,Apalutamide,Major
+DDInter8,Abiraterone,DDInter108,Apixaban,Moderate
+DDInter109,Apomorphine,DDInter8,Abiraterone,Moderate
+DDInter116,Arformoterol,DDInter8,Abiraterone,Moderate
+DDInter118,Aripiprazole,DDInter8,Abiraterone,Moderate
+DDInter120,Arsenic trioxide,DDInter8,Abiraterone,Major
+DDInter8,Abiraterone,DDInter125,Asenapine,Moderate
+DDInter8,Abiraterone,DDInter126,Asparaginase Erwinia chrysanthemi,Moderate
+DDInter127,Asparaginase Escherichia coli,DDInter8,Abiraterone,Moderate
+DDInter128,Astemizole,DDInter8,Abiraterone,Moderate
+DDInter129,Atazanavir,DDInter8,Abiraterone,Minor
+DDInter132,Atomoxetine,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter142,Avapritinib,Moderate
+DDInter157,Azithromycin,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter170,Bedaquiline,Major
+DDInter192,Bepridil,DDInter8,Abiraterone,Major
+DDInter8,Abiraterone,DDInter210,Binimetinib,Moderate
+DDInter8,Abiraterone,DDInter212,Bisacodyl,Moderate
+DDInter8,Abiraterone,DDInter221,Boceprevir,Minor
+DDInter8,Abiraterone,DDInter224,Bosutinib,Moderate
+DDInter8,Abiraterone,DDInter228,Brentuximab vedotin,Moderate
+DDInter8,Abiraterone,DDInter231,Brexpiprazole,Major
+DDInter8,Abiraterone,DDInter233,Brigatinib,Moderate
+DDInter239,Brivaracetam,DDInter8,Abiraterone,Minor
+DDInter251,Buprenorphine,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter262,Cabozantinib,Major
+DDInter8,Abiraterone,DDInter264,Calaspargase pegol,Moderate
+DDInter8,Abiraterone,DDInter284,Cannabidiol,Moderate
+DDInter289,Capromab pendetide,DDInter8,Abiraterone,Moderate
+DDInter293,Carbamazepine,DDInter8,Abiraterone,Major
+DDInter8,Abiraterone,DDInter300,Cariprazine,Moderate
+DDInter305,Carvedilol,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter787,Frangula purshiana bark,Moderate
+DDInter8,Abiraterone,DDInter307,Castor oil,Moderate
+DDInter8,Abiraterone,DDInter338,Cenobamate,Moderate
+DDInter8,Abiraterone,DDInter340,Ceritinib,Major
+DDInter341,Cerivastatin,DDInter8,Abiraterone,Moderate
+DDInter346,Cevimeline,DDInter8,Abiraterone,Moderate
+DDInter359,Chloroquine,DDInter8,Abiraterone,Moderate
+DDInter362,Chlorpheniramine,DDInter8,Abiraterone,Moderate
+DDInter363,Chlorpromazine,DDInter8,Abiraterone,Moderate
+DDInter384,Ciprofloxacin,DDInter8,Abiraterone,Moderate
+DDInter385,Cisapride,DDInter8,Abiraterone,Major
+DDInter388,Citalopram,DDInter8,Abiraterone,Major
+DDInter393,Clarithromycin,DDInter8,Abiraterone,Moderate
+DDInter405,Clofarabine,DDInter8,Abiraterone,Moderate
+DDInter406,Clofazimine,DDInter8,Abiraterone,Moderate
+DDInter410,Clomipramine,DDInter8,Abiraterone,Moderate
+DDInter419,Clozapine,DDInter8,Abiraterone,Major
+DDInter8,Abiraterone,DDInter424,Cobicistat,Minor
+DDInter425,Cobimetinib,DDInter8,Abiraterone,Moderate
+DDInter429,Codeine,DDInter8,Abiraterone,Moderate
+DDInter438,Conivaptan,DDInter8,Abiraterone,Minor
+DDInter8,Abiraterone,DDInter448,Crizotinib,Major
+DDInter8,Abiraterone,DDInter462,Dabrafenib,Moderate
+DDInter8,Abiraterone,DDInter464,Daclatasvir,Moderate
+DDInter480,Darifenacin,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter481,Darolutamide,Minor
+DDInter484,Dasatinib,DDInter8,Abiraterone,Moderate
+DDInter485,Daunorubicin,DDInter8,Abiraterone,Moderate
+DDInter486,Daunorubicin (liposomal),DDInter8,Abiraterone,Moderate
+DDInter496,Delavirdine,DDInter8,Abiraterone,Minor
+DDInter504,Desipramine,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter512,Deutetrabenazine,Moderate
+DDInter518,Dexfenfluramine,DDInter8,Abiraterone,Moderate
+DDInter527,Dextromethorphan,DDInter8,Abiraterone,Moderate
+DDInter537,Diclofenac,DDInter8,Abiraterone,Moderate
+DDInter557,Dihydroergotamine,DDInter8,Abiraterone,Moderate
+DDInter569,Diphenhydramine,DDInter8,Abiraterone,Moderate
+DDInter575,Disopyramide,DDInter8,Abiraterone,Major
+DDInter580,Dofetilide,DDInter8,Abiraterone,Major
+DDInter581,Dolasetron,DDInter8,Abiraterone,Major
+DDInter583,Donepezil,DDInter8,Abiraterone,Minor
+DDInter8,Abiraterone,DDInter585,Doravirine,Minor
+DDInter593,Doxepin,DDInter8,Abiraterone,Moderate
+DDInter594,Doxepin (topical),DDInter8,Abiraterone,Moderate
+DDInter596,Doxorubicin,DDInter8,Abiraterone,Moderate
+DDInter597,Doxorubicin (liposomal),DDInter8,Abiraterone,Moderate
+DDInter602,Dronedarone,DDInter8,Abiraterone,Major
+DDInter603,Droperidol,DDInter8,Abiraterone,Major
+DDInter608,Duloxetine,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter612,Duvelisib,Moderate
+DDInter8,Abiraterone,DDInter614,Echinacea,Moderate
+DDInter8,Abiraterone,DDInter621,Edoxaban,Major
+DDInter624,Efavirenz,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter625,Elagolix,Moderate
+DDInter8,Abiraterone,DDInter629,Eliglustat,Major
+DDInter8,Abiraterone,DDInter632,Eluxadoline,Moderate
+DDInter8,Abiraterone,DDInter640,Encorafenib,Moderate
+DDInter8,Abiraterone,DDInter648,Entrectinib,Moderate
+DDInter8,Abiraterone,DDInter649,Enzalutamide,Major
+DDInter655,Epirubicin,DDInter8,Abiraterone,Moderate
+DDInter664,Ergometrine,DDInter8,Abiraterone,Moderate
+DDInter665,Ergotamine,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter666,Eribulin,Moderate
+DDInter670,Erythromycin,DDInter8,Abiraterone,Moderate
+DDInter672,Escitalopram,DDInter8,Abiraterone,Major
+DDInter704,Everolimus,DDInter8,Abiraterone,Moderate
+DDInter708,Ezogabine,DDInter8,Abiraterone,Moderate
+DDInter712,Famotidine,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter714,Fedratinib,Moderate
+DDInter717,Fenfluramine,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter737,Fingolimod,Major
+DDInter740,Flecainide,DDInter8,Abiraterone,Moderate
+DDInter741,Flibanserin,DDInter8,Abiraterone,Moderate
+DDInter743,Fluconazole,DDInter8,Abiraterone,Moderate
+DDInter758,Fluoxetine,DDInter8,Abiraterone,Moderate
+DDInter760,Fluphenazine,DDInter8,Abiraterone,Moderate
+DDInter769,Fluvastatin,DDInter8,Abiraterone,Moderate
+DDInter770,Fluvoxamine,DDInter8,Abiraterone,Moderate
+DDInter776,Formoterol,DDInter8,Abiraterone,Moderate
+DDInter777,Fosamprenavir,DDInter8,Abiraterone,Minor
+DDInter779,Foscarnet,DDInter8,Abiraterone,Moderate
+DDInter783,Fosphenytoin,DDInter8,Abiraterone,Major
+DDInter8,Abiraterone,DDInter785,Fostamatinib,Moderate
+DDInter8,Abiraterone,DDInter786,Fostemsavir,Moderate
+DDInter802,Galantamine,DDInter8,Abiraterone,Moderate
+DDInter809,Gatifloxacin,DDInter8,Abiraterone,Major
+DDInter813,Gemifloxacin,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter817,Gilteritinib,Moderate
+DDInter8,Abiraterone,DDInter822,Glasdegib,Moderate
+DDInter8,Abiraterone,DDInter832,Glycerin,Moderate
+DDInter840,Granisetron,DDInter8,Abiraterone,Moderate
+DDInter842,Grepafloxacin,DDInter8,Abiraterone,Major
+DDInter847,Guanfacine,DDInter8,Abiraterone,Moderate
+DDInter852,Halofantrine,DDInter8,Abiraterone,Major
+DDInter853,Haloperidol,DDInter8,Abiraterone,Major
+DDInter854,Halothane,DDInter8,Abiraterone,Moderate
+DDInter884,Hydrocodone,DDInter8,Abiraterone,Major
+DDInter893,Hydroxychloroquine,DDInter8,Abiraterone,Moderate
+DDInter895,Hydroxyzine,DDInter8,Abiraterone,Moderate
+DDInter901,Ibutilide,DDInter8,Abiraterone,Major
+DDInter904,Idarubicin,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter905,Idelalisib,Moderate
+DDInter907,Iloperidone,DDInter8,Abiraterone,Major
+DDInter912,Imipramine,DDInter8,Abiraterone,Moderate
+DDInter915,Indacaterol,DDInter8,Abiraterone,Moderate
+DDInter917,Indinavir,DDInter8,Abiraterone,Minor
+DDInter8,Abiraterone,DDInter927,Inotuzumab ozogamicin,Moderate
+DDInter947,Interferon beta-1a,DDInter8,Abiraterone,Moderate
+DDInter948,Interferon beta-1b,DDInter8,Abiraterone,Moderate
+DDInter973,Irinotecan,DDInter8,Abiraterone,Moderate
+DDInter974,Irinotecan (liposomal),DDInter8,Abiraterone,Moderate
+DDInter982,Isoetharine,DDInter8,Abiraterone,Moderate
+DDInter987,Isoprenaline,DDInter8,Abiraterone,Moderate
+DDInter991,Isotretinoin,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter994,Istradefylline,Moderate
+DDInter995,Itraconazole,DDInter8,Abiraterone,Minor
+DDInter8,Abiraterone,DDInter996,Ivabradine,Major
+DDInter8,Abiraterone,DDInter997,Ivacaftor,Moderate
+DDInter8,Abiraterone,DDInter1000,Ivosidenib,Major
+DDInter1008,Ketoconazole,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1016,Lactitol,Moderate
+DDInter1018,Lactulose,DDInter8,Abiraterone,Moderate
+DDInter1024,Lapatinib,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1026,Larotrectinib,Moderate
+DDInter8,Abiraterone,DDInter1032,Lefamulin,Major
+DDInter1033,Leflunomide,DDInter8,Abiraterone,Major
+DDInter8,Abiraterone,DDInter1036,Lenvatinib,Moderate
+DDInter8,Abiraterone,DDInter1038,Lesinurad,Moderate
+DDInter8,Abiraterone,DDInter1063,Levosalbutamol,Moderate
+DDInter1055,Levofloxacin,DDInter8,Abiraterone,Moderate
+DDInter1043,Levacetylmethadol,DDInter8,Abiraterone,Major
+DDInter1078,Lisdexamfetamine,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1081,Lithium carbonate,Moderate
+DDInter1083,Lofexidine,DDInter8,Abiraterone,Moderate
+DDInter1084,Lomefloxacin,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1085,Lomitapide,Major
+DDInter8,Abiraterone,DDInter1087,Lonafarnib,Moderate
+DDInter1088,Loperamide,DDInter8,Abiraterone,Major
+DDInter8,Abiraterone,DDInter1094,Lorlatinib,Moderate
+DDInter8,Abiraterone,DDInter1102,Lumateperone,Moderate
+DDInter8,Abiraterone,DDInter1104,Lurasidone,Moderate
+DDInter8,Abiraterone,DDInter1105,Lurbinectedin,Moderate
+DDInter8,Abiraterone,DDInter1106,Lusutrombopag,Moderate
+DDInter8,Abiraterone,DDInter1110,Macimorelin,Major
+DDInter8,Abiraterone,DDInter1115,Magnesium citrate,Moderate
+DDInter8,Abiraterone,DDInter1118,Magnesium hydroxide,Moderate
+DDInter1124,Maprotiline,DDInter8,Abiraterone,Moderate
+DDInter1140,Mefloquine,DDInter8,Abiraterone,Moderate
+DDInter1159,Mesoridazine,DDInter8,Abiraterone,Major
+DDInter1346,Orciprenaline,DDInter8,Abiraterone,Moderate
+DDInter1166,Methadone,DDInter8,Abiraterone,Major
+DDInter1161,Metamfetamine,DDInter8,Abiraterone,Moderate
+DDInter1168,Methdilazine,DDInter8,Abiraterone,Moderate
+DDInter1174,Methotrexate,DDInter8,Abiraterone,Moderate
+DDInter1175,Methotrimeprazine,DDInter8,Abiraterone,Moderate
+DDInter1187,Methylergometrine,DDInter8,Abiraterone,Moderate
+DDInter1194,Methysergide,DDInter8,Abiraterone,Moderate
+DDInter1197,Metoclopramide,DDInter8,Abiraterone,Moderate
+DDInter1200,Metoprolol,DDInter8,Abiraterone,Moderate
+DDInter1202,Metronidazole,DDInter8,Abiraterone,Minor
+DDInter1206,Mexiletine,DDInter8,Abiraterone,Moderate
+DDInter1213,Midodrine,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1214,Midostaurin,Moderate
+DDInter1215,Mifepristone,DDInter8,Abiraterone,Major
+DDInter8,Abiraterone,DDInter1223,Mineral oil,Moderate
+DDInter1228,Mipomersen,DDInter8,Abiraterone,Major
+DDInter1230,Mirtazapine,DDInter8,Abiraterone,Moderate
+DDInter1233,Mitotane,DDInter8,Abiraterone,Major
+DDInter1234,Mitoxantrone,DDInter8,Abiraterone,Moderate
+DDInter1242,Montelukast,DDInter8,Abiraterone,Moderate
+DDInter1247,Moxifloxacin,DDInter8,Abiraterone,Major
+DDInter8,Abiraterone,DDInter1261,Naloxegol,Minor
+DDInter1263,Naltrexone,DDInter8,Abiraterone,Moderate
+DDInter1271,Nebivolol,DDInter8,Abiraterone,Moderate
+DDInter1274,Nefazodone,DDInter8,Abiraterone,Minor
+DDInter1276,Nelfinavir,DDInter8,Abiraterone,Minor
+DDInter1285,Nevirapine,DDInter8,Abiraterone,Moderate
+DDInter1293,Nilotinib,DDInter8,Abiraterone,Major
+DDInter8,Abiraterone,DDInter1296,Nintedanib,Moderate
+DDInter1300,Nitisinone,DDInter8,Abiraterone,Moderate
+DDInter1313,Norfloxacin,DDInter8,Abiraterone,Moderate
+DDInter1316,Nortriptyline,DDInter8,Abiraterone,Moderate
+DDInter1325,Ofloxacin,DDInter8,Abiraterone,Moderate
+DDInter1326,Olanzapine,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1329,Oliceridine,Major
+DDInter8,Abiraterone,DDInter1331,Olodaterol,Moderate
+DDInter1342,Ondansetron,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1351,Osilodrostat,Moderate
+DDInter8,Abiraterone,DDInter1352,Osimertinib,Major
+DDInter1355,Oxaliplatin,DDInter8,Abiraterone,Moderate
+DDInter1356,Oxamniquine,DDInter8,Abiraterone,Moderate
+DDInter1366,Oxycodone,DDInter8,Abiraterone,Major
+DDInter1375,Oxytocin,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1376,Ozanimod,Major
+DDInter1377,Paclitaxel,DDInter8,Abiraterone,Moderate
+DDInter1378,Paclitaxel (protein-bound),DDInter8,Abiraterone,Moderate
+DDInter1381,Paliperidone,DDInter8,Abiraterone,Moderate
+DDInter1382,Palonosetron,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1387,Panobinostat,Major
+DDInter1389,Papaverine,DDInter8,Abiraterone,Major
+DDInter1397,Paroxetine,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1398,Pasireotide,Major
+DDInter8,Abiraterone,DDInter1400,Pazopanib,Moderate
+DDInter1404,Pegaspargase,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1409,Peginterferon beta-1a,Moderate
+DDInter1420,Pentamidine,DDInter8,Abiraterone,Moderate
+DDInter1429,Perflutren,DDInter8,Abiraterone,Moderate
+DDInter1432,Perphenazine,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1435,Pexidartinib,Major
+DDInter1442,Phenobarbital,DDInter8,Abiraterone,Major
+DDInter1443,Phenolphthalein,DDInter8,Abiraterone,Moderate
+DDInter1460,Phenytoin,DDInter8,Abiraterone,Major
+DDInter1467,Pimavanserin,DDInter8,Abiraterone,Moderate
+DDInter1470,Pimozide,DDInter8,Abiraterone,Major
+DDInter1471,Pindolol,DDInter8,Abiraterone,Moderate
+DDInter1472,Pioglitazone,DDInter8,Abiraterone,Moderate
+DDInter1476,Pirbuterol,DDInter8,Abiraterone,Moderate
+DDInter1477,Pirfenidone,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1485,Polatuzumab vedotin,Moderate
+DDInter8,Abiraterone,DDInter1488,Polyethylene glycol (3350),Moderate
+DDInter8,Abiraterone,DDInter1487,Polyethylene glycol (3350 with electrolytes),Moderate
+DDInter1494,Posaconazole,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1504,Pralsetinib,Moderate
+DDInter1520,Primaquine,DDInter8,Abiraterone,Moderate
+DDInter1521,Primidone,DDInter8,Abiraterone,Major
+DDInter1523,Probucol,DDInter8,Abiraterone,Moderate
+DDInter1524,Procainamide,DDInter8,Abiraterone,Major
+DDInter1527,Prochlorperazine,DDInter8,Abiraterone,Moderate
+DDInter1532,Promazine,DDInter8,Abiraterone,Moderate
+DDInter1533,Promethazine,DDInter8,Abiraterone,Moderate
+DDInter1534,Propafenone,DDInter8,Abiraterone,Moderate
+DDInter1537,Propiomazine,DDInter8,Abiraterone,Moderate
+DDInter1538,Propofol,DDInter8,Abiraterone,Moderate
+DDInter528,Dextropropoxyphene,DDInter8,Abiraterone,Moderate
+DDInter1539,Propranolol,DDInter8,Abiraterone,Moderate
+DDInter1543,Protriptyline,DDInter8,Abiraterone,Moderate
+DDInter1553,Quetiapine,DDInter8,Abiraterone,Moderate
+DDInter1556,Quinidine,DDInter8,Abiraterone,Major
+DDInter1557,Quinine,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1561,Radium Ra 223 dichloride,Major
+DDInter1570,Ranolazine,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1578,Remdesivir,Moderate
+DDInter1581,Repaglinide,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1586,Revefenacin,Moderate
+DDInter8,Abiraterone,DDInter1588,Ribociclib,Major
+DDInter1589,Rifabutin,DDInter8,Abiraterone,Major
+DDInter1590,Rifampicin,DDInter8,Abiraterone,Major
+DDInter1592,Rifapentine,DDInter8,Abiraterone,Major
+DDInter8,Abiraterone,DDInter1595,Rilpivirine,Moderate
+DDInter8,Abiraterone,DDInter1598,Rimegepant,Moderate
+DDInter8,Abiraterone,DDInter1601,Ripretinib,Moderate
+DDInter1605,Risperidone,DDInter8,Abiraterone,Moderate
+DDInter1606,Ritodrine,DDInter8,Abiraterone,Moderate
+DDInter1607,Ritonavir,DDInter8,Abiraterone,Minor
+DDInter8,Abiraterone,DDInter1616,Romidepsin,Moderate
+DDInter1621,Rosiglitazone,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1626,Rucaparib,Moderate
+DDInter1635,Salmeterol,DDInter8,Abiraterone,Moderate
+DDInter1640,Saquinavir,DDInter8,Abiraterone,Major
+DDInter8,Abiraterone,DDInter1656,Selexipag,Moderate
+DDInter8,Abiraterone,DDInter1658,Selpercatinib,Major
+DDInter1662,Sertraline,DDInter8,Abiraterone,Moderate
+DDInter1664,Sevoflurane,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1676,Siponimod,Major
+DDInter1696,Solifenacin,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1698,Somapacitan,Moderate
+DDInter8,Abiraterone,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1701,Sonidegib,Moderate
+DDInter1702,Sorafenib,DDInter8,Abiraterone,Moderate
+DDInter1704,Sotalol,DDInter8,Abiraterone,Major
+DDInter1705,Sparfloxacin,DDInter8,Abiraterone,Major
+DDInter1707,Spironolactone,DDInter8,Abiraterone,Moderate
+DDInter1708,St. John's Wort,DDInter8,Abiraterone,Major
+DDInter8,Abiraterone,DDInter1711,Stiripentol,Moderate
+DDInter1724,Sulfamethoxazole,DDInter8,Abiraterone,Minor
+DDInter1731,Sunitinib,DDInter8,Abiraterone,Moderate
+DDInter1735,Tacrolimus,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1742,Talazoparib,Moderate
+DDInter1744,Tamoxifen,DDInter8,Abiraterone,Major
+DDInter1745,Tamsulosin,DDInter8,Abiraterone,Moderate
+DDInter1755,Telaprevir,DDInter8,Abiraterone,Minor
+DDInter8,Abiraterone,DDInter1756,Telavancin,Moderate
+DDInter1758,Telithromycin,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1760,Telotristat ethyl,Moderate
+DDInter1769,Terbutaline,DDInter8,Abiraterone,Moderate
+DDInter1770,Terfenadine,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1771,Teriflunomide,Major
+DDInter1778,Tetrabenazine,DDInter8,Abiraterone,Moderate
+DDInter1789,Thalidomide,DDInter8,Abiraterone,Moderate
+DDInter1793,Thiethylperazine,DDInter8,Abiraterone,Moderate
+DDInter1814,Tioguanine,DDInter8,Abiraterone,Moderate
+DDInter1796,Thioridazine,DDInter8,Abiraterone,Major
+DDInter1809,Timolol,DDInter8,Abiraterone,Moderate
+DDInter1810,Timolol (ophthalmic),DDInter8,Abiraterone,Moderate
+DDInter1821,Tizanidine,DDInter8,Abiraterone,Moderate
+DDInter1832,Tolterodine,DDInter8,Abiraterone,Minor
+DDInter1837,Toremifene,DDInter8,Abiraterone,Major
+DDInter1836,Torasemide,DDInter8,Abiraterone,Moderate
+DDInter1840,Trabectedin,DDInter8,Abiraterone,Moderate
+DDInter1841,Tramadol,DDInter8,Abiraterone,Moderate
+DDInter1851,Trazodone,DDInter8,Abiraterone,Moderate
+DDInter1852,Treprostinil,DDInter8,Abiraterone,Moderate
+DDInter1853,Tretinoin,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1863,Triclabendazole,Moderate
+DDInter1866,Trifluoperazine,DDInter8,Abiraterone,Moderate
+DDInter1867,Triflupromazine,DDInter8,Abiraterone,Moderate
+DDInter45,Alimemazine,DDInter8,Abiraterone,Moderate
+DDInter1876,Trimipramine,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1882,Troleandomycin,Minor
+DDInter8,Abiraterone,DDInter1891,Tucatinib,Major
+DDInter8,Abiraterone,DDInter1896,Ubrogepant,Moderate
+DDInter8,Abiraterone,DDInter1901,Upadacitinib,Moderate
+DDInter8,Abiraterone,DDInter1909,Valbenazine,Moderate
+DDInter1917,Vandetanib,DDInter8,Abiraterone,Major
+DDInter1918,Vardenafil,DDInter8,Abiraterone,Moderate
+DDInter1921,Vasopressin,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1925,Vemurafenib,Major
+DDInter8,Abiraterone,DDInter1926,Venetoclax,Major
+DDInter1927,Venlafaxine,DDInter8,Abiraterone,Moderate
+DDInter1946,Voriconazole,DDInter8,Abiraterone,Moderate
+DDInter8,Abiraterone,DDInter1959,Zanubrutinib,Moderate
+DDInter1967,Ziprasidone,DDInter8,Abiraterone,Major
+DDInter27,Adalimumab,DDInter1377,Paclitaxel,Major
+DDInter1377,Paclitaxel,DDInter867,Human adenovirus e serotype 4 strain cl-68578 antigen,Moderate
+DDInter1377,Paclitaxel,DDInter1848,Trastuzumab emtansine,Moderate
+DDInter40,Alefacept,DDInter1377,Paclitaxel,Moderate
+DDInter41,Alemtuzumab,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter53,Alpelisib,Moderate
+DDInter71,Aminoglutethimide,DDInter1377,Paclitaxel,Moderate
+DDInter76,Amiodarone,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter81,Amobarbital,Moderate
+DDInter90,Amprenavir,DDInter1377,Paclitaxel,Major
+DDInter94,Anakinra,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter100,Anthrax vaccine,Moderate
+DDInter1377,Paclitaxel,DDInter107,Apalutamide,Moderate
+DDInter112,Aprepitant,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter119,Armodafinil,Minor
+DDInter124,Ascorbic acid,DDInter1377,Paclitaxel,Minor
+DDInter129,Atazanavir,DDInter1377,Paclitaxel,Major
+DDInter133,Atorvastatin,DDInter1377,Paclitaxel,Moderate
+DDInter139,Auranofin,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter140,Aurothioglucose,Moderate
+DDInter150,Azathioprine,DDInter1377,Paclitaxel,Moderate
+DDInter157,Azithromycin,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter165,Baricitinib,Major
+DDInter1377,Paclitaxel,DDInter160,Bacillus calmette-guerin substrain tice live antigen,Major
+DDInter1377,Paclitaxel,DDInter183,Benznidazole,Moderate
+DDInter1377,Paclitaxel,DDInter192,Bepridil,Moderate
+DDInter202,Bexarotene,DDInter1377,Paclitaxel,Moderate
+DDInter204,Bicalutamide,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter206,Bifidobacterium longum infantis,Moderate
+DDInter1377,Paclitaxel,DDInter221,Boceprevir,Major
+DDInter222,Bortezomib,DDInter1377,Paclitaxel,Moderate
+DDInter223,Bosentan,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter228,Brentuximab vedotin,Moderate
+DDInter1377,Paclitaxel,DDInter233,Brigatinib,Moderate
+DDInter256,Butabarbital,DDInter1377,Paclitaxel,Moderate
+DDInter257,Butalbital,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter259,Cabazitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter262,Cabozantinib,Moderate
+DDInter1377,Paclitaxel,DDInter281,Canakinumab,Moderate
+DDInter1377,Paclitaxel,DDInter282,Candida albicans,Moderate
+DDInter1377,Paclitaxel,DDInter287,Capmatinib,Moderate
+DDInter293,Carbamazepine,DDInter1377,Paclitaxel,Moderate
+DDInter298,Carboplatin,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter299,Carfilzomib,Moderate
+DDInter305,Carvedilol,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter338,Cenobamate,Moderate
+DDInter1377,Paclitaxel,DDInter340,Ceritinib,Moderate
+DDInter341,Cerivastatin,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter342,Certolizumab pegol,Major
+DDInter351,Chloramphenicol,DDInter1377,Paclitaxel,Moderate
+DDInter359,Chloroquine,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1931,Vibrio cholerae CVD 103-HgR strain live antigen,Moderate
+DDInter1377,Paclitaxel,DDInter1932,Vibrio cholerae CVD 103-HgR strain live antigen (live),Moderate
+DDInter380,Cimetidine,DDInter1377,Paclitaxel,Moderate
+DDInter383,Cinoxacin,DDInter1377,Paclitaxel,Minor
+DDInter384,Ciprofloxacin,DDInter1377,Paclitaxel,Minor
+DDInter387,Cisplatin,DDInter1377,Paclitaxel,Moderate
+DDInter392,Cladribine,DDInter1377,Paclitaxel,Major
+DDInter393,Clarithromycin,DDInter1377,Paclitaxel,Moderate
+DDInter413,Clopidogrel,DDInter1377,Paclitaxel,Moderate
+DDInter416,Clotrimazole,DDInter1377,Paclitaxel,Moderate
+DDInter419,Clozapine,DDInter1377,Paclitaxel,Major
+DDInter1377,Paclitaxel,DDInter424,Cobicistat,Moderate
+DDInter1377,Paclitaxel,DDInter428,Coccidioides immitis spherule,Moderate
+DDInter1377,Paclitaxel,DDInter431,Colchicine,Moderate
+DDInter438,Conivaptan,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter448,Crizotinib,Moderate
+DDInter458,Cyclosporine,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter462,Dabrafenib,Moderate
+DDInter1377,Paclitaxel,DDInter464,Daclatasvir,Moderate
+DDInter1377,Paclitaxel,DDInter472,Danazol,Moderate
+DDInter475,Dapsone,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter482,Darunavir,Moderate
+DDInter1377,Paclitaxel,DDInter484,Dasatinib,Moderate
+DDInter1377,Paclitaxel,DDInter488,Deferasirox,Moderate
+DDInter1377,Paclitaxel,DDInter489,Deferiprone,Major
+DDInter1377,Paclitaxel,DDInter495,Delafloxacin,Minor
+DDInter496,Delavirdine,DDInter1377,Paclitaxel,Major
+DDInter1377,Paclitaxel,DDInter500,Denosumab,Moderate
+DDInter1377,Paclitaxel,DDInter513,Dexamethasone,Moderate
+DDInter544,Didanosine,DDInter1377,Paclitaxel,Moderate
+DDInter561,Diltiazem,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter564,Dimethyl fumarate,Moderate
+DDInter1377,Paclitaxel,DDInter568,Dinutuximab,Moderate
+DDInter1377,Paclitaxel,DDInter574,Diroximel fumarate,Moderate
+DDInter576,Disulfiram,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter578,Docetaxel,Moderate
+DDInter596,Doxorubicin,DDInter1377,Paclitaxel,Moderate
+DDInter597,Doxorubicin (liposomal),DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter602,Dronedarone,Moderate
+DDInter1377,Paclitaxel,DDInter612,Duvelisib,Moderate
+DDInter1377,Paclitaxel,DDInter614,Echinacea,Moderate
+DDInter623,Efalizumab,DDInter1377,Paclitaxel,Moderate
+DDInter624,Efavirenz,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter625,Elagolix,Moderate
+DDInter1377,Paclitaxel,DDInter629,Eliglustat,Moderate
+DDInter1377,Paclitaxel,DDInter630,Elotuzumab,Moderate
+DDInter1377,Paclitaxel,DDInter640,Encorafenib,Moderate
+DDInter1377,Paclitaxel,DDInter642,Enfortumab vedotin,Moderate
+DDInter644,Enoxacin,DDInter1377,Paclitaxel,Minor
+DDInter1377,Paclitaxel,DDInter649,Enzalutamide,Moderate
+DDInter1377,Paclitaxel,DDInter661,Erdafitinib,Moderate
+DDInter1377,Paclitaxel,DDInter666,Eribulin,Moderate
+DDInter670,Erythromycin,DDInter1377,Paclitaxel,Moderate
+DDInter687,Etanercept,DDInter1377,Paclitaxel,Major
+DDInter689,Ethambutol,DDInter1377,Paclitaxel,Moderate
+DDInter694,Ethionamide,DDInter1377,Paclitaxel,Moderate
+DDInter702,Etoposide,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter703,Etravirine,Moderate
+DDInter1377,Paclitaxel,DDInter714,Fedratinib,Moderate
+DDInter715,Felbamate,DDInter1377,Paclitaxel,Moderate
+DDInter735,Filgrastim,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter737,Fingolimod,Major
+DDInter1377,Paclitaxel,DDInter741,Flibanserin,Moderate
+DDInter743,Fluconazole,DDInter1377,Paclitaxel,Moderate
+DDInter745,Fludarabine,DDInter1377,Paclitaxel,Moderate
+DDInter769,Fluvastatin,DDInter1377,Paclitaxel,Moderate
+DDInter770,Fluvoxamine,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter777,Fosamprenavir,Major
+DDInter1377,Paclitaxel,DDInter778,Fosaprepitant,Moderate
+DDInter1377,Paclitaxel,DDInter783,Fosphenytoin,Moderate
+DDInter1377,Paclitaxel,DDInter785,Fostamatinib,Moderate
+DDInter792,Gadobenic acid,DDInter1377,Paclitaxel,Moderate
+DDInter806,Ganciclovir,DDInter1377,Paclitaxel,Moderate
+DDInter809,Gatifloxacin,DDInter1377,Paclitaxel,Minor
+DDInter811,Gemcitabine,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter812,Gemfibrozil,Moderate
+DDInter813,Gemifloxacin,DDInter1377,Paclitaxel,Minor
+DDInter1377,Paclitaxel,DDInter1682,Sodium aurothiomalate,Moderate
+DDInter1377,Paclitaxel,DDInter837,Golimumab,Major
+DDInter842,Grepafloxacin,DDInter1377,Paclitaxel,Moderate
+DDInter843,Griseofulvin,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter858,Hepatitis A Vaccine,Moderate
+DDInter1377,Paclitaxel,DDInter860,Hepatitis B Vaccine (Recombinant),Moderate
+DDInter1377,Paclitaxel,DDInter875,Human papillomavirus type 11 L1 capsid protein antigen,Moderate
+DDInter1377,Paclitaxel,DDInter882,Hydralazine,Moderate
+DDInter1377,Paclitaxel,DDInter893,Hydroxychloroquine,Moderate
+DDInter1377,Paclitaxel,DDInter905,Idelalisib,Moderate
+DDInter909,Imatinib,DDInter1377,Paclitaxel,Moderate
+DDInter917,Indinavir,DDInter1377,Paclitaxel,Major
+DDInter923,Infliximab,DDInter1377,Paclitaxel,Major
+DDInter1377,Paclitaxel,DDInter924,Influenza A virus A/California/7/2009 (H1N1)-like antigen (propiolactone inactivated),Moderate
+DDInter1377,Paclitaxel,DDInter925,Influenza A virus A/Vietnam/1194/2004 (H5N1) antigen (formaldehyde inactivated),Moderate
+DDInter942,"Interferon alfa-2a, Recombinant",DDInter1377,Paclitaxel,Moderate
+DDInter943,Interferon alfa-2b,DDInter1377,Paclitaxel,Moderate
+DDInter944,Interferon alfa-n1,DDInter1377,Paclitaxel,Moderate
+DDInter946,Interferon alfacon-1,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter559,Diiodohydroxyquinoline,Moderate
+DDInter1377,Paclitaxel,DDInter969,Ipilimumab,Moderate
+DDInter1377,Paclitaxel,DDInter980,Isavuconazonium,Moderate
+DDInter986,Isoniazid,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter994,Istradefylline,Moderate
+DDInter995,Itraconazole,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1000,Ivosidenib,Moderate
+DDInter1377,Paclitaxel,DDInter1001,Ixabepilone,Moderate
+DDInter1377,Paclitaxel,DDInter1002,Ixazomib,Moderate
+DDInter1008,Ketoconazole,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1017,Lactobacillus acidophilus,Moderate
+DDInter1377,Paclitaxel,DDInter1024,Lapatinib,Moderate
+DDInter1377,Paclitaxel,DDInter1026,Larotrectinib,Moderate
+DDInter1377,Paclitaxel,DDInter1027,Lasmiditan,Moderate
+DDInter1377,Paclitaxel,DDInter1032,Lefamulin,Moderate
+DDInter1033,Leflunomide,DDInter1377,Paclitaxel,Major
+DDInter1377,Paclitaxel,DDInter1039,Letermovir,Moderate
+DDInter1377,Paclitaxel,DDInter1054,Levodopa,Moderate
+DDInter1055,Levofloxacin,DDInter1377,Paclitaxel,Minor
+DDInter1073,Linezolid,DDInter1377,Paclitaxel,Moderate
+DDInter1084,Lomefloxacin,DDInter1377,Paclitaxel,Minor
+DDInter1377,Paclitaxel,DDInter1085,Lomitapide,Moderate
+DDInter1377,Paclitaxel,DDInter1087,Lonafarnib,Moderate
+DDInter1377,Paclitaxel,DDInter1094,Lorlatinib,Moderate
+DDInter1098,Lovastatin,DDInter1377,Paclitaxel,Moderate
+DDInter1109,Lyme disease vaccine (recombinant OspA),DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1127,Measles virus vaccine live attenuated,Major
+DDInter1377,Paclitaxel,DDInter1147,Meningococcal polysaccharide vaccine group C,Moderate
+DDInter1190,Methylphenobarbital,DDInter1377,Paclitaxel,Moderate
+DDInter1202,Metronidazole,DDInter1377,Paclitaxel,Moderate
+DDInter1209,Miconazole,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1214,Midostaurin,Moderate
+DDInter1215,Mifepristone,DDInter1377,Paclitaxel,Moderate
+DDInter1233,Mitotane,DDInter1377,Paclitaxel,Moderate
+DDInter1236,Modafinil,DDInter1377,Paclitaxel,Minor
+DDInter1377,Paclitaxel,DDInter1240,Monomethyl fumarate,Moderate
+DDInter1247,Moxifloxacin,DDInter1377,Paclitaxel,Minor
+DDInter1377,Paclitaxel,DDInter1248,Mumps virus strain B level jeryl lynn live antigen,Major
+DDInter1256,Nafcillin,DDInter1377,Paclitaxel,Moderate
+DDInter1259,Nalidixic acid,DDInter1377,Paclitaxel,Minor
+DDInter1268,Natalizumab,DDInter1377,Paclitaxel,Major
+DDInter1377,Paclitaxel,DDInter1270,Naxitamab,Moderate
+DDInter1274,Nefazodone,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1275,Nelarabine,Moderate
+DDInter1276,Nelfinavir,DDInter1377,Paclitaxel,Major
+DDInter1377,Paclitaxel,DDInter1281,Neratinib,Moderate
+DDInter1285,Nevirapine,DDInter1377,Paclitaxel,Moderate
+DDInter1291,Nifedipine,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1293,Nilotinib,Moderate
+DDInter1377,Paclitaxel,DDInter1297,Niraparib,Moderate
+DDInter1303,Nitrofurantoin,DDInter1377,Paclitaxel,Moderate
+DDInter1313,Norfloxacin,DDInter1377,Paclitaxel,Minor
+DDInter1377,Paclitaxel,DDInter1321,Ocrelizumab,Moderate
+DDInter1325,Ofloxacin,DDInter1377,Paclitaxel,Minor
+DDInter1377,Paclitaxel,DDInter1327,Olaparib,Moderate
+DDInter1377,Paclitaxel,DDInter1335,Omacetaxine mepesuccinate,Moderate
+DDInter1355,Oxaliplatin,DDInter1377,Paclitaxel,Moderate
+DDInter1360,Oxcarbazepine,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1376,Ozanimod,Major
+DDInter1380,Palifermin,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1400,Pazopanib,Moderate
+DDInter1405,Pegfilgrastim,DDInter1377,Paclitaxel,Moderate
+DDInter1407,Peginterferon alfa-2a,DDInter1377,Paclitaxel,Moderate
+DDInter1408,Peginterferon alfa-2b,DDInter1377,Paclitaxel,Moderate
+DDInter1423,Pentobarbital,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1435,Pexidartinib,Moderate
+DDInter1442,Phenobarbital,DDInter1377,Paclitaxel,Moderate
+DDInter1451,Phenylbutazone,DDInter1377,Paclitaxel,Moderate
+DDInter1460,Phenytoin,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1479,Pitavastatin,Moderate
+DDInter1377,Paclitaxel,DDInter1485,Polatuzumab vedotin,Moderate
+DDInter1377,Paclitaxel,DDInter1486,Poliovirus type 1 antigen (formaldehyde inactivated),Moderate
+DDInter1377,Paclitaxel,DDInter1491,Pomalidomide,Moderate
+DDInter1377,Paclitaxel,DDInter1492,Ponatinib,Moderate
+DDInter1493,Porfimer sodium,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1494,Posaconazole,Moderate
+DDInter1509,Pravastatin,DDInter1377,Paclitaxel,Moderate
+DDInter1521,Primidone,DDInter1377,Paclitaxel,Moderate
+DDInter1556,Quinidine,DDInter1377,Paclitaxel,Moderate
+DDInter1557,Quinine,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1561,Radium Ra 223 dichloride,Moderate
+DDInter1377,Paclitaxel,DDInter1588,Ribociclib,Moderate
+DDInter1589,Rifabutin,DDInter1377,Paclitaxel,Moderate
+DDInter1590,Rifampicin,DDInter1377,Paclitaxel,Moderate
+DDInter1592,Rifapentine,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1594,Rilonacept,Moderate
+DDInter1377,Paclitaxel,DDInter1601,Ripretinib,Moderate
+DDInter1607,Ritonavir,DDInter1377,Paclitaxel,Major
+DDInter1377,Paclitaxel,DDInter1614,Roflumilast,Moderate
+DDInter1377,Paclitaxel,DDInter1615,Rolapitant,Moderate
+DDInter1622,Rosuvastatin,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1623,Rotavirus vaccine,Major
+DDInter1377,Paclitaxel,DDInter1625,Rubella virus vaccine,Major
+DDInter1377,Paclitaxel,DDInter1626,Rucaparib,Moderate
+DDInter1377,Paclitaxel,DDInter1638,Samarium (153Sm) lexidronam,Major
+DDInter1377,Paclitaxel,DDInter1640,Saquinavir,Major
+DDInter1377,Paclitaxel,DDInter1641,Sarecycline,Moderate
+DDInter1642,Sargramostim,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1436,Pfizer-BioNTech Covid-19 Vaccine,Moderate
+DDInter1377,Paclitaxel,DDInter1649,Secnidazole,Moderate
+DDInter1650,Secobarbital,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1658,Selpercatinib,Moderate
+DDInter1377,Paclitaxel,DDInter1673,Simeprevir,Moderate
+DDInter1675,Simvastatin,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1676,Siponimod,Major
+DDInter1377,Paclitaxel,DDInter1677,Sipuleucel-T,Moderate
+DDInter1678,Sirolimus,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1680,"Smallpox (Vaccinia) Vaccine, Live",Major
+DDInter1377,Paclitaxel,DDInter1692,"Sodium phosphate, monobasic (p32)",Moderate
+DDInter1377,Paclitaxel,DDInter1698,Somapacitan,Moderate
+DDInter1377,Paclitaxel,DDInter1700,Somatrem,Moderate
+DDInter1699,Somatotropin,DDInter1377,Paclitaxel,Moderate
+DDInter1702,Sorafenib,DDInter1377,Paclitaxel,Moderate
+DDInter1705,Sparfloxacin,DDInter1377,Paclitaxel,Minor
+DDInter1707,Spironolactone,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1708,St. John's Wort,Moderate
+DDInter1710,Stavudine,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1711,Stiripentol,Moderate
+DDInter1377,Paclitaxel,DDInter1715,Strontium chloride Sr-89,Moderate
+DDInter1726,Sulfinpyrazone,DDInter1377,Paclitaxel,Moderate
+DDInter1735,Tacrolimus,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1743,Talimogene laherparepvec,Major
+DDInter1377,Paclitaxel,DDInter1750,Tazemetostat,Moderate
+DDInter1377,Paclitaxel,DDInter1755,Telaprevir,Major
+DDInter1377,Paclitaxel,DDInter1757,Telbivudine,Moderate
+DDInter1758,Telithromycin,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1760,Telotristat ethyl,Moderate
+DDInter1377,Paclitaxel,DDInter1763,Temsirolimus,Moderate
+DDInter1765,Teniposide,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1771,Teriflunomide,Major
+DDInter1377,Paclitaxel,DDInter415,Clostridium tetani toxoid antigen (formaldehyde inactivated),Moderate
+DDInter1789,Thalidomide,DDInter1377,Paclitaxel,Major
+DDInter1811,Tinidazole,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1824,Tocilizumab,Moderate
+DDInter1377,Paclitaxel,DDInter1825,Tofacitinib,Major
+DDInter1835,Topotecan,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1840,Trabectedin,Moderate
+DDInter1846,Trastuzumab,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1862,Trichophyton mentagrophytes,Moderate
+DDInter1874,Trimethoprim,DDInter1377,Paclitaxel,Moderate
+DDInter1881,Troglitazone,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1882,Troleandomycin,Moderate
+DDInter1887,Trovafloxacin,DDInter1377,Paclitaxel,Minor
+DDInter1377,Paclitaxel,DDInter1889,Tuberculin purified protein derivative,Moderate
+DDInter1377,Paclitaxel,DDInter1891,Tucatinib,Moderate
+DDInter1377,Paclitaxel,DDInter1893,Typhoid vaccine (inactivated),Moderate
+DDInter1377,Paclitaxel,DDInter1894,Typhoid vaccine (live),Major
+DDInter1377,Paclitaxel,DDInter1897,Ulipristal,Moderate
+DDInter1377,Paclitaxel,DDInter1901,Upadacitinib,Major
+DDInter1377,Paclitaxel,DDInter1907,Ustekinumab,Moderate
+DDInter1377,Paclitaxel,DDInter1912,Valganciclovir,Moderate
+DDInter1377,Paclitaxel,DDInter1920,Varicella Zoster Vaccine (Recombinant),Major
+DDInter1377,Paclitaxel,DDInter1925,Vemurafenib,Moderate
+DDInter1928,Verapamil,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1935,Vilazodone,Moderate
+DDInter1936,Vinblastine,DDInter1377,Paclitaxel,Moderate
+DDInter1937,Vincristine,DDInter1377,Paclitaxel,Moderate
+DDInter1938,Vincristine (liposome),DDInter1377,Paclitaxel,Moderate
+DDInter1939,Vinorelbine,DDInter1377,Paclitaxel,Moderate
+DDInter1943,Vitamin E,DDInter1377,Paclitaxel,Moderate
+DDInter1946,Voriconazole,DDInter1377,Paclitaxel,Moderate
+DDInter1377,Paclitaxel,DDInter1949,Voxelotor,Moderate
+DDInter1377,Paclitaxel,DDInter1953,Yellow Fever Vaccine,Major
+DDInter1955,Zafirlukast,DDInter1377,Paclitaxel,Moderate
+DDInter1956,Zalcitabine,DDInter1377,Paclitaxel,Moderate
+DDInter991,Isotretinoin,DDInter53,Alpelisib,Moderate
+DDInter72,Aminolevulinic acid,DDInter991,Isotretinoin,Major
+DDInter73,Aminolevulinic acid (topical),DDInter991,Isotretinoin,Moderate
+DDInter991,Isotretinoin,DDInter107,Apalutamide,Moderate
+DDInter127,Asparaginase Escherichia coli,DDInter991,Isotretinoin,Moderate
+DDInter202,Bexarotene,DDInter991,Isotretinoin,Major
+DDInter991,Isotretinoin,DDInter228,Brentuximab vedotin,Moderate
+DDInter405,Clofarabine,DDInter991,Isotretinoin,Moderate
+DDInter991,Isotretinoin,DDInter462,Dabrafenib,Moderate
+DDInter991,Isotretinoin,DDInter649,Enzalutamide,Moderate
+DDInter655,Epirubicin,DDInter991,Isotretinoin,Moderate
+DDInter991,Isotretinoin,DDInter905,Idelalisib,Moderate
+DDInter947,Interferon beta-1a,DDInter991,Isotretinoin,Moderate
+DDInter948,Interferon beta-1b,DDInter991,Isotretinoin,Moderate
+DDInter991,Isotretinoin,DDInter1033,Leflunomide,Major
+DDInter991,Isotretinoin,DDInter1094,Lorlatinib,Moderate
+DDInter1137,Medroxyprogesterone acetate,DDInter991,Isotretinoin,Moderate
+DDInter1174,Methotrexate,DDInter991,Isotretinoin,Moderate
+DDInter991,Isotretinoin,DDInter1182,Methyl aminolevulinate (topical),Moderate
+DDInter991,Isotretinoin,DDInter1327,Olaparib,Moderate
+DDInter1404,Pegaspargase,DDInter991,Isotretinoin,Moderate
+DDInter991,Isotretinoin,DDInter1409,Peginterferon beta-1a,Moderate
+DDInter1493,Porfimer sodium,DDInter991,Isotretinoin,Moderate
+DDInter991,Isotretinoin,DDInter1626,Rucaparib,Moderate
+DDInter991,Isotretinoin,DDInter1771,Teriflunomide,Major
+DDInter1814,Tioguanine,DDInter991,Isotretinoin,Moderate
+DDInter991,Isotretinoin,DDInter1840,Trabectedin,Moderate
+DDInter1853,Tretinoin,DDInter991,Isotretinoin,Major
+DDInter1854,Tretinoin (topical),DDInter991,Isotretinoin,Moderate
+DDInter991,Isotretinoin,DDInter1925,Vemurafenib,Moderate
+DDInter27,Adalimumab,DDInter722,Fentanyl,Moderate
+DDInter38,Aldesleukin,DDInter722,Fentanyl,Moderate
+DDInter40,Alefacept,DDInter722,Fentanyl,Moderate
+DDInter71,Aminoglutethimide,DDInter722,Fentanyl,Major
+DDInter94,Anakinra,DDInter722,Fentanyl,Moderate
+DDInter722,Fentanyl,DDInter107,Apalutamide,Major
+DDInter722,Fentanyl,DDInter165,Baricitinib,Moderate
+DDInter202,Bexarotene,DDInter722,Fentanyl,Moderate
+DDInter722,Fentanyl,DDInter220,Blinatumomab,Moderate
+DDInter722,Fentanyl,DDInter233,Brigatinib,Moderate
+DDInter722,Fentanyl,DDInter281,Canakinumab,Moderate
+DDInter722,Fentanyl,DDInter340,Ceritinib,Major
+DDInter722,Fentanyl,DDInter342,Certolizumab pegol,Moderate
+DDInter722,Fentanyl,DDInter448,Crizotinib,Major
+DDInter458,Cyclosporine,DDInter722,Fentanyl,Moderate
+DDInter722,Fentanyl,DDInter462,Dabrafenib,Major
+DDInter722,Fentanyl,DDInter484,Dasatinib,Major
+DDInter722,Fentanyl,DDInter634,Emapalumab,Moderate
+DDInter722,Fentanyl,DDInter640,Encorafenib,Moderate
+DDInter722,Fentanyl,DDInter648,Entrectinib,Moderate
+DDInter722,Fentanyl,DDInter649,Enzalutamide,Major
+DDInter687,Etanercept,DDInter722,Fentanyl,Moderate
+DDInter722,Fentanyl,DDInter714,Fedratinib,Major
+DDInter722,Fentanyl,DDInter837,Golimumab,Moderate
+DDInter722,Fentanyl,DDInter849,Guselkumab,Moderate
+DDInter722,Fentanyl,DDInter905,Idelalisib,Major
+DDInter722,Fentanyl,DDInter906,Ifosfamide,Moderate
+DDInter909,Imatinib,DDInter722,Fentanyl,Major
+DDInter923,Infliximab,DDInter722,Fentanyl,Moderate
+DDInter722,Fentanyl,DDInter1000,Ivosidenib,Major
+DDInter722,Fentanyl,DDInter1003,Ixekizumab,Moderate
+DDInter722,Fentanyl,DDInter1024,Lapatinib,Major
+DDInter722,Fentanyl,DDInter1026,Larotrectinib,Moderate
+DDInter722,Fentanyl,DDInter1094,Lorlatinib,Major
+DDInter1233,Mitotane,DDInter722,Fentanyl,Major
+DDInter722,Fentanyl,DDInter1293,Nilotinib,Major
+DDInter722,Fentanyl,DDInter1327,Olaparib,Moderate
+DDInter722,Fentanyl,DDInter1352,Osimertinib,Moderate
+DDInter722,Fentanyl,DDInter1376,Ozanimod,Major
+DDInter722,Fentanyl,DDInter1379,Palbociclib,Moderate
+DDInter722,Fentanyl,DDInter1400,Pazopanib,Moderate
+DDInter722,Fentanyl,DDInter1526,Procarbazine,Major
+DDInter722,Fentanyl,DDInter1588,Ribociclib,Major
+DDInter722,Fentanyl,DDInter1594,Rilonacept,Moderate
+DDInter722,Fentanyl,DDInter1626,Rucaparib,Moderate
+DDInter722,Fentanyl,DDInter1643,Sarilumab,Moderate
+DDInter722,Fentanyl,DDInter1652,Secukinumab,Moderate
+DDInter722,Fentanyl,DDInter1668,Siltuximab,Moderate
+DDInter722,Fentanyl,DDInter1678,Sirolimus,Moderate
+DDInter722,Fentanyl,DDInter1735,Tacrolimus,Moderate
+DDInter722,Fentanyl,DDInter1763,Temsirolimus,Moderate
+DDInter722,Fentanyl,DDInter1789,Thalidomide,Moderate
+DDInter722,Fentanyl,DDInter1824,Tocilizumab,Moderate
+DDInter722,Fentanyl,DDInter1825,Tofacitinib,Moderate
+DDInter722,Fentanyl,DDInter1907,Ustekinumab,Moderate
+DDInter722,Fentanyl,DDInter1925,Vemurafenib,Moderate
+DDInter1939,Vinorelbine,DDInter722,Fentanyl,Moderate
+DDInter27,Adalimumab,DDInter9,Acalabrutinib,Major
+DDInter9,Acalabrutinib,DDInter867,Human adenovirus e serotype 4 strain cl-68578 antigen,Moderate
+DDInter1848,Trastuzumab emtansine,DDInter9,Acalabrutinib,Major
+DDInter40,Alefacept,DDInter9,Acalabrutinib,Moderate
+DDInter41,Alemtuzumab,DDInter9,Acalabrutinib,Moderate
+DDInter56,Alteplase,DDInter9,Acalabrutinib,Major
+DDInter58,Aluminum hydroxide,DDInter9,Acalabrutinib,Moderate
+DDInter71,Aminoglutethimide,DDInter9,Acalabrutinib,Moderate
+DDInter76,Amiodarone,DDInter9,Acalabrutinib,Moderate
+DDInter79,Amlodipine,DDInter9,Acalabrutinib,Moderate
+DDInter81,Amobarbital,DDInter9,Acalabrutinib,Moderate
+DDInter90,Amprenavir,DDInter9,Acalabrutinib,Major
+DDInter93,Anagrelide,DDInter9,Acalabrutinib,Major
+DDInter94,Anakinra,DDInter9,Acalabrutinib,Moderate
+DDInter98,Anisindione,DDInter9,Acalabrutinib,Major
+DDInter99,Anistreplase,DDInter9,Acalabrutinib,Major
+DDInter100,Anthrax vaccine,DDInter9,Acalabrutinib,Moderate
+DDInter104,Antithrombin Alfa,DDInter9,Acalabrutinib,Major
+DDInter105,Antithrombin III human,DDInter9,Acalabrutinib,Major
+DDInter9,Acalabrutinib,DDInter107,Apalutamide,Major
+DDInter108,Apixaban,DDInter9,Acalabrutinib,Major
+DDInter112,Aprepitant,DDInter9,Acalabrutinib,Major
+DDInter115,Ardeparin,DDInter9,Acalabrutinib,Major
+DDInter117,Argatroban,DDInter9,Acalabrutinib,Major
+DDInter119,Armodafinil,DDInter9,Acalabrutinib,Moderate
+DDInter20,Acetylsalicylic acid,DDInter9,Acalabrutinib,Major
+DDInter129,Atazanavir,DDInter9,Acalabrutinib,Major
+DDInter9,Acalabrutinib,DDInter142,Avapritinib,Major
+DDInter150,Azathioprine,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter165,Baricitinib,Major
+DDInter160,Bacillus calmette-guerin substrain tice live antigen,DDInter9,Acalabrutinib,Major
+DDInter9,Acalabrutinib,DDInter200,Betrixaban,Major
+DDInter202,Bexarotene,DDInter9,Acalabrutinib,Moderate
+DDInter204,Bicalutamide,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter206,Bifidobacterium longum infantis,Moderate
+DDInter9,Acalabrutinib,DDInter210,Binimetinib,Major
+DDInter217,Bivalirudin,DDInter9,Acalabrutinib,Major
+DDInter221,Boceprevir,DDInter9,Acalabrutinib,Major
+DDInter223,Bosentan,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter233,Brigatinib,Moderate
+DDInter241,Bromfenac,DDInter9,Acalabrutinib,Major
+DDInter242,Bromfenac (ophthalmic),DDInter9,Acalabrutinib,Moderate
+DDInter256,Butabarbital,DDInter9,Acalabrutinib,Moderate
+DDInter257,Butalbital,DDInter9,Acalabrutinib,Moderate
+DDInter262,Cabozantinib,DDInter9,Acalabrutinib,Major
+DDInter271,Calcium carbonate,DDInter9,Acalabrutinib,Moderate
+DDInter281,Canakinumab,DDInter9,Acalabrutinib,Moderate
+DDInter282,Candida albicans,DDInter9,Acalabrutinib,Moderate
+DDInter283,Cangrelor,DDInter9,Acalabrutinib,Major
+DDInter286,Caplacizumab,DDInter9,Acalabrutinib,Major
+DDInter293,Carbamazepine,DDInter9,Acalabrutinib,Major
+DDInter9,Acalabrutinib,DDInter318,Cefiderocol,Moderate
+DDInter338,Cenobamate,DDInter9,Acalabrutinib,Moderate
+DDInter340,Ceritinib,DDInter9,Acalabrutinib,Major
+DDInter342,Certolizumab pegol,DDInter9,Acalabrutinib,Major
+DDInter351,Chloramphenicol,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1931,Vibrio cholerae CVD 103-HgR strain live antigen,Moderate
+DDInter9,Acalabrutinib,DDInter1932,Vibrio cholerae CVD 103-HgR strain live antigen (live),Moderate
+DDInter379,Cilostazol,DDInter9,Acalabrutinib,Major
+DDInter380,Cimetidine,DDInter9,Acalabrutinib,Moderate
+DDInter384,Ciprofloxacin,DDInter9,Acalabrutinib,Major
+DDInter388,Citalopram,DDInter9,Acalabrutinib,Moderate
+DDInter392,Cladribine,DDInter9,Acalabrutinib,Major
+DDInter393,Clarithromycin,DDInter9,Acalabrutinib,Major
+DDInter410,Clomipramine,DDInter9,Acalabrutinib,Moderate
+DDInter413,Clopidogrel,DDInter9,Acalabrutinib,Major
+DDInter416,Clotrimazole,DDInter9,Acalabrutinib,Moderate
+DDInter419,Clozapine,DDInter9,Acalabrutinib,Major
+DDInter424,Cobicistat,DDInter9,Acalabrutinib,Major
+DDInter428,Coccidioides immitis spherule,DDInter9,Acalabrutinib,Moderate
+DDInter438,Conivaptan,DDInter9,Acalabrutinib,Major
+DDInter448,Crizotinib,DDInter9,Acalabrutinib,Major
+DDInter458,Cyclosporine,DDInter9,Acalabrutinib,Moderate
+DDInter462,Dabrafenib,DDInter9,Acalabrutinib,Moderate
+DDInter470,Dalteparin,DDInter9,Acalabrutinib,Major
+DDInter471,Danaparoid,DDInter9,Acalabrutinib,Major
+DDInter472,Danazol,DDInter9,Acalabrutinib,Moderate
+DDInter482,Darunavir,DDInter9,Acalabrutinib,Major
+DDInter484,Dasatinib,DDInter9,Acalabrutinib,Major
+DDInter488,Deferasirox,DDInter9,Acalabrutinib,Major
+DDInter489,Deferiprone,DDInter9,Acalabrutinib,Major
+DDInter491,Defibrotide,DDInter9,Acalabrutinib,Major
+DDInter496,Delavirdine,DDInter9,Acalabrutinib,Major
+DDInter500,Denosumab,DDInter9,Acalabrutinib,Moderate
+DDInter501,Deoxycholic acid,DDInter9,Acalabrutinib,Moderate
+DDInter505,Desirudin,DDInter9,Acalabrutinib,Major
+DDInter511,Desvenlafaxine,DDInter9,Acalabrutinib,Moderate
+DDInter513,Dexamethasone,DDInter9,Acalabrutinib,Moderate
+DDInter518,Dexfenfluramine,DDInter9,Acalabrutinib,Moderate
+DDInter519,Dexlansoprazole,DDInter9,Acalabrutinib,Major
+DDInter523,Dextran (-1),DDInter9,Acalabrutinib,Major
+DDInter524,Dextran (high molecular weight),DDInter9,Acalabrutinib,Major
+DDInter525,Dextran (low molecular weight),DDInter9,Acalabrutinib,Major
+DDInter537,Diclofenac,DDInter9,Acalabrutinib,Major
+DDInter538,Diclofenac (ophthalmic),DDInter9,Acalabrutinib,Moderate
+DDInter539,Diclofenac (topical),DDInter9,Acalabrutinib,Moderate
+DDInter542,Dicoumarol,DDInter9,Acalabrutinib,Major
+DDInter551,Diflunisal,DDInter9,Acalabrutinib,Major
+DDInter561,Diltiazem,DDInter9,Acalabrutinib,Major
+DDInter564,Dimethyl fumarate,DDInter9,Acalabrutinib,Moderate
+DDInter573,Dipyridamole,DDInter9,Acalabrutinib,Major
+DDInter9,Acalabrutinib,DDInter574,Diroximel fumarate,Moderate
+DDInter602,Dronedarone,DDInter9,Acalabrutinib,Major
+DDInter605,Drotrecogin alfa,DDInter9,Acalabrutinib,Major
+DDInter608,Duloxetine,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter612,Duvelisib,Major
+DDInter621,Edoxaban,DDInter9,Acalabrutinib,Major
+DDInter623,Efalizumab,DDInter9,Acalabrutinib,Moderate
+DDInter624,Efavirenz,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter625,Elagolix,Moderate
+DDInter9,Acalabrutinib,DDInter640,Encorafenib,Major
+DDInter645,Enoxaparin,DDInter9,Acalabrutinib,Major
+DDInter9,Acalabrutinib,DDInter648,Entrectinib,Moderate
+DDInter649,Enzalutamide,DDInter9,Acalabrutinib,Major
+DDInter657,Epoprostenol,DDInter9,Acalabrutinib,Major
+DDInter659,Eptifibatide,DDInter9,Acalabrutinib,Major
+DDInter670,Erythromycin,DDInter9,Acalabrutinib,Major
+DDInter672,Escitalopram,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter674,Eslicarbazepine,Moderate
+DDInter676,Esomeprazole,DDInter9,Acalabrutinib,Major
+DDInter687,Etanercept,DDInter9,Acalabrutinib,Major
+DDInter699,Etodolac,DDInter9,Acalabrutinib,Major
+DDInter703,Etravirine,DDInter9,Acalabrutinib,Moderate
+DDInter712,Famotidine,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter714,Fedratinib,Major
+DDInter715,Felbamate,DDInter9,Acalabrutinib,Moderate
+DDInter717,Fenfluramine,DDInter9,Acalabrutinib,Moderate
+DDInter721,Fenoprofen,DDInter9,Acalabrutinib,Major
+DDInter735,Filgrastim,DDInter9,Acalabrutinib,Moderate
+DDInter737,Fingolimod,DDInter9,Acalabrutinib,Major
+DDInter743,Fluconazole,DDInter9,Acalabrutinib,Major
+DDInter758,Fluoxetine,DDInter9,Acalabrutinib,Moderate
+DDInter763,Flurbiprofen,DDInter9,Acalabrutinib,Major
+DDInter764,Flurbiprofen (ophthalmic),DDInter9,Acalabrutinib,Moderate
+DDInter770,Fluvoxamine,DDInter9,Acalabrutinib,Moderate
+DDInter775,Fondaparinux,DDInter9,Acalabrutinib,Major
+DDInter777,Fosamprenavir,DDInter9,Acalabrutinib,Major
+DDInter778,Fosaprepitant,DDInter9,Acalabrutinib,Major
+DDInter783,Fosphenytoin,DDInter9,Acalabrutinib,Major
+DDInter806,Ganciclovir,DDInter9,Acalabrutinib,Moderate
+DDInter818,Ginger,DDInter9,Acalabrutinib,Moderate
+DDInter833,Glycerol phenylbutyrate,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter836,Goldenseal,Moderate
+DDInter837,Golimumab,DDInter9,Acalabrutinib,Major
+DDInter842,Grepafloxacin,DDInter9,Acalabrutinib,Moderate
+DDInter843,Griseofulvin,DDInter9,Acalabrutinib,Moderate
+DDInter855,Hemin,DDInter9,Acalabrutinib,Moderate
+DDInter856,Heparin,DDInter9,Acalabrutinib,Major
+DDInter858,Hepatitis A Vaccine,DDInter9,Acalabrutinib,Moderate
+DDInter860,Hepatitis B Vaccine (Recombinant),DDInter9,Acalabrutinib,Moderate
+DDInter875,Human papillomavirus type 11 L1 capsid protein antigen,DDInter9,Acalabrutinib,Moderate
+DDInter898,Ibritumomab tiuxetan,DDInter9,Acalabrutinib,Major
+DDInter899,Ibrutinib,DDInter9,Acalabrutinib,Major
+DDInter900,Ibuprofen,DDInter9,Acalabrutinib,Major
+DDInter905,Idelalisib,DDInter9,Acalabrutinib,Major
+DDInter908,Iloprost,DDInter9,Acalabrutinib,Major
+DDInter909,Imatinib,DDInter9,Acalabrutinib,Major
+DDInter917,Indinavir,DDInter9,Acalabrutinib,Major
+DDInter921,Indomethacin,DDInter9,Acalabrutinib,Major
+DDInter923,Infliximab,DDInter9,Acalabrutinib,Major
+DDInter9,Acalabrutinib,DDInter924,Influenza A virus A/California/7/2009 (H1N1)-like antigen (propiolactone inactivated),Moderate
+DDInter9,Acalabrutinib,DDInter925,Influenza A virus A/Vietnam/1194/2004 (H5N1) antigen (formaldehyde inactivated),Moderate
+DDInter9,Acalabrutinib,DDInter926,Inotersen,Major
+DDInter1839,Tositumomab (I-131),DDInter9,Acalabrutinib,Major
+DDInter980,Isavuconazonium,DDInter9,Acalabrutinib,Major
+DDInter986,Isoniazid,DDInter9,Acalabrutinib,Moderate
+DDInter995,Itraconazole,DDInter9,Acalabrutinib,Major
+DDInter997,Ivacaftor,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1000,Ivosidenib,Moderate
+DDInter1008,Ketoconazole,DDInter9,Acalabrutinib,Major
+DDInter1009,Ketoprofen,DDInter9,Acalabrutinib,Major
+DDInter1010,Ketorolac,DDInter9,Acalabrutinib,Major
+DDInter1011,Ketorolac (ophthalmic),DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1017,Lactobacillus acidophilus,Moderate
+DDInter1021,Lanreotide,DDInter9,Acalabrutinib,Moderate
+DDInter1022,Lansoprazole,DDInter9,Acalabrutinib,Major
+DDInter1024,Lapatinib,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1026,Larotrectinib,Moderate
+DDInter9,Acalabrutinib,DDInter1032,Lefamulin,Moderate
+DDInter1033,Leflunomide,DDInter9,Acalabrutinib,Major
+DDInter9,Acalabrutinib,DDInter1034,Lemborexant,Moderate
+DDInter1037,Lepirudin,DDInter9,Acalabrutinib,Major
+DDInter1038,Lesinurad,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1039,Letermovir,Major
+DDInter1045,Levamlodipine,DDInter9,Acalabrutinib,Moderate
+DDInter1059,Levomilnacipran,DDInter9,Acalabrutinib,Moderate
+DDInter1085,Lomitapide,DDInter9,Acalabrutinib,Moderate
+DDInter1087,Lonafarnib,DDInter9,Acalabrutinib,Major
+DDInter9,Acalabrutinib,DDInter1094,Lorlatinib,Moderate
+DDInter1109,Lyme disease vaccine (recombinant OspA),DDInter9,Acalabrutinib,Moderate
+DDInter1112,Magaldrate,DDInter9,Acalabrutinib,Moderate
+DDInter1113,Magnesium carbonate,DDInter9,Acalabrutinib,Moderate
+DDInter1118,Magnesium hydroxide,DDInter9,Acalabrutinib,Moderate
+DDInter1119,Magnesium oxide,DDInter9,Acalabrutinib,Moderate
+DDInter1127,Measles virus vaccine live attenuated,DDInter9,Acalabrutinib,Major
+DDInter1135,Meclofenamic acid,DDInter9,Acalabrutinib,Major
+DDInter1139,Mefenamic acid,DDInter9,Acalabrutinib,Major
+DDInter1143,Meloxicam,DDInter9,Acalabrutinib,Major
+DDInter9,Acalabrutinib,DDInter1147,Meningococcal polysaccharide vaccine group C,Moderate
+DDInter1190,Methylphenobarbital,DDInter9,Acalabrutinib,Moderate
+DDInter1201,Metreleptin,DDInter9,Acalabrutinib,Moderate
+DDInter1209,Miconazole,DDInter9,Acalabrutinib,Moderate
+DDInter1215,Mifepristone,DDInter9,Acalabrutinib,Major
+DDInter1220,Milnacipran,DDInter9,Acalabrutinib,Moderate
+DDInter1233,Mitotane,DDInter9,Acalabrutinib,Major
+DDInter1236,Modafinil,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1240,Monomethyl fumarate,Moderate
+DDInter1248,Mumps virus strain B level jeryl lynn live antigen,DDInter9,Acalabrutinib,Major
+DDInter1254,Nabumetone,DDInter9,Acalabrutinib,Major
+DDInter1256,Nafcillin,DDInter9,Acalabrutinib,Moderate
+DDInter1266,Naproxen,DDInter9,Acalabrutinib,Major
+DDInter1268,Natalizumab,DDInter9,Acalabrutinib,Major
+DDInter1274,Nefazodone,DDInter9,Acalabrutinib,Major
+DDInter1276,Nelfinavir,DDInter9,Acalabrutinib,Major
+DDInter1280,Nepafenac (ophthalmic),DDInter9,Acalabrutinib,Moderate
+DDInter1285,Nevirapine,DDInter9,Acalabrutinib,Moderate
+DDInter1291,Nifedipine,DDInter9,Acalabrutinib,Moderate
+DDInter1293,Nilotinib,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1297,Niraparib,Moderate
+DDInter1309,Nizatidine,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1321,Ocrelizumab,Moderate
+DDInter1323,Octreotide,DDInter9,Acalabrutinib,Moderate
+DDInter1327,Olaparib,DDInter9,Acalabrutinib,Moderate
+DDInter1335,Omacetaxine mepesuccinate,DDInter9,Acalabrutinib,Major
+DDInter1340,Omeprazole,DDInter9,Acalabrutinib,Major
+DDInter1347,Oritavancin,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1351,Osilodrostat,Moderate
+DDInter1358,Oxaprozin,DDInter9,Acalabrutinib,Major
+DDInter1360,Oxcarbazepine,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1376,Ozanimod,Major
+DDInter1379,Palbociclib,DDInter9,Acalabrutinib,Moderate
+DDInter1387,Panobinostat,DDInter9,Acalabrutinib,Major
+DDInter1388,Pantoprazole,DDInter9,Acalabrutinib,Major
+DDInter1397,Paroxetine,DDInter9,Acalabrutinib,Moderate
+DDInter1398,Pasireotide,DDInter9,Acalabrutinib,Moderate
+DDInter1400,Pazopanib,DDInter9,Acalabrutinib,Moderate
+DDInter1405,Pegfilgrastim,DDInter9,Acalabrutinib,Moderate
+DDInter1423,Pentobarbital,DDInter9,Acalabrutinib,Moderate
+DDInter1424,Pentosan polysulfate,DDInter9,Acalabrutinib,Moderate
+DDInter1426,Pentoxifylline,DDInter9,Acalabrutinib,Major
+DDInter9,Acalabrutinib,DDInter1435,Pexidartinib,Moderate
+DDInter1442,Phenobarbital,DDInter9,Acalabrutinib,Major
+DDInter1451,Phenylbutazone,DDInter9,Acalabrutinib,Major
+DDInter1460,Phenytoin,DDInter9,Acalabrutinib,Major
+DDInter1478,Piroxicam,DDInter9,Acalabrutinib,Major
+DDInter1480,Pitolisant,DDInter9,Acalabrutinib,Moderate
+DDInter1484,Plicamycin,DDInter9,Acalabrutinib,Major
+DDInter1486,Poliovirus type 1 antigen (formaldehyde inactivated),DDInter9,Acalabrutinib,Moderate
+DDInter1492,Ponatinib,DDInter9,Acalabrutinib,Major
+DDInter1494,Posaconazole,DDInter9,Acalabrutinib,Major
+DDInter1508,Prasugrel,DDInter9,Acalabrutinib,Major
+DDInter1521,Primidone,DDInter9,Acalabrutinib,Major
+DDInter1559,Rabeprazole,DDInter9,Acalabrutinib,Major
+DDInter1561,Radium Ra 223 dichloride,DDInter9,Acalabrutinib,Moderate
+DDInter1566,Ramucirumab,DDInter9,Acalabrutinib,Major
+DDInter1568,Ranitidine,DDInter9,Acalabrutinib,Moderate
+DDInter1569,Ranitidine (bismuth citrate),DDInter9,Acalabrutinib,Moderate
+DDInter1570,Ranolazine,DDInter9,Acalabrutinib,Moderate
+DDInter1576,Regorafenib,DDInter9,Acalabrutinib,Major
+DDInter1585,Reteplase,DDInter9,Acalabrutinib,Major
+DDInter9,Acalabrutinib,DDInter1588,Ribociclib,Major
+DDInter1589,Rifabutin,DDInter9,Acalabrutinib,Moderate
+DDInter1590,Rifampicin,DDInter9,Acalabrutinib,Major
+DDInter1592,Rifapentine,DDInter9,Acalabrutinib,Major
+DDInter1594,Rilonacept,DDInter9,Acalabrutinib,Moderate
+DDInter1607,Ritonavir,DDInter9,Acalabrutinib,Major
+DDInter1609,Rivaroxaban,DDInter9,Acalabrutinib,Major
+DDInter1614,Roflumilast,DDInter9,Acalabrutinib,Moderate
+DDInter1623,Rotavirus vaccine,DDInter9,Acalabrutinib,Major
+DDInter1625,Rubella virus vaccine,DDInter9,Acalabrutinib,Major
+DDInter9,Acalabrutinib,DDInter1626,Rucaparib,Moderate
+DDInter1627,Rufinamide,DDInter9,Acalabrutinib,Moderate
+DDInter1628,Ruxolitinib,DDInter9,Acalabrutinib,Major
+DDInter1638,Samarium (153Sm) lexidronam,DDInter9,Acalabrutinib,Major
+DDInter1640,Saquinavir,DDInter9,Acalabrutinib,Major
+DDInter1642,Sargramostim,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1436,Pfizer-BioNTech Covid-19 Vaccine,Moderate
+DDInter1650,Secobarbital,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1658,Selpercatinib,Moderate
+DDInter1662,Sertraline,DDInter9,Acalabrutinib,Moderate
+DDInter1665,Sibutramine,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1676,Siponimod,Major
+DDInter1677,Sipuleucel-T,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1680,"Smallpox (Vaccinia) Vaccine, Live",Major
+DDInter1683,Sodium bicarbonate,DDInter9,Acalabrutinib,Moderate
+DDInter1686,Sodium citrate,DDInter9,Acalabrutinib,Moderate
+DDInter1692,"Sodium phosphate, monobasic (p32)",DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1698,Somapacitan,Moderate
+DDInter1700,Somatrem,DDInter9,Acalabrutinib,Moderate
+DDInter1699,Somatotropin,DDInter9,Acalabrutinib,Moderate
+DDInter1708,St. John's Wort,DDInter9,Acalabrutinib,Major
+DDInter1711,Stiripentol,DDInter9,Acalabrutinib,Major
+DDInter1712,Streptokinase,DDInter9,Acalabrutinib,Major
+DDInter1715,Strontium chloride Sr-89,DDInter9,Acalabrutinib,Moderate
+DDInter1726,Sulfinpyrazone,DDInter9,Acalabrutinib,Major
+DDInter1729,Sulindac,DDInter9,Acalabrutinib,Major
+DDInter1732,Suprofen (ophthalmic),DDInter9,Acalabrutinib,Moderate
+DDInter1733,Suvorexant,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1743,Talimogene laherparepvec,Major
+DDInter9,Acalabrutinib,DDInter1750,Tazemetostat,Moderate
+DDInter1755,Telaprevir,DDInter9,Acalabrutinib,Major
+DDInter1758,Telithromycin,DDInter9,Acalabrutinib,Major
+DDInter9,Acalabrutinib,DDInter1760,Telotristat ethyl,Moderate
+DDInter1764,Tenecteplase,DDInter9,Acalabrutinib,Major
+DDInter1771,Teriflunomide,DDInter9,Acalabrutinib,Major
+DDInter415,Clostridium tetani toxoid antigen (formaldehyde inactivated),DDInter9,Acalabrutinib,Moderate
+DDInter1802,Ticagrelor,DDInter9,Acalabrutinib,Major
+DDInter1804,Ticlopidine,DDInter9,Acalabrutinib,Major
+DDInter1812,Tinzaparin,DDInter9,Acalabrutinib,Major
+DDInter1817,Tipranavir,DDInter9,Acalabrutinib,Major
+DDInter1818,Tirofiban,DDInter9,Acalabrutinib,Major
+DDInter1825,Tofacitinib,DDInter9,Acalabrutinib,Major
+DDInter1831,Tolmetin,DDInter9,Acalabrutinib,Major
+DDInter1835,Topotecan,DDInter9,Acalabrutinib,Moderate
+DDInter1838,Tositumomab,DDInter9,Acalabrutinib,Major
+DDInter1852,Treprostinil,DDInter9,Acalabrutinib,Major
+DDInter1862,Trichophyton mentagrophytes,DDInter9,Acalabrutinib,Moderate
+DDInter1881,Troglitazone,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1882,Troleandomycin,Major
+DDInter1889,Tuberculin purified protein derivative,DDInter9,Acalabrutinib,Moderate
+DDInter1891,Tucatinib,DDInter9,Acalabrutinib,Major
+DDInter9,Acalabrutinib,DDInter1893,Typhoid vaccine (inactivated),Moderate
+DDInter9,Acalabrutinib,DDInter1894,Typhoid vaccine (live),Major
+DDInter9,Acalabrutinib,DDInter1901,Upadacitinib,Major
+DDInter1905,Urokinase,DDInter9,Acalabrutinib,Major
+DDInter1907,Ustekinumab,DDInter9,Acalabrutinib,Moderate
+DDInter1912,Valganciclovir,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1920,Varicella Zoster Vaccine (Recombinant),Major
+DDInter1925,Vemurafenib,DDInter9,Acalabrutinib,Moderate
+DDInter1927,Venlafaxine,DDInter9,Acalabrutinib,Moderate
+DDInter1928,Verapamil,DDInter9,Acalabrutinib,Major
+DDInter1935,Vilazodone,DDInter9,Acalabrutinib,Moderate
+DDInter1945,Vorapaxar,DDInter9,Acalabrutinib,Major
+DDInter1946,Voriconazole,DDInter9,Acalabrutinib,Major
+DDInter1948,Vortioxetine,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1949,Voxelotor,Major
+DDInter1951,Warfarin,DDInter9,Acalabrutinib,Major
+DDInter1953,Yellow Fever Vaccine,DDInter9,Acalabrutinib,Major
+DDInter1955,Zafirlukast,DDInter9,Acalabrutinib,Moderate
+DDInter9,Acalabrutinib,DDInter1959,Zanubrutinib,Major
+DDInter11,Acarbose,DDInter53,Alpelisib,Moderate
+DDInter127,Asparaginase Escherichia coli,DDInter11,Acarbose,Moderate
+DDInter222,Bortezomib,DDInter11,Acarbose,Moderate
+DDInter11,Acarbose,DDInter228,Brentuximab vedotin,Moderate
+DDInter11,Acarbose,DDInter233,Brigatinib,Moderate
+DDInter11,Acarbose,DDInter340,Ceritinib,Moderate
+DDInter11,Acarbose,DDInter405,Clofarabine,Moderate
+DDInter11,Acarbose,DDInter441,Copanlisib,Moderate
+DDInter11,Acarbose,DDInter462,Dabrafenib,Moderate
+DDInter548,Diethylstilbestrol,DDInter11,Acarbose,Moderate
+DDInter11,Acarbose,DDInter655,Epirubicin,Moderate
+DDInter11,Acarbose,DDInter681,Estramustine,Moderate
+DDInter11,Acarbose,DDInter692,Ethinylestradiol,Moderate
+DDInter11,Acarbose,DDInter704,Everolimus,Moderate
+DDInter839,Goserelin,DDInter11,Acarbose,Moderate
+DDInter11,Acarbose,DDInter864,Histrelin,Moderate
+DDInter11,Acarbose,DDInter905,Idelalisib,Moderate
+DDInter947,Interferon beta-1a,DDInter11,Acarbose,Moderate
+DDInter948,Interferon beta-1b,DDInter11,Acarbose,Moderate
+DDInter11,Acarbose,DDInter1033,Leflunomide,Major
+DDInter1042,Leuprolide,DDInter11,Acarbose,Moderate
+DDInter11,Acar

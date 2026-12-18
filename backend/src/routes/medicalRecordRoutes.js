@@ -67,6 +67,12 @@ router.get(
     authenticateToken,
     medicalRecordController.getSafetyAlerts
 );
+// Check active medication interactions
+router.post(
+    "/patients/:patientId/check-drug-interactions",
+    authenticateToken,
+    medicalRecordController.checkActiveMedicationInteractions
+);
 
 // PATCH update safety alert status
 router.patch(

@@ -6,7 +6,8 @@
   "scripts": {
   "start": "node server.js",
   "dev": "nodemon server.js",
-  "import-medicines": "node scripts/import-medicines.js"
+  "import-medicines": "node scripts/import-medicines.js",
+    "import-ddinter": "node scripts/import-ddinter.js"
 },
   "keywords": [],
   "author": "",

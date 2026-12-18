@@ -167,6 +167,118 @@ const getSafetyAlerts = async (patientId) => {
     return rows;
 };
 
+
+// Check all active medications for possible drug interactions
+const checkActiveMedicationInteractions = async (patientId) => {
+    const connection = await pool.getConnection();
+
+    try {
+        await connection.beginTransaction();
+
+        // 1. Find all active medicines currently taken by the patient
+        const [medicines] = await connection.query(`
+            SELECT DISTINCT mr.medicine_id, m.medicine_name
+            FROM medication_records mr
+            INNER JOIN medicines m ON mr.medicine_id = m.medicine_id
+            WHERE mr.patient_id = ?
+              AND mr.medication_status = 'active'
+              AND mr.start_date <= CURDATE()
+              AND (mr.end_date IS NULL OR mr.end_date >= CURDATE())
+            ORDER BY mr.medicine_id
+        `, [patientId]);
+
+        // 2. Compare every medicine pair against the interaction database
+        const [interactions] = await connection.query(`
+            SELECT
+                di.interaction_id,
+                di.severity,
+                di.description,
+                di.recommendation,
+                di.source,
+                di.reviewed_by,
+                m1.medicine_name AS medicine_1,
+                m2.medicine_name AS medicine_2
+            FROM drug_interactions di
+            INNER JOIN medicines m1 ON di.medicine_id_1 = m1.medicine_id
+            INNER JOIN medicines m2 ON di.medicine_id_2 = m2.medicine_id
+            WHERE di.medicine_id_1 IN (
+                SELECT medicine_id
+                FROM medication_records
+                WHERE patient_id = ?
+                  AND medication_status = 'active'
+                  AND start_date <= CURDATE()
+                  AND (end_date IS NULL OR end_date >= CURDATE())
+            )
+            AND di.medicine_id_2 IN (
+                SELECT medicine_id
+                FROM medication_records
+                WHERE patient_id = ?
+                  AND medication_status = 'active'
+                  AND start_date <= CURDATE()
+                  AND (end_date IS NULL OR end_date >= CURDATE())
+            )
+            ORDER BY di.interaction_id
+        `, [patientId, patientId]);
+
+        // 3. Avoid creating duplicate alerts for the same patient and interaction
+        let newAlerts = 0;
+
+        for (const item of interactions) {
+            const [existing] = await connection.query(`
+                SELECT alert_id
+                FROM safety_alerts
+                WHERE patient_id = ?
+                  AND interaction_id = ?
+                  AND alert_type = 'drug_interaction'
+                LIMIT 1
+            `, [patientId, item.interaction_id]);
+
+            if (existing.length === 0) {
+                const message =
+                    `Possible interaction between ${item.medicine_1} and ${item.medicine_2}: ${item.description}` +
+                    (item.recommendation ? ` ${item.recommendation}` : "");
+
+                await connection.query(`
+                    INSERT INTO safety_alerts
+                    (patient_id, interaction_id, alert_type, severity, alert_message)
+                    VALUES (?, ?, 'drug_interaction', ?, ?)
+                `, [
+                    patientId,
+                    item.interaction_id,
+                    SEVERITY_TO_ALERT[item.severity] || "moderate",
+                    message
+                ]);
+
+                newAlerts++;
+            }
+        }
+
+        await connection.commit();
+
+        return {
+            active_medicines: medicines.length,
+            interactions_found: interactions.length,
+            new_alerts_created: newAlerts,
+            interactions: interactions.map(item => ({
+                interaction_id: item.interaction_id,
+                medicine_1: item.medicine_1,
+                medicine_2: item.medicine_2,
+                severity: item.severity,
+                description: item.description,
+                recommendation: item.recommendation,
+                source: item.source,
+                reviewed_by: item.reviewed_by
+            }))
+        };
+
+    } catch (error) {
+        await connection.rollback();
+        throw error;
+    } finally {
+        connection.release();
+    }
+};
+
 // Find a safety alert by ID
 const getSafetyAlertById = async (alertId) => {
     const [rows] = await pool.query(
@@ -588,6 +700,7 @@ module.exports = {
     addBloodPressureReading,
     getHealthReports,
     getSafetyAlerts,
+    checkActiveMedicationInteractions,
     getSafetyAlertById,
     createSafetyAlert,
     updateSafetyAlertStatus,

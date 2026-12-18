@@ -19,7 +19,7 @@ export default function Login() {
   const submit = async (e) => {
     e.preventDefault(); setError(""); setLoading(true);
     try {
-      const account = await login(form.email.trim(), form.password);
+      const account = await login(form.email.trim(), form.password, "patient");
       navigate(account.role === "admin" ? "/admin" : "/dashboard", { replace: true });
     } catch (err) { setError(getErrorMessage(err, "Unable to sign in.")); }
     finally { setLoading(false); }
@@ -35,6 +35,7 @@ export default function Login() {
         <button className="btn btn-primary btn-full" disabled={loading}>{loading ? "Signing in…" : "Sign in"} <ArrowRight size={17}/></button>
       </form>
       <div className="auth-bottom">New to CareTrack? <Link to="/register">Create a patient account</Link></div>
+      <div className="auth-bottom auth-admin-link">Administrator? <Link to="/admin/login">Sign in to Admin Portal</Link></div>
       <div className="auth-security"><LockKeyhole size={14}/> Your connection is protected by account authentication.</div>
     </div></section>
   </div>;

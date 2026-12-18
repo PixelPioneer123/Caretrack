@@ -453,6 +453,28 @@ const getSafetyAlerts = async (req, res) => {
 };
 
 
+const checkActiveMedicationInteractions = async (req, res) => {
+    try {
+        const patientId = await authorizePatientAccess(req, res);
+
+        if (!patientId) return;
+
+        const result = await medicalRecordService.checkActiveMedicationInteractions(patientId);
+
+        return res.status(200).json({
+            success: true,
+            message: "Medication interaction check completed.",
+            data: result
+        });
+    } catch (error) {
+        console.error("Drug interaction check error:", error);
+        return res.status(500).json({
+            success: false,
+            message: "Unable to check medication interactions."
+        });
+    }
+};
+
 // Update safety alert status
 const updateSafetyAlertStatus = async (req, res) => {
     try {
@@ -1045,6 +1067,7 @@ module.exports = {
     addBloodPressureReading,
     getHealthReports,
     getSafetyAlerts,
+    checkActiveMedicationInteractions,
     updateSafetyAlertStatus,
     getMedicationReminders,
     createMedicationDoseLog,

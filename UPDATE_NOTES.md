@@ -5,6 +5,7 @@
    - `database/10_conditions_and_medication_update.sql`
    - `database/11_health_profile.sql`
    - `database/12_hba1c.sql`   (HbA1c monitoring table)
+   - `database/13_drug_interaction_source.sql`   (source / reviewed-by columns for interaction rules)
    - optional: `database/08_create_indexes.sql` (now safe to re-run)
    In the `mysql>` prompt:  `source C:/temp/11_health_profile.sql`   (forward slashes, no quotes)
 3. Backend:  `cd backend` then `npm start`  (no new packages needed)
@@ -22,6 +23,14 @@ Change these passwords before any real use.
 - Medicine list: more standard medicines + optional public-API import.
 - Medication alarms: pop-up + sound (+ browser notification) while the site is open, Snooze/Taken/Skip; "Add to phone calendar" (.ics) for alarms when the site is closed.
 - Dashboard / sidebar adapt to the patient's conditions.
+
+## Verified drug-interaction data (DDInter)
+1. Download the DDInter CSV files (see `backend/data/ddinter/README.txt`) into `backend/data/ddinter/`.
+2. `cd backend` then `npm run import-ddinter -- --dry-run` (preview), then `npm run import-ddinter`.
+   Options: `--min-severity minor|moderate|major` (default moderate), `--remove-unsourced`, `--dir <folder>`.
+3. Only pairs where both medicines are in your `medicines` table are imported. Each rule stores its source.
+4. Have a pharmacist/doctor review the rules and record it in `reviewed_by` / `reviewed_at`; reviewed rules are never overwritten.
+5. DDInter is CC BY-NC-SA 4.0: non-commercial use, credit it in your report.
 
 ## HbA1c monitoring (patients with diabetes only)
 - New "HbA1c" page: add / edit / delete laboratory results (value, date, lab name, notes, when the next test is due).
